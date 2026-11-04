@@ -1,0 +1,350 @@
+# /brand-motion  (measured at 1440px, page height 3779px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 30px/36px weight 700 #000000
+F3 = IBM Plex Sans Condensed 17px/20.4px weight 400 tracking 0.34px #191412
+F4 = Cooper Hewitt Bold 10.7385px/10.7385px weight 700 tracking 0.738269px #f0f0f0
+F5 = Arial 8.05385px/9.66462px weight 400 #d6d6d6
+F6 = Arial 10.7385px/12.8862px weight 400 #d6d6d6
+F7 = Arial 8.05385px/9.66462px weight 400 #8f8f8f
+F8 = Arial 10.0673px/12.0808px weight 400 #d6d6d6
+F9 = Arial 5.36923px/6.44308px weight 400 #8f8f8f
+F10 = IBM Plex Sans Condensed 12px/14.4px weight 400 tracking 0.24px #dbdbdb align-center
+F11 = Cooper Hewitt 20px/44px weight 600 #191412
+F12 = IBM Plex Sans Condensed 16px/19.2px weight 400 tracking 0.32px #191412
+F13 = IBM Plex Sans Condensed 14px/16.8px weight 400 tracking 0.28px #dbdbdb align-center
+F14 = IBM Plex Sans Condensed 15px/18px weight 400 tracking 0.3px #dbdbdb align-center
+F15 = IBM Plex Sans Condensed 22px/26.4px weight 400 tracking 0.44px #dbdbdb align-center
+F16 = Inter 16px/19.2px weight 400 #000000 align-center
+F17 = Inter 16px/19.2px weight 400 #000000 align-end
+F18 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F19 = Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+
+# Tree
+body 1440x3779@0,0 bg=#f8f2ed
+  div 1440x3779@0,0
+    div 1440x3779@0,0 col bg=#f8f2ed
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#ffffff
+          div[Nav Content] 1200x125@120,0 row pad=0px 0px 10px
+            div 437x153@120,-38
+              div 437x153@120,-38
+                div 437x153@120,-38
+                  svg 437x153@120,-38 LOTTIE
+              a 85x40@295.5,71 href=./
+            div 431x24@889,91 row gap=20px
+              div 46.09x24@1044.7,91 col
+                p 46.09x24@1044.7,91 href=./ F1 "Work"
+              div 53.5x24@1110.8,91 col
+                p 53.5x24@1110.8,91 href=./about F1 "About"
+      div 0x0@0,0
+        div[Page Stack] 1440x3414@0,125 col
+          div[Main Stack] 1050x3014@195,125 col gap=30px pad=30px 0px 0px
+            div[First Stack (padding)] 1050x506@195,155 row gap=25px pad=0px 0px 70px
+              div[Text Stack] 345x436@195,155 col gap=8px pad=20px 0px 0px
+                div 345x36@195,175 col
+                  h1 345x36@195,175 F2 "Brand Motion"
+                div 345x204.06@195,219 col
+                  p 345x81.63@195,219 F3 "When you have hundreds of videos to produce and different people making them, keeping everything consistent can get com…"
+                  p 345x61.22@195,300.63 F3 "So, I hand-coded (Claude did it) the Cardinals Animation Library to help with that."
+                  p 345x61.22@195,361.84 F3 "It gives our video editors and motion designers access to shared templates, animations, and brand assets for After Effe…"
+              div 680x423.11@565,161.44 bg=#f8f2ed r=4px
+                div 698x434.3@565,161.44
+                  div 698x434.3@565,161.44 col bg=#1e1e1e
+                    div 698x51.67@565,161.44 row gap=7.38269px pad=10.7385px 8.05385px 4.69808px bg=#1e1e1e
+                      div 34.22x34.22@573.05,172.69 row
+                        img 28.05x28.05@576.13,175.77 src=https://framerusercontent.com/images/fErjSPfm7EudCPgtO8VRPZdyTc.svg?width=64&height=64
+                      div 113.22x10.73@614.64,184.42 F4 "ANIMATION LIBRARY"
+                    div 698x74.08@565,213.11 pad=5.36923px bg=#252525
+                      div 687.28x18.78@570.36,218.47 row gap=4.02692px
+                        div 70x18.78@570.36,218.47 row pad=0px 6.71154px bg=#2d2d2d r=2.01346px F5 "Choose Library"
+                        div 83.66x18.78@644.38,218.47 row pad=0px 6.71154px bg=#334352 r=2.01346px F5 "+ Add Active Comp"
+                        div 20.13x18.78@732.05,218.47 row bg=#2d2d2d r=2.01346px F6 "↻"
+                        div 501.45x9.66@756.19,223.03 pad=0px 0px 0px 2.01346px F7 "Animation Library"
+                      div 687.28x18.78@570.36,241.94 row pad=0px 6.04038px bg=#171717 r=2.01346px F7 "Search"
+                      div 687.28x16.09@570.36,264.73 row gap=3.35577px
+                        div 16.09x14.75@570.36,265.41 row bg=#2d2d2d r=2.01346px F8 "↑"
+                        div 667.84x12.31@589.8,266.63 row gap=2.01346px
+                          span 66.64x12.31@589.8,266.63 pad=1.34231px 2.01346px r=1.34231px F5 "Animation Library"
+                    div 698x297.81@565,287.19 pad=3.57949px bg=#1e1e1e
+                    div 698x10.73@565,585 row pad=0px 3.57949px bg=#252525 F9 "Ready"
+                div 625x269.63@592.5,298.92 col gap=13px
+                  div 625x128.31@592.5,298.92 row gap=15px
+                    div 145x128.31@592.5,298.92
+                      div[Variant 1] 145x128.31@592.5,298.92 r=8px
+                        div 145x128.31@592.69,299.11
+                          div 145x128.31@592.69,299.11 bg=#252525 r=4px
+                        div[Border] 145x128.31@592.31,298.73 r=8px
+                        div[Bottom] 145x19.23@592.5,408 bg=#323232
+                          div 145x14.41@592.5,410.41 col
+                            p 145x14.41@592.5,410.41 F10 "Text MOGRTS"
+                        div 145x109.06@592.31,298.92
+                          svg 79.75x79.75@624.94,313.58
+                    div 145x128.31@752.5,298.92
+                      div[Variant 1] 145x128.31@752.5,298.92 r=8px
+                        div 145x128.31@752.69,299.11
+                          div 145x128.31@752.69,299.11 bg=#252525 r=4px
+                        div[Border] 145x128.31@752.31,298.73 r=8px
+                        div[Bottom] 145x19.23@752.5,408 bg=#323232
+                          div 145x14.41@752.5,410.41 col
+                            p 145x14.41@752.5,410.41 F10 "Social Media Templates"
+                        div 145x109.06@752.31,298.92
+                          svg 79.75x79.75@784.94,313.58
+                    div 145x128.31@912.5,298.92
+                      div[Variant 1] 145x128.31@912.5,298.92 r=8px
+                        div 145x128.31@912.69,299.11
+                          div 145x128.31@912.69,299.11 bg=#252525 r=4px
+                        div[Border] 145x128.31@912.31,298.73 r=8px
+                        div[Bottom] 145x19.23@912.5,408 bg=#323232
+                          div 145x14.41@912.5,410.41 col
+                            p 145x14.41@912.5,410.41 F10 "Logo Animations"
+                        div 145x109.06@912.31,298.92
+                          svg 79.75x79.75@944.94,313.58
+                    div 145x128.31@1072.5,298.92
+                      div[Variant 1] 145x128.31@1072.5,298.92 r=8px
+                        div 145x128.31@1072.69,299.11
+                          div 145x128.31@1072.69,299.11 bg=#252525 r=4px
+                        div[Border] 145x128.31@1072.31,298.73 r=8px
+                        div[Bottom] 145x19.23@1072.5,408 bg=#323232
+                          div 145x14.41@1072.5,410.41 col
+                            p 145x14.41@1072.5,410.41 F10 "Text Animators"
+                        div 145x109.06@1072.31,298.92
+                          svg 79.75x79.75@1104.94,313.58
+                  div 625x128.31@592.5,440.23 row gap=15px
+                    div 145x128.31@592.5,440.23
+                      div[Variant 1] 145x128.31@592.5,440.23 r=8px
+                        div 145x128.31@592.69,440.42
+                          div 145x128.31@592.69,440.42 bg=#252525 r=4px
+                        div[Border] 145x128.31@592.31,440.05 r=8px
+                        div[Bottom] 145x19.23@592.5,549.31 bg=#323232
+                          div 145x14.41@592.5,551.72 col
+                            p 145x14.41@592.5,551.72 F10 "Kids Sunday Theme"
+                        div 145x109.06@592.31,440.23
+                          svg 79.75x79.75@624.94,454.89
+                    div 145x128.31@752.5,440.23
+                      div[Variant 1] 145x128.31@752.5,440.23 r=8px
+                        div 145x128.31@752.69,440.42
+                          div 145x128.31@752.69,440.42 bg=#252525 r=4px
+                        div[Border] 145x128.31@752.31,440.05 r=8px
+                        div[Bottom] 145x19.23@752.5,549.31 bg=#323232
+                          div 145x14.41@752.5,551.72 col
+                            p 145x14.41@752.5,551.72 F10 "1985 Weekend Theme"
+                        div 145x109.06@752.31,440.23
+                          svg 79.75x79.75@784.94,454.89
+                    div 145x128.31@912.5,440.23
+                      div[Variant 1] 145x128.31@912.5,440.23 r=8px
+                        div 145x128.31@912.69,440.42
+                          div 145x128.31@912.69,440.42 bg=#252525 r=4px
+                        div[Border] 145x128.31@912.31,440.05 r=8px
+                        div[Bottom] 145x19.23@912.5,549.31 bg=#323232
+                          div 145x14.41@912.5,551.72 col
+                            p 145x14.41@912.5,551.72 F10 "2026 Theme"
+                        div 145x109.06@912.31,440.23
+                          svg 79.75x79.75@944.94,454.89
+                    div 145x128.31@1072.5,440.23
+                      div[Variant 1] 145x128.31@1072.5,440.23 r=8px
+                        div 145x128.31@1072.69,440.42
+                          div 145x128.31@1072.69,440.42 bg=#252525 r=4px
+                        div[Border] 145x128.31@1072.31,440.05 r=8px
+                        div[Bottom] 145x19.23@1072.5,549.31 bg=#323232
+                          div 145x14.41@1072.5,551.72 col
+                            p 145x14.41@1072.5,551.72 F10 "City Connect Theme"
+                        div 145x109.06@1072.31,440.23
+                          svg 79.75x79.75@1104.94,454.89
+            div[Second Stack (has padding)] 1000x647@220,691 row gap=25px pad=10px 0px 0px
+              div[Left Stack] 300x637@220,701 col gap=25px
+                div[Text Stack] 300x244.03@220,701 col gap=8px
+                  div 300x44@220,701 col
+                    h2 300x44@220,701 F11 "Social Media End Slides"
+                  div 300x192.03@220,753 col
+                    p 300x192.03@220,753 F12 "Reusable templates for the final frame of our promotional ads We produce 100+ promotional ads over the course of a seas…"
+                div 280x247.77@230,970.03
+                  div[Variant 1] 280x247.77@230,970.03 r=8px
+                    div 280x247.77@230.38,970.41
+                      div 280x247.77@230.38,970.41 bg=#252525 r=4px
+                    div 280x247.77@229.63,969.66
+                      video 280x247.77@229.63,969.66 src=https://stream.mux.com/7ETHRPTrJ28iRpXO1vZoiUV9ZMkYsFpfSzYMFnTGBLM/1080p.mp4
+                    div[Border] 280x247.77@229.63,969.66 r=8px
+                    div[Bottom] 280x37.16@230,1180.64 bg=#1d1d1d
+                      div 280x16.8@230,1190.82 col
+                        p 280x16.8@230,1190.82 F13 "Social End Slide"
+              div 325x577.77@545,701
+                div[Playing] 325x577.77@545,701 r=10px
+                  div 325x577.77@545,701
+                    video 325x577.77@545,701 src=https://stream.mux.com/HRg1SbtHNmcAWX8tfY800OaO9z7D6oP2WS7QxohUOtZ00/1080p.mp4
+                  div 325x577.77@545,701 row gap=10px op=0
+              div 325x325@895,701
+                div[Playing] 325x325@895,701 r=10px
+                  div 325x325@895,701
+                    video 325x325@895,701 src=https://stream.mux.com/t00Yu9PJQ8o1Ez7or7b2t7DKdcKZ02ezL68cWL02cMTctk/1080p.mp4
+                  div 325x325@895,701 row gap=10px op=0
+            div[Third Stack] 1000x537@220,1368 row gap=25px
+              div[Left Stack] 300x537@220,1368 col gap=25px
+                div[Text Stack] 300x186.42@220,1368 col gap=8px
+                  div 300x44@220,1368 col
+                    h2 300x44@220,1368 F11 "Text MOGRTS"
+                  div 300x134.42@220,1420 col
+                    p 300x134.42@220,1420 F12 "MOGRTs give our video editors an easy way to match the language of the larger graphics package. The animation stays rel…"
+                div 280x247.77@230,1579.42
+                  div[Variant 1] 280x247.77@230,1579.42 r=8px
+                    div 280x247.77@230.38,1579.8
+                      div 280x247.77@230.38,1579.8 bg=#252525 r=4px
+                    div 280x247.77@229.63,1579.05
+                      video 280x247.77@229.63,1579.05 src=https://stream.mux.com/uoLxhH3z6Zb8daJXMqLsVevla4F54PRJwwTMGZoKsy8/1080p.mp4
+                    div[Border] 280x247.77@229.63,1579.05 r=8px
+                    div[Bottom] 280x37.16@230,1790.03 bg=#1d1d1d
+                      div 280x16.8@230,1800.21 col
+                        p 280x16.8@230,1800.21 F13 "Lens Blurred Text"
+              div 675x459@545,1368 col gap=25px
+                div 675x182@545,1403 row gap=25px
+                  div 325x182.8@545,1402.61
+                    div[Playing] 325x182.8@545,1402.61 r=10px
+                      div 325x182.8@545,1402.61
+                        video 325x182.8@545,1402.61 src=https://stream.mux.com/mon7ZIiaBhQ00ylIin012G8enxGejM4ohcnKEQ00QsB24o/1080p.mp4
+                      div 325x182.8@545,1402.61 row gap=10px op=0
+                  div 325x182.8@895,1402.61
+                    div[Playing] 325x182.8@895,1402.61 r=10px
+                      div 325x182.8@895,1402.61
+                        video 325x182.8@895,1402.61 src=https://stream.mux.com/zy45LKndxsuqjZcqiypBZi6Y02vQlwmLQsWzDdX4p4C8/1080p.mp4
+                      div 325x182.8@895,1402.61 row gap=10px op=0
+                div 675x182@545,1610 row gap=25px
+                  div 325x182.8@545,1609.61
+                    div[Playing] 325x182.8@545,1609.61 r=10px
+                      div 325x182.8@545,1609.61
+                        video 325x182.8@545,1609.61 src=https://stream.mux.com/HypjpWPst6kseRIED6rLwxsf4bXdo7olmEXU3ecMl300/1080p.mp4
+                      div 325x182.8@545,1609.61 row gap=10px op=0
+                  div 325x182.8@895,1609.61
+            div[Fourth Stack] 1000x537@220,1935 row gap=25px
+              div[Left Stack] 300x537@220,1935 col gap=25px
+                div[Text Stack] 300x205.63@220,1935 col gap=8px
+                  div 300x44@220,1935 col
+                    h2 300x44@220,1935 F11 "1985 Brand Package"
+                  div 300x153.63@220,1987 col
+                    p 300x96.02@220,1987 F12 "For 1985 Weekend, I built a set of motion elements around the throwback look, including reusable text treatments, anima…"
+                    p 300x57.61@220,2083.02 F12 "These pieces could then be used across promos and other event content without rebuilding the style each time."
+                div 280x247.77@230,2165.63
+                  div[Variant 1] 280x247.77@230,2165.63 r=8px
+                    div 280x247.77@230.38,2166
+                      div 280x247.77@230.38,2166 bg=#252525 r=4px
+                    div 280x247.77@229.63,2165.25
+                      video 280x247.77@229.63,2165.25 src=https://stream.mux.com/WSBCVv01KzfvHf7WULx6RVsGIK5HOqPrfD5R01w3Y86p4/1080p.mp4
+                    div[Border] 280x247.77@229.63,2165.25 r=8px
+                    div[Bottom] 280x37.16@230,2376.23 bg=#1d1d1d
+                      div 280x16.8@230,2386.41 col
+                        p 280x16.8@230,2386.41 F13 "Throwback Text"
+              div 675x459@545,1935 col gap=25px
+                div 675x182@545,1970 row gap=25px
+                  div 325x182.8@545,1969.61
+                    div[Playing] 325x182.8@545,1969.61 r=10px
+                      div 325x182.8@545,1969.61
+                        video 325x182.8@545,1969.61 src=https://stream.mux.com/iOEU8402rgmPf15hXw301VaL2hybm86DR1gAe9qFFVBx00/1080p.mp4
+                      div 325x182.8@545,1969.61 row gap=10px op=0
+                  div 325x182.8@895,1969.61
+                    div[Playing] 325x182.8@895,1969.61 r=10px
+                      div 325x182.8@895,1969.61
+                        video 325x182.8@895,1969.61 src=https://stream.mux.com/ZspVd8d9FcXW2JLZQ01MqrL501qAtUIeayTo8eevv9phQ/1080p.mp4
+                      div 325x182.8@895,1969.61 row gap=10px op=0
+                div 675x182@545,2177 row gap=25px
+                  div 325x182.8@545,2176.61
+                    div[Playing] 325x182.8@545,2176.61 r=10px
+                      div 325x182.8@545,2176.61
+                        video 325x182.8@545,2176.61 src=https://stream.mux.com/LVgCyhxAlOt3l6ApzE3QL01mbjLgURAB3uqK02Wma19O8/1080p.mp4
+                      div 325x182.8@545,2176.61 row gap=10px op=0
+                  div 325x182.8@895,2176.61
+            div[Fifth Stack] 1000x637@220,2502 row gap=25px
+              div[Left Stack] 300x637@220,2502 col gap=25px
+                div[Text Stack] 300x205.63@220,2502 col gap=8px
+                  div 300x44@220,2502 col
+                    h2 300x44@220,2502 F11 "Kids Sunday Brand Package"
+                  div 300x153.63@220,2554 col
+                    p 300x153.63@220,2554 F12 "For Kids Sunday, I built a library of reusable motion elements around the event’s playful visual style, including trans…"
+                div 280x247.77@230,2732.63
+                  div[Variant 1] 280x247.77@230,2732.63 r=8px
+                    div 280x247.77@230.38,2733
+                      div 280x247.77@230.38,2733 bg=#252525 r=4px
+                    div 280x247.77@229.63,2732.25
+                      video 280x247.77@229.63,2732.25 src=https://stream.mux.com/AX13sLbDSi1R9mtcxSu1l3Cfa02kFnMnoADfUxdf2PrI/1080p.mp4
+                    div[Border] 280x247.77@229.63,2732.25 r=8px
+                    div[Bottom] 280x37.16@230,2943.23 bg=#1d1d1d
+                      div 280x18@230,2952.81 col
+                        p 280x18@230,2952.81 F14 "Hero Bird Animated"
+              div 675x637@545,2502 col gap=10px
+                div 675x294@545,2521.5 row gap=10px
+                  div 332.5x294.5@545,2521.25
+                    div[Variant 1] 332.5x294.5@545,2521.25 r=8px
+                      div 332.5x294.5@545.45,2521.7
+                        div 332.5x294.5@545.45,2521.7 bg=#252525 r=4px
+                      div 332.5x294.5@544.55,2520.8
+                        video 332.5x294.5@544.55,2520.8 src=https://stream.mux.com/oAXmikrjzDxehNc6zbOI3uLVqVTM0200bcbxkehfc77i00/1080p.mp4
+                      div[Border] 332.5x294.5@544.55,2520.8 r=8px
+                      div[Bottom] 332.5x44.17@545,2771.58 bg=#1d1d1d
+                        div 332.5x26.41@545,2780.45 col
+                          p 332.5x26.41@545,2780.45 F15 "Kids Sunday Elements"
+                  div 332.5x294.5@887.5,2521.25
+                    div[Variant 1] 332.5x294.5@887.5,2521.25 r=8px
+                      div 332.5x294.5@887.95,2521.7
+                        div 332.5x294.5@887.95,2521.7 bg=#252525 r=4px
+                      div 332.5x294.5@887.05,2520.8
+                        video 332.5x294.5@887.05,2520.8 src=https://stream.mux.com/n4pQHNAWytyGVu4uRjZXziQBa2vInuUvgjSLijWbARk/1080p.mp4
+                      div[Border] 332.5x294.5@887.05,2520.8 r=8px
+                      div[Bottom] 332.5x44.17@887.5,2771.58 bg=#1d1d1d
+                        div 332.5x26.41@887.5,2780.45 col
+                          p 332.5x26.41@887.5,2780.45 F15 "Transitions"
+                div 675x294@545,2825.5 row gap=10px
+                  div 332.5x294.5@545,2825.25
+                    div[Variant 1] 332.5x294.5@545,2825.25 r=8px
+                      div 332.5x294.5@545.45,2825.7
+                        div 332.5x294.5@545.45,2825.7 bg=#252525 r=4px
+                      div 332.5x294.5@544.55,2824.8
+                        video 332.5x294.5@544.55,2824.8 src=https://stream.mux.com/NBRjJetu6NQ1iEaMj3SJOEF8lpwPf67hm6EXuMapygQ/1080p.mp4
+                      div[Border] 332.5x294.5@544.55,2824.8 r=8px
+                      div[Bottom] 332.5x44.17@545,3075.58 bg=#1d1d1d
+                        div 332.5x26.41@545,3084.45 col
+                          p 332.5x26.41@545,3084.45 F15 "Text Animators"
+                  div 332.5x294.5@887.5,2825.25
+          div 1200x400@120,3139
+            div[Variant 1] 1200x400@120,3139 col gap=10px
+              div[SPACER] 1200x50@120,3139
+              div 1200x400@120,3199 row pad=0px 10px
+                div[Left Stack] 301.78x150@130,3199 row gap=10px
+                  div 150x150@130,3199
+                    div 150x150@130,3199
+                      div 150x150@130,3199
+                        svg 150x150@130,3199 LOTTIE
+                    a 150x150@130,3199 href=./openingday2026
+                  div 141.78x19.2@290,3264.39 col
+                    p 141.78x19.2@290,3264.39 F16 "Opening Day 2026"
+                div[Right Stack] 264.13x150@1045.88,3199 row gap=10px
+                  div 104.13x19.2@1045.88,3264.39 col
+                    p 104.13x19.2@1045.88,3264.39 F17 "Play Free Bird"
+                  div 150x150@1160,3199
+                    div 150x150@1160,3199
+                      div 150x150@1160,3199
+                        svg 150x150@1160,3199 LOTTIE
+                    a 150x150@1160,3199 href=./playfreebird
+      div 0x0@720,3539
+      div 0x0@720,3539
+      div[Bot Nav Bar] 1440x240@0,3539
+        div[Variant 1] 1440x240@0,3539 row bg=#f8f2ed
+          div[Footer Content] 1200x240@120,3539 row pad=25px 62px 0px
+            div 118.94x26.41@182,3564 col
+              p 118.94x26.41@182,3564 F18 "Kyle Stiebel"
+            div[Right Stack] 310.63x20@947.38,3564 row gap=30px
+              a[Mail] 161x19.2@947.38,3564.39 row gap=8px href=mailto:mail@kylestbl.com
+                div[Mail Icon] 18x15@947.38,3566.48
+                  div 18x15@947.38,3566.48
+                    svg 18x15@947.38,3566.48
+                div 135x19.2@973.38,3564.39 col
+                  p 135x19.2@973.38,3564.39 F19 "mail@kylestbl.com"
+              div[Location] 119.63x20@1138.38,3564 row gap=8px
+                div[Pin Icon] 20x20@1138.38,3564
+                  div 20x20@1138.38,3564
+                    svg 20x20@1138.38,3564
+                div 91.63x19.2@1166.38,3564.39 col
+                  p 91.63x19.2@1166.38,3564.39 F19 "St. Louis, MO"
+    div 1440x0@0,3779
+  div 0x0@0,900
+    svg 0x0@0,911
+    svg 0x0@0,925
+    svg 0x0@0,928

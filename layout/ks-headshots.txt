@@ -1,0 +1,153 @@
+# /ks-headshots  (measured at 1440px, page height 3347px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 30px/36px weight 700 #000000
+F3 = IBM Plex Sans Condensed 18px/21.6px weight 400 tracking 0.36px #191412
+F4 = Cooper Hewitt 22px/35.2px weight 700 #ffffff align-center
+F5 = Cooper Hewitt 30px/36px weight 700 #000000 align-center
+F6 = Inter 16px/19.2px weight 400 #000000 align-center
+F7 = Inter 16px/19.2px weight 400 #000000 align-end
+F8 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F9 = Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+
+# Tree
+body 1440x3347@0,0 bg=#f8f2ed
+  div 1440x3347@0,0
+    div 1440x3347@0,0 col bg=#f8f2ed
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#3b9bcc
+          div[Nav Content] 1200x125@120,0 row pad=0px 0px 10px
+            div 437x153@120,-38
+              div 437x153@120,-38
+                div 437x153@120,-38
+                  svg 437x153@120,-38 LOTTIE
+              a 85x40@295.5,71 href=./
+            div 431x24@889,91 row gap=20px
+              div 46.09x24@1044.7,91 col
+                p 46.09x24@1044.7,91 href=./ F1 "Work"
+              div 53.5x24@1110.8,91 col
+                p 53.5x24@1110.8,91 href=./about F1 "About"
+      div 0x0@0,0
+        div[Page Stack] 1440x2982@0,125 col
+          div[Main Stack] 1080x2582@180,125 col gap=30px pad=30px 0px 0px
+            div 800x450@320,155
+              div 800x450@320,155 bg=#000000
+                video 800x450@320,155 src=https://stream.mux.com/02TF02tbc7IFUPsGOnqFT0074HCJ9gCXBTxEIAHdthosM8/1080p.mp4
+                button 84x84@678,338 row bg=#171614 r=999px
+                  span 48x48@698,356 row
+                    svg 48x48@698,356
+            div[Text Stack] 1080x153.97@180,635 col gap=10px
+              div 750x36@345,635 col
+                h1 750x36@345,635 F2 "Kids Sunday Player Headshots"
+              div 750x107.97@345,681 col
+                p 750x107.97@345,681 F3 "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapte…"
+            div[Gif Grid 900] 900x650.06@270,818.97 grid gap=0px 30px
+              div 303x650.06@270,818.97 col gap=0px normal
+                div[Image Frame] 303x650@270,818.97 col gap=10px bg=#fcc495 r=10px
+                  div 227x140.81@308,1073.97 col
+                    h3 227x140.81@308,1073.97 F4 "ALL PLAYER-SPECIFIC ELEMENTS WERE CONTROLLED BY A MAIN SLIDER"
+                  div 303x917@270,685.47
+                    div 303x917@270,685.47
+                      img 303x917@270,685.47 src=https://framerusercontent.com/images/RGXAHjOMLQogvLHcdzFR9zW97ko.png?width=295&height=900
+              div 567x650.06@603,818.97 col gap=0px normal
+                div 567x650.06@603,818.97
+                  div[Playing] 567x650.06@603,818.97 r=10px
+                    div 567x650.06@603,818.97
+                      video 567x650.06@603,818.97 src=https://stream.mux.com/38qwzJDzNeJK00F2gP8ZPK02l00dgVc2PUmE7Af71pUJcE/1080p.mp4
+                    div 567x650.06@603,818.97 row gap=10px op=0
+            div[Gif Grid 1080] 1080x399.38@180,1499.03 grid gap=0px 15px
+              div 532.5x399.38@180,1499.03 col gap=0px normal
+                div 532.5x399.38@180,1499.03
+                  div[Playing] 532.5x399.38@180,1499.03 r=10px
+                    div 532.5x399.38@180,1499.03
+                      video 532.5x399.38@180,1499.03 src=https://stream.mux.com/kdJmfrKXC3UHGEHD00Yyu5xyCC5qX0201xUDoogJ5XJmq8/1080p.mp4
+                    div 532.5x399.38@180,1499.03 row gap=10px op=0
+              div 532.5x399.38@727.5,1499.03 col gap=0px normal
+                div 532.5x399.38@727.5,1499.03
+                  div[Playing] 532.5x399.38@727.5,1499.03 r=10px
+                    div 532.5x399.38@727.5,1499.03
+                      video 532.5x399.38@727.5,1499.03 src=https://stream.mux.com/lPYE4001T016S3TjSkA5EkQp66bHNTzfkcf017ZCRA3sp00/1080p.mp4
+                    div 532.5x399.38@727.5,1499.03 row gap=10px op=0
+            div 525x36@457.5,1928.41 col
+              h1 525x36@457.5,1928.41 F5 "Frames"
+            div[Image Grid 1080] 1080x712.59@180,1994.41 col gap=10px
+              div[3 Stack] 1080x192@180,1994.41 row gap=10px
+                div[16:9 Image] 353x199@180,1990.91 bg=#f8f2ed
+                  div 353x199@180,1990.91
+                    div 353x199@180,1990.91
+                      img 353x199@180,1990.91 src=https://framerusercontent.com/images/7J5Awf2qCvyLyxeUelnPtObYpqM.jpg?width=1848&height=924
+                div[16:9 Image] 353x199@543,1990.91 bg=#f8f2ed
+                  div 353x199@543,1990.91
+                    div 353x199@543,1990.91
+                      img 353x199@543,1990.91 src=https://framerusercontent.com/images/NhcpJB0aDprbPqpQeO7fNQlKmY.jpg?width=1848&height=924
+                div[16:9 Image] 354x198@906,1991.41 bg=#f8f2ed
+                  div 354x198@906,1991.41
+                    div 354x198@906,1991.41
+                      img 354x198@906,1991.41 src=https://framerusercontent.com/images/ExuNqvB7wg0tH6afwBTiU8h5K8.jpg?width=1848&height=924
+              div[2 Stack] 1080x301.59@180,2196.41 row gap=10px
+                div[16: 9 Image] 535x301.59@180,2196.41 bg=#ffab66
+                  div 535x301.59@180,2196.41
+                    div 535x301.59@180,2196.41
+                      img 535x301.59@180,2196.41 src=https://framerusercontent.com/images/lk55tVEc6LleIHYNUMylcwWAxKo.png?width=640&height=360
+                div[16:9 Image] 535x301.59@725,2196.41 bg=#f8f2ed
+                  div 535x301.59@725,2196.41
+                    div 535x301.59@725,2196.41
+                      img 535x301.59@725,2196.41 src=https://framerusercontent.com/images/oYchrfRXUDqRPJoRzoFWxwuPaw.png?width=640&height=360
+              div[3 Stack] 1080x199@180,2508 row gap=10px
+                div[16:9 Image] 353x199@180,2508 bg=#f8f2ed
+                  div 353x199@180,2508
+                    div 353x199@180,2508
+                      img 353x199@180,2508 src=https://framerusercontent.com/images/2GhCK5kIi97fqinh1GKPIWCRbA8.jpg?width=1920&height=1080
+                div[16:9 Image] 354x198@543,2508.5 bg=#f8f2ed
+                  div 354x198@543,2508.5
+                    div 354x198@543,2508.5
+                      img 354x198@543,2508.5 src=https://framerusercontent.com/images/3DWrUhfUGks1oYizjMosJBJR6Vc.jpg?width=1848&height=924
+                div[16: 9 Image] 353x199@907,2508 bg=#ffab66
+                  div 353x199@907,2508
+                    div 353x199@907,2508
+                      img 353x199@907,2508 src=https://framerusercontent.com/images/U08KAbV5DIUh5hjLsqrY2oWFZ58.jpg?width=1920&height=1080
+          div 1200x400@120,2707
+            div[Variant 1] 1200x400@120,2707 col gap=10px
+              div[SPACER] 1200x50@120,2707
+              div 1200x400@120,2767 row pad=0px 10px
+                div[Left Stack] 264.13x150@130,2767 row gap=10px
+                  div 150x150@130,2767
+                    div 150x150@130,2767
+                      div 150x150@130,2767
+                        svg 150x150@130,2767 LOTTIE
+                    a 150x150@130,2767 href=./playfreebird
+                  div 104.13x19.2@290,2832.39 col
+                    p 104.13x19.2@290,2832.39 F6 "Play Free Bird"
+                div[Right Stack] 307.67x150@1002.33,2767 row gap=10px
+                  div 147.67x19.2@1002.33,2832.39 col
+                    p 147.67x19.2@1002.33,2832.39 F7 "Pregame Segments"
+                  div 150x150@1160,2767
+                    div 150x150@1160,2767
+                      div 150x150@1160,2767
+                        svg 150x150@1160,2767 LOTTIE
+                    a 150x150@1160,2767 href=./2026pregame
+      div 0x0@720,3107
+      div 0x0@720,3107
+      div[Bot Nav Bar] 1440x240@0,3107
+        div[Variant 1] 1440x240@0,3107 row bg=#f8f2ed
+          div[Footer Content] 1200x240@120,3107 row pad=25px 62px 0px
+            div 118.94x26.41@182,3132 col
+              p 118.94x26.41@182,3132 F8 "Kyle Stiebel"
+            div[Right Stack] 310.63x20@947.38,3132 row gap=30px
+              a[Mail] 161x19.2@947.38,3132.39 row gap=8px href=mailto:mail@kylestbl.com
+                div[Mail Icon] 18x15@947.38,3134.48
+                  div 18x15@947.38,3134.48
+                    svg 18x15@947.38,3134.48
+                div 135x19.2@973.38,3132.39 col
+                  p 135x19.2@973.38,3132.39 F9 "mail@kylestbl.com"
+              div[Location] 119.63x20@1138.38,3132 row gap=8px
+                div[Pin Icon] 20x20@1138.38,3132
+                  div 20x20@1138.38,3132
+                    svg 20x20@1138.38,3132
+                div 91.63x19.2@1166.38,3132.39 col
+                  p 91.63x19.2@1166.38,3132.39 F9 "St. Louis, MO"
+    div 1440x0@0,3347
+  div 0x0@0,900
+    svg 0x0@0,911
+    svg 0x0@0,925

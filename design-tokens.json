@@ -1,0 +1,104 @@
+{
+  "$meta": {
+    "captured": "2026-11-04",
+    "viewport": 1440,
+    "sources": "Named colors and text styles come from the Framer project. Measured values come from the published pages (raw/capture.json)."
+  },
+  "colors": {
+    "named": {
+      "1D1D1D": { "value": "#1d1d1d", "role": "Ink: primary text and icons", "id": "67606350-f336-4f99-b6c6-ca2f5f728151" },
+      "F8F2ED": { "value": "#f8f2ed", "role": "Beige: page background", "id": "5dd42f14-f847-4b2a-b591-9417bdd474e6" },
+      "CD1653": { "value": "#cd1653", "role": "Pink accent: current nav item", "id": "563fd770-6bfc-44c5-98ea-19cd8fc3e14b" },
+      "469BCA": { "value": "#469bca", "role": "Blue header band on /playfreebird", "id": "b4375e43-f8f9-4641-8848-17b5d2340550" },
+      "DCCFC5": { "value": "#dccfc5", "role": "Header band on /2026pregame", "id": "2b959b4e-92ce-4782-8a21-c8ed0a186a9a" },
+      "Bright/F9EA60": { "value": "#f9ea60", "role": "Home header band", "id": "2b12273b-821f-42e2-a3ba-a3b91bf19f4d" },
+      "Bright/FA6E64": { "value": "#fa6e64", "role": "Home Stack 3 bubble", "id": "TT5WnbtCg" },
+      "Bright/FA9E58": { "value": "#fa9e58", "role": "Home Stack 1 bubble", "id": "QUT65frb_" },
+      "Bright/FA96C8": { "value": "#fa96c8", "id": "jn00IaMEe" },
+      "Bright/75EBE7": {
+        "value": "#fff0b3",
+        "role": "Home Stack 2 bubble",
+        "id": "vJy9jBjbJ",
+        "note": "The name says 75EBE7, but the token's value is #fff0b3."
+      }
+    },
+    "headerBandByPage": {
+      "/": "#f9ea60",
+      "/about": "#ffffff",
+      "/openingday2026": "#ffffff",
+      "/brand-motion": "#ffffff",
+      "/playfreebird": "#469bca",
+      "/ks-headshots": "#3b9bcc",
+      "/2026pregame": "#dccfc5",
+      "/tarpsoff": "#3b9bcc",
+      "/bigarchmarch": "#ffffff",
+      "/instagram-stickers": "#f8f2ed",
+      "/timetofly": "#d11d50",
+      "/shoutvideo": "#ffffff",
+      "/holiday-ecard": "#ffffff",
+      "/misc": "#ffffff",
+      "/dawgs": "#d11d50"
+    },
+    "text": {
+      "ink": "#1d1d1d",
+      "headingBlack": "#000000",
+      "body": "#191412",
+      "accent": "#cd1653"
+    },
+    "components": {
+      "homeCoverFill": "#d8d2ca",
+      "videoBar": "#171614",
+      "videoIcons": "#ddcfc5"
+    }
+  },
+  "fonts": {
+    "families": {
+      "display": { "name": "Cooper Hewitt", "source": "custom upload", "weightsLoaded": [500, 600, 700] },
+      "body": { "name": "IBM Plex Sans Condensed", "weightsLoaded": [400, 500, 600] },
+      "footerLabels": { "name": "Inter", "weightsLoaded": [400, 700, 900] }
+    },
+    "namedTextStyles": {
+      "Heading 1": { "tag": "h1", "font": "Cooper Hewitt", "size": "30px", "weight": 700, "color": "#000000", "paragraphSpacing": "0px" },
+      "Heading 2": { "tag": "h2", "font": "Cooper Hewitt", "size": "20px", "weight": 600, "lineHeight": "2.2em", "color": "#191412", "paragraphSpacing": "40px" },
+      "Heading 3": { "tag": "h3", "font": "Cooper Hewitt", "size": "22px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff", "align": "center", "paragraphSpacing": "40px" },
+      "Heading 4": { "tag": "h4", "font": "Cooper Hewitt", "size": "18px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff", "align": "center", "paragraphSpacing": "40px" },
+      "Body": { "font": "IBM Plex Sans Condensed", "size": "18px", "weight": 400, "lineHeight": "1.2em", "letterSpacing": "0.02em", "color": "#191412", "align": "left", "paragraphSpacing": "10px" }
+    },
+    "commonMeasuredStyles": {
+      "navLink": { "font": "Cooper Hewitt", "size": "20px", "lineHeight": "24px", "weight": 500 },
+      "footerName": { "font": "Cooper Hewitt", "size": "22px", "lineHeight": "26.4px", "weight": 700 },
+      "footerContact": { "font": "Cooper Hewitt", "size": "16px", "lineHeight": "19.2px", "weight": 500 },
+      "footerPrevNextLabel": { "font": "Inter", "size": "16px", "lineHeight": "19.2px", "weight": 400 }
+    }
+  },
+  "layout": {
+    "viewport": 1440,
+    "headerHeight": 125,
+    "footerHeight": 240,
+    "navAndFooterContentWidth": 1200,
+    "projectPageMainStackWidth": 1080,
+    "homeBubbleWidth": 1228,
+    "homeCard": {
+      "videoSize": { "width": 266, "height": 316 },
+      "row1Size": { "width": 283, "height": "336-337" },
+      "rows2And3Size": { "width": 287.5, "height": 316 }
+    },
+    "homeRowsGap": 20,
+    "gaps": { "default": "10px", "projectMainStack": "30px", "homeMainStack": "12px", "navLinks": "20px" },
+    "padding": {
+      "projectMainStack": "30px 0 0",
+      "homeMainStack": "50px 0 0",
+      "homeBubble": "30px",
+      "footerContent": "25px 62px 0",
+      "navContent": "0 0 10px"
+    }
+  },
+  "radii": {
+    "homeBubble": "26px",
+    "mediaDefault": "10px",
+    "secondary": "8px",
+    "videoBar": "6px",
+    "checker": "4px",
+    "pill": "999px"
+  }
+}

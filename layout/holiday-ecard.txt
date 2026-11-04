@@ -1,0 +1,143 @@
+# /holiday-ecard  (measured at 1440px, page height 2726px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 30px/36px weight 700 #000000
+F3 = IBM Plex Sans Condensed 18px/21.6px weight 400 tracking 0.36px #191412
+F4 = Cooper Hewitt 30px/36px weight 700 #000000 align-center
+F5 = Inter 16px/19.2px weight 400 #000000 align-center
+F6 = Inter 16px/19.2px weight 400 #000000 align-end
+F7 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F8 = Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+
+# Tree
+body 1440x2726.38@0,0 bg=#f8f2ed
+  div 1440x2726.38@0,0
+    div 1440x2726.38@0,0 col bg=#f8f2ed
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#ffffff
+          div[Nav Content] 1200x125@120,0 row pad=0px 0px 10px
+            div 437x153@120,-38
+              div 437x153@120,-38
+                div 437x153@120,-38
+                  svg 437x153@120,-38 LOTTIE
+              a 85x40@295.5,71 href=./
+            div 431x24@889,91 row gap=20px
+              div 46.09x24@1044.7,91 col
+                p 46.09x24@1044.7,91 href=./ F1 "Work"
+              div 53.5x24@1110.8,91 col
+                p 53.5x24@1110.8,91 href=./about F1 "About"
+      div 0x0@0,0
+        div[Page Stack] 1440x2361.38@0,125 col
+          div[Main Stack] 1080x1961.38@180,125 col gap=30px pad=30px 0px 0px
+            div 800x450@320,155
+              div 800x450@320,155 bg=#000000
+                video 800x450@320,155 src=https://stream.mux.com/LetRhKbJW2xYvFV7vc7y026d02Te00RNkcc33D7rrIHSRA/1080p.mp4
+                button 84x84@678,338 row bg=#171614 r=999px
+                  span 48x48@698,356 row
+                    svg 48x48@698,356
+            div[Text Stack] 1080x110.78@180,635 col gap=10px
+              div 750x36@345,635 col
+                h1 750x36@345,635 F2 "Holiday E-Card"
+              div 750x64.78@345,681 col
+                p 750x64.78@345,681 F3 "I designed and animated this Holiday E-Card for season ticket holders, mixing holiday cheer with a few nods to the seas…"
+            div[3 Stack] 1001x502@219.5,775.78 row gap=10px
+              div 666x499.5@219.5,777.03
+                div[Playing] 666x499.5@219.5,777.03 r=10px
+                  div 666x499.5@219.5,777.03
+                    video 666x499.5@219.5,777.03 src=https://stream.mux.com/D6Az29MJjDX701wvjruxCxXs5101puD37lGwA33PFMOZI/1080p.mp4
+                  div 666x499.5@219.5,777.03 row gap=10px op=0
+              div 325x502@895.5,775.78 col gap=10px
+                div 327.98x246@894.02,775.78
+                  div[Playing] 327.98x246@894.02,775.78 r=10px
+                    div 327.98x246@894.02,775.78
+                      video 327.98x246@894.02,775.78 src=https://stream.mux.com/Qts1HvIRdAMyXQx4CgqiO1zdAVIyuflX4D5y9fifDXc/1080p.mp4
+                    div 327.98x246@894.02,775.78 row gap=10px op=0
+                div 327.98x246@894.02,1031.78
+                  div[Playing] 327.98x246@894.02,1031.78 r=10px
+                    div 327.98x246@894.02,1031.78
+                      video 327.98x246@894.02,1031.78 src=https://stream.mux.com/g2OoWbT02ksBlhl6fHjjW5hL02Gj7jEJmbp6nNEQ59pRg/1080p.mp4
+                    div 327.98x246@894.02,1031.78 row gap=10px op=0
+            div 525x36@457.5,1307.78 col
+              h1 525x36@457.5,1307.78 F4 "Frames"
+            div 1080x712.59@180,1373.78
+              div[Variant 1] 1080x712.59@180,1373.78 col gap=10px
+                div 1080x192@180,1373.78 row gap=10px
+                  div[16:9 Image] 353.33x199@180,1370.28 bg=#f8f2ed
+                    div 353.33x199@180,1370.28
+                      div 353.33x199@180,1370.28
+                        img 353.33x199@180,1370.28 src=https://framerusercontent.com/images/kTUSeezSXiD4zrrmoEouphLudFA.png?width=1920&height=1080
+                  div[16:9 Image] 353.34x198@543.33,1370.78 bg=#f8f2ed
+                    div 353.34x198@543.33,1370.78
+                      div 353.34x198@543.33,1370.78
+                        img 353.34x198@543.33,1370.78 src=https://framerusercontent.com/images/cR5Rq8j5AyTM6ZJOmGmp0U8j8w.png?width=1920&height=1080
+                  div[16:9 Image] 353.33x199@906.67,1370.28 bg=#f8f2ed
+                    div 353.33x199@906.67,1370.28
+                      div 353.33x199@906.67,1370.28
+                        img 353.33x199@906.67,1370.28 src=https://framerusercontent.com/images/zwi73J6BS6cdmJs8UBNnX5wA44.png?width=1920&height=1080
+                div 1080x301.59@180,1575.78 row gap=10px
+                  div[16: 9 Image] 535x301.59@180,1575.78 bg=#ffab66
+                    div 535x301.59@180,1575.78
+                      div 535x301.59@180,1575.78
+                        img 535x301.59@180,1575.78 src=https://framerusercontent.com/images/bTHU9u5CU5WmyIJJiaBwR7hKos.jpg?width=1920&height=1080
+                  div[16:9 Image] 535x301.59@725,1575.78 bg=#f8f2ed
+                    div 535x301.59@725,1575.78
+                      div 535x301.59@725,1575.78
+                        img 535x301.59@725,1575.78 src=https://framerusercontent.com/images/NGqBXFo5YKKaiOOWEMGqJnYX4.png?width=1920&height=1080
+                div 1080x199@180,1887.38 row gap=10px
+                  div[16:9 Image] 353.33x199@180,1887.38 bg=#f8f2ed
+                    div 353.33x199@180,1887.38
+                      div 353.33x199@180,1887.38
+                        img 353.33x199@180,1887.38 src=https://framerusercontent.com/images/YkwSMOo7tTIe0wrYgXJvJlGs8.png?width=1920&height=1080
+                  div[16:9 Image] 353.34x199@543.33,1887.38 bg=#f8f2ed
+                    div 353.34x199@543.33,1887.38
+                      div 353.34x199@543.33,1887.38
+                        img 353.34x199@543.33,1887.38 src=https://framerusercontent.com/images/n9RPgCYENZBRKsAyuTrgNdWdkyM.png?width=1920&height=1080
+                  div[16: 9 Image] 353.33x199@906.67,1887.38 bg=#ffab66
+                    div 353.33x199@906.67,1887.38
+                      div 353.33x199@906.67,1887.38
+                        img 353.33x199@906.67,1887.38 src=https://framerusercontent.com/images/63JMDJbxEgRK9ielNbyMVooJQ.png?width=1920&height=1080
+          div 1200x400@120,2086.38
+            div[Variant 1] 1200x400@120,2086.38 col gap=10px
+              div[SPACER] 1200x50@120,2086.38
+              div 1200x400@120,2146.38 row pad=0px 10px
+                div[Left Stack] 252.16x150@130,2146.38 row gap=10px
+                  div 150x150@130,2146.38
+                    div 150x150@130,2146.38
+                      div 150x150@130,2146.38
+                        svg 150x150@130,2146.38 LOTTIE
+                    a 150x150@130,2146.38 href=./shoutvideo
+                  div 92.16x19.2@290,2211.77 col
+                    p 92.16x19.2@290,2211.77 F5 "Shout Video"
+                div[Right Stack] 261.86x150@1048.14,2146.38 row gap=10px
+                  div 101.86x19.2@1048.14,2211.77 col
+                    p 101.86x19.2@1048.14,2211.77 F6 "Misc Projects"
+                  div 150x150@1160,2146.38
+                    div 150x150@1160,2146.38
+                      div 150x150@1160,2146.38
+                        svg 150x150@1160,2146.38 LOTTIE
+                    a 150x150@1160,2146.38 href=./misc
+      div 0x0@720,2486.38
+      div 0x0@720,2486.38
+      div[Bot Nav Bar] 1440x240@0,2486.38
+        div[Variant 1] 1440x240@0,2486.38 row bg=#f8f2ed
+          div[Footer Content] 1200x240@120,2486.38 row pad=25px 62px 0px
+            div 118.94x26.41@182,2511.38 col
+              p 118.94x26.41@182,2511.38 F7 "Kyle Stiebel"
+            div[Right Stack] 310.63x20@947.38,2511.38 row gap=30px
+              a[Mail] 161x19.2@947.38,2511.77 row gap=8px href=mailto:mail@kylestbl.com
+                div[Mail Icon] 18x15@947.38,2513.86
+                  div 18x15@947.38,2513.86
+                    svg 18x15@947.38,2513.86
+                div 135x19.2@973.38,2511.77 col
+                  p 135x19.2@973.38,2511.77 F8 "mail@kylestbl.com"
+              div[Location] 119.63x20@1138.38,2511.38 row gap=8px
+                div[Pin Icon] 20x20@1138.38,2511.38
+                  div 20x20@1138.38,2511.38
+                    svg 20x20@1138.38,2511.38
+                div 91.63x19.2@1166.38,2511.77 col
+                  p 91.63x19.2@1166.38,2511.77 F8 "St. Louis, MO"
+    div 1440x0@0,2726.38
+  div 0x0@0,900
+    svg 0x0@0,911
+    svg 0x0@0,925

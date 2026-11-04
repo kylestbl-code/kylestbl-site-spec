@@ -1,0 +1,130 @@
+# /instagram-stickers  (measured at 1440px, page height 2313px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 30px/36px weight 700 #000000
+F3 = IBM Plex Sans Condensed 18px/21.6px weight 400 tracking 0.36px #191412
+F4 = Inter 16px/19.2px weight 400 #000000 align-center
+F5 = Inter 16px/19.2px weight 400 #000000 align-end
+F6 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F7 = Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+
+# Tree
+body 1440x2312.78@0,0 bg=#dccfc5
+  div 1440x2312.78@0,0
+    div 1440x2312.78@0,0 col bg=#dccfc5
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#f8f2ed
+          div[Nav Content] 1200x125@120,0 row pad=0px 0px 10px
+            div 437x153@120,-38
+              div 437x153@120,-38
+                div 437x153@120,-38
+                  svg 437x153@120,-38 LOTTIE
+              a 85x40@295.5,71 href=./
+            div 431x24@889,91 row gap=20px
+              div 46.09x24@1044.7,91 col
+                p 46.09x24@1044.7,91 href=./ F1 "Work"
+              div 53.5x24@1110.8,91 col
+                p 53.5x24@1110.8,91 href=./about F1 "About"
+      div 0x0@0,0
+        div[Page Stack] 1440x1947.78@0,125 col
+          div[Main Stack] 1080x1547.78@180,125 col gap=30px
+            div[Giphy + Text] 1080x590.78@180,125 col
+              div[Giphy Gifs] 950x480@245,125
+                div 850x465@295,140 row gap=10px
+                  div 420x420@295,162.5
+                    div[Playing] 420x420@295,162.5 r=10px
+                      div 420x420@295,162.5
+                        video 420x420@295,162.5 src=https://stream.mux.com/TQ2xKJZe004BqLD02lK2IxyQHDcPsRazkc6ZBcT8aK00SA/1080p.mp4
+                      div 420x420@295,162.5 row gap=10px op=0
+                  div 420x420@725,162.5
+                    div[Playing] 420x420@725,162.5 r=10px
+                      div 420x420@725,162.5
+                        video 420x420@725,162.5 src=https://stream.mux.com/01XCb78KM8YRLlkTE019D7jN8cRid3xYqCiAIU7Htm0001o/1080p.mp4
+                      div 420x420@725,162.5 row gap=10px op=0
+              div[Text Stack] 1080x110.78@180,605 col gap=10px
+                div 750x36@345,605 col
+                  h1 750x36@345,605 F2 "Instagram Stickers"
+                div 750x64.78@345,651 col
+                  p 750x64.78@345,651 href=https://giphy.com/Cardinals F3 "I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork from across the team’s histor…"
+            div 1080x268@180,745.78 col gap=10px
+              div 1080x268@180,745.78
+                div[Playing] 1080x268@180,745.78 r=10px
+                  div 1080x268@180,745.78
+                    video 1080x268@180,745.78 src=https://stream.mux.com/GzEG6TK9cmsrZVyZ02AV442WIX8JwGlI9D0000SG6j6FsI/720p.mp4
+                  div 1080x268@180,745.78 row gap=10px op=0
+            div[Giphy Gifs 4] 850x629@295,1043.78 row gap=10px
+              div[Video Stack (Radius)] 340x628.81@295,1043.78 row bg=#bbddff r=10px
+                div 340x628.81@295,1043.78
+                  div 340x628.81@295,1043.78 bg=#000000
+                    video 340x628.81@295,1043.78 src=https://stream.mux.com/UE9XbXu3iQUCzCoTbFZCb6iqMRmkI0246HEb00JsodBfQ/1080p.mp4
+                    button 84x84@423,1316.19 row bg=#171614 r=999px
+                      span 48x48@443,1334.19 row
+                        svg 48x48@443,1334.19
+              div 510x629@645,1043.78 col gap=10px
+                div[Text Stack] 500x157@650,1043.78 col gap=8px
+                  div 473x36@663.5,1043.78 col
+                    h1 473x36@663.5,1043.78 F2 "Specs"
+                  div 473x113@663.5,1087.78 col
+                    p 473x86.38@663.5,1087.78 F3 "Each sticker was kept under 5 MB and animated at 15 fps. Built from vector artwork and using basic After Effects tools,…"
+                div 498x629@651,1210.78 col gap=10px
+                  div 550x140@625,1210.78
+                    div[Paused] 550x140@625,1210.78 r=10px
+                      div 550x140@625,1210.78
+                        video 550x140@625,1210.78 src=https://stream.mux.com/qAIqMl2pLv4MvLUTb02nBY77osmz01O94R02G1zztMK9Wk/720p.mp4
+                      div 550x140@625,1210.78 row gap=10px op=0
+                  div[Two Square Stack] 550x270@625,1360.78 row
+                    div 270x270@630,1360.78
+                      div[Paused] 270x270@630,1360.78 r=10px
+                        div 270x270@630,1360.78
+                          video 270x270@630,1360.78 src=https://stream.mux.com/LwCQ7r8zrZKObAmRFgX4uIeM2CrBvj3tFuPhEgBzr00s/1080p.mp4
+                        div 270x270@630,1360.78 row gap=10px op=0
+                    div 270x270@900,1360.78
+                      div[Paused] 270x270@900,1360.78 r=10px
+                        div 270x270@900,1360.78
+                          video 270x270@900,1360.78 src=https://stream.mux.com/lk8j9s1OHVk9ym9A01hcIVfdbUlVpbBTgNs1NsV01Fbqw/1080p.mp4
+                        div 270x270@900,1360.78 row gap=10px op=0
+          div 1200x400@120,1672.78
+            div[Variant 1] 1200x400@120,1672.78 col gap=10px
+              div[SPACER] 1200x50@120,1672.78
+              div 1200x400@120,1732.78 row pad=0px 10px
+                div[Left Stack] 276.36x150@130,1732.78 row gap=10px
+                  div 150x150@130,1732.78
+                    div 150x150@130,1732.78
+                      div 150x150@130,1732.78
+                        svg 150x150@130,1732.78 LOTTIE
+                    a 150x150@130,1732.78 href=./bigarchmarch
+                  div 116.36x19.2@290,1798.17 col
+                    p 116.36x19.2@290,1798.17 F4 "Big Arch March"
+                div[Right Stack] 247.61x150@1062.39,1732.78 row gap=10px
+                  div 87.61x19.2@1062.39,1798.17 col
+                    p 87.61x19.2@1062.39,1798.17 F5 "Time To Fly"
+                  div 150x150@1160,1732.78
+                    div 150x150@1160,1732.78
+                      div 150x150@1160,1732.78
+                        svg 150x150@1160,1732.78 LOTTIE
+                    a 150x150@1160,1732.78 href=./timetofly
+      div 0x0@720,2072.78
+      div 0x0@720,2072.78
+      div[Bot Nav Bar] 1440x240@0,2072.78
+        div[Variant 1] 1440x240@0,2072.78 row bg=#dccfc5
+          div[Footer Content] 1200x240@120,2072.78 row pad=25px 62px 0px
+            div 118.94x26.41@182,2097.78 col
+              p 118.94x26.41@182,2097.78 F6 "Kyle Stiebel"
+            div[Right Stack] 310.63x20@947.38,2097.78 row gap=30px
+              a[Mail] 161x19.2@947.38,2098.17 row gap=8px href=mailto:mail@kylestbl.com
+                div[Mail Icon] 18x15@947.38,2100.27
+                  div 18x15@947.38,2100.27
+                    svg 18x15@947.38,2100.27
+                div 135x19.2@973.38,2098.17 col
+                  p 135x19.2@973.38,2098.17 F7 "mail@kylestbl.com"
+              div[Location] 119.63x20@1138.38,2097.78 row gap=8px
+                div[Pin Icon] 20x20@1138.38,2097.78
+                  div 20x20@1138.38,2097.78
+                    svg 20x20@1138.38,2097.78
+                div 91.63x19.2@1166.38,2098.17 col
+                  p 91.63x19.2@1166.38,2098.17 F7 "St. Louis, MO"
+    div 1440x0@0,2312.78
+  div 0x0@0,900
+    svg 0x0@0,911
+    svg 0x0@0,925

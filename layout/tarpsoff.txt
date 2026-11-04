@@ -1,0 +1,166 @@
+# /tarpsoff  (measured at 1440px, page height 3284px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 30px/36px weight 700 #000000
+F3 = IBM Plex Sans Condensed 18px/21.6px weight 400 tracking 0.36px #191412
+F4 = Cooper Hewitt 18px/28.8px weight 700 #ffffff align-center
+F5 = Cooper Hewitt 30px/36px weight 700 #000000 align-center
+F6 = Inter 16px/19.2px weight 400 #000000 align-center
+F7 = Inter 16px/19.2px weight 400 #000000 align-end
+F8 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F9 = Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+
+# Tree
+body 1440x3283.94@0,0 bg=#f8f2ed
+  div 1440x3283.94@0,0
+    div 1440x3283.94@0,0 col bg=#f8f2ed
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#3b9bcc
+          div[Nav Content] 1200x125@120,0 row pad=0px 0px 10px
+            div 437x153@120,-38
+              div 437x153@120,-38
+                div 437x153@120,-38
+                  svg 437x153@120,-38 LOTTIE
+              a 85x40@295.5,71 href=./
+            div 431x24@889,91 row gap=20px
+              div 46.09x24@1044.7,91 col
+                p 46.09x24@1044.7,91 href=./ F1 "Work"
+              div 53.5x24@1110.8,91 col
+                p 53.5x24@1110.8,91 href=./about F1 "About"
+      div 0x0@0,0
+        div[Page Stack] 1440x2918.94@0,125 col
+          div[Main Stack] 1080x2518.94@180,125 col gap=30px pad=30px 0px 0px
+            div 800x450@320,155
+              div 800x450@320,155 bg=#000000
+                video 800x450@320,155 src=https://stream.mux.com/KAU9HuCansBeEp56dfWpwyjBGTipj3mNk1VNB02bCq5Q/1080p.mp4
+                button 84x84@678,338 row bg=#171614 r=999px
+                  span 48x48@698,356 row
+                    svg 48x48@698,356
+            div[Text Stack] 1080x110.78@180,635 col gap=10px
+              div 750x36@345,635 col
+                h1 750x36@345,635 F2 "Tarps Off"
+              div 750x64.78@345,681 col
+                p 750x64.78@345,681 F3 "I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style atte…"
+            div 1080x1051.88@180,775.78 col gap=15px
+              div[Gif Grid 1080] 1080x300@180,775.78 row gap=0px 15px
+                div 400x300@180,775.78
+                  div[Playing] 400x300@180,775.78 r=10px
+                    div 400x300@180,775.78
+                      video 400x300@180,775.78 src=https://stream.mux.com/A74eJVD00P6gR31FUsKEy5fkGVdhu13glOeDs02Oz4m64/1080p.mp4
+                    div 400x300@180,775.78 row gap=10px op=0
+                div 665x300@595,775.78
+                  div[Playing] 665x300@595,775.78 r=10px
+                    div 665x300@595,775.78
+                      video 665x300@595,775.78 src=https://stream.mux.com/oz7p01ayZ0202cNFlIJ11X2r0000ffqnabp34qsXzfO1fdlk/1080p.mp4
+                    div 665x300@595,775.78 row gap=10px op=0
+              div[Gif Grid 1080] 1080x322.5@180,1090.78 row gap=0px 10px
+                div 200x322.5@180,1090.78 bg=#bbddff r=10px
+                  div 200x322.5@180,1090.78
+                    div 200x322.5@180,1090.78
+                      img 200x322.5@180,1090.78 src=https://framerusercontent.com/images/iBVm3npu0VnfgFUoWgovVrn0Q.png?width=730&height=1050
+                    div 180x230.38@190,1136.84 col
+                      h4 180x230.38@190,1136.84 F4 "The towels were animated using a C4D physics simulation (simple arm rig + hand collision), then composited onto recreat…"
+                div 430x322.5@390,1090.78
+                  div[Playing] 430x322.5@390,1090.78 r=10px
+                    div 430x322.5@390,1090.78
+                      video 430x322.5@390,1090.78 src=https://stream.mux.com/GjQqNqmxLJ5bAgKMAqobvSImXiT0202pKRruF8vlT6y8Q/1080p.mp4
+                    div 430x322.5@390,1090.78 row gap=10px op=0
+                div 430x322.5@830,1090.78
+                  div[Playing] 430x322.5@830,1090.78 r=10px
+                    div 430x322.5@830,1090.78
+                      video 430x322.5@830,1090.78 src=https://stream.mux.com/0019Asg8Fuo01mSmjz1xOn65pC6HKKL6aomuGbLHQZgrU/1080p.mp4
+                    div 430x322.5@830,1090.78 row gap=10px op=0
+              div[Gif Grid 1080] 1080x399.38@180,1428.28 grid gap=0px 15px
+                div 532.5x399.38@180,1428.28 col gap=0px normal
+                  div 532.5x399.38@180,1428.28
+                    div[Playing] 532.5x399.38@180,1428.28 r=10px
+                      div 532.5x399.38@180,1428.28
+                        video 532.5x399.38@180,1428.28 src=https://stream.mux.com/MeD3UVEbQOwu4zaSt02H3mLmwtBF00medYKcD02obHIuYE/1080p.mp4
+                      div 532.5x399.38@180,1428.28 row gap=10px op=0
+                div 532.5x399.38@727.5,1428.28 col gap=0px normal
+                  div 532.5x399.38@727.5,1428.28
+                    div[Playing] 532.5x399.38@727.5,1428.28 r=10px
+                      div 532.5x399.38@727.5,1428.28
+                        video 532.5x399.38@727.5,1428.28 src=https://stream.mux.com/ZMRtnsrCwuQL6InjKtCuXxSwZi2dMNx6yk2Z8IavLCQ/1080p.mp4
+                      div 532.5x399.38@727.5,1428.28 row gap=10px op=0
+            div 525x36@457.5,1857.66 col
+              h1 525x36@457.5,1857.66 F5 "Frames + References"
+            div[Image Grid 1080] 1080x720.28@180,1923.66 col gap=10px
+              div[3 Stack] 1080x199@180,1923.66 row gap=10px
+                div[2:1 Image] 353x199@180,1923.66 bg=#f8f2ed
+                  div 353x199@180,1923.66
+                    div 353x199@180,1923.66
+                      img 353x199@180,1923.66 src=https://framerusercontent.com/images/GrDlJQoFDmktptrcIp0AU4uo.jpg?width=1848&height=924
+                div[2:1 Image] 354x198@543,1924.16 bg=#f8f2ed
+                  div 354x198@543,1924.16
+                    div 354x198@543,1924.16
+                      img 354x198@543,1924.16 src=https://framerusercontent.com/images/l5GtsfACVIaCz1NZe18AYKNkPxY.jpg?width=1848&height=924
+                div[16:9 Image] 353x199@907,1923.66 bg=#f8f2ed
+                  div 353x199@907,1923.66
+                    div 353x199@907,1923.66
+                      img 353x199@907,1923.66 src=https://framerusercontent.com/images/ngwqlaXG6ZLWDhwF1OSZNUvkulU.jpg?width=1848&height=924
+              div[2 Stack] 1080x302@180,2132.66 row gap=10px
+                div[16: 9 Image] 535x301.59@180,2132.86 bg=#ffab66
+                  div 535x301.59@180,2132.86
+                    div 535x301.59@180,2132.86
+                      img 535x301.59@180,2132.86 src=https://framerusercontent.com/images/Ctrga0Q3t8EzMlHqugud3KIHzfE.jpg?width=6000&height=4000
+                div 535x302@725,2132.66
+                  div 535x302@725,2132.66
+                    img 535x302@725,2132.66 src=https://framerusercontent.com/images/iXZJofr0VLO7fO88zZWllnA5DQA.jpg?width=1920&height=1080
+              div[2 Stack] 1080x199.28@180,2444.66 row gap=10px
+                div 353.5x199.28@180,2444.66
+                  div 353.5x199.28@180,2444.66
+                    img 353.5x199.28@180,2444.66 src=https://framerusercontent.com/images/rFe5bIHWwtRIyRabZ7ehOfZL9A.jpg?width=1920&height=1080
+                div[2:1 Image] 353x199@543.5,2444.8 bg=#f8f2ed
+                  div 353x199@543.5,2444.8
+                    div 353x199@543.5,2444.8
+                      img 353x199@543.5,2444.8 src=https://framerusercontent.com/images/n9d6oCRZ5J6FIbItX7wsNpi4eCI.jpg?width=1848&height=924
+                div[16:9 Image] 353.5x199.28@906.5,2444.66 bg=#f8f2ed
+                  div 353.5x199.28@906.5,2444.66
+                    div 353.5x199.28@906.5,2444.66
+                      img 353.5x199.28@906.5,2444.66 src=https://framerusercontent.com/images/PY4un7vT0foF71klyHjvf8BVBw.jpg?width=1848&height=924
+          div 1200x400@120,2643.94
+            div[Variant 1] 1200x400@120,2643.94 col gap=10px
+              div[SPACER] 1200x50@120,2643.94
+              div 1200x400@120,2703.94 row pad=0px 10px
+                div[Left Stack] 307.67x150@130,2703.94 row gap=10px
+                  div 150x150@130,2703.94
+                    div 150x150@130,2703.94
+                      div 150x150@130,2703.94
+                        svg 150x150@130,2703.94 LOTTIE
+                    a 150x150@130,2703.94 href=./2026pregame
+                  div 147.67x19.2@290,2769.33 col
+                    p 147.67x19.2@290,2769.33 F6 "Pregame Segments"
+                div[Right Stack] 276.36x150@1033.64,2703.94 row gap=10px
+                  div 116.36x19.2@1033.64,2769.33 col
+                    p 116.36x19.2@1033.64,2769.33 F7 "Big Arch March"
+                  div 150x150@1160,2703.94
+                    div 150x150@1160,2703.94
+                      div 150x150@1160,2703.94
+                        svg 150x150@1160,2703.94 LOTTIE
+                    a 150x150@1160,2703.94 href=./bigarchmarch
+      div 0x0@720,3043.94
+      div 0x0@720,3043.94
+      div[Bot Nav Bar] 1440x240@0,3043.94
+        div[Variant 1] 1440x240@0,3043.94 row bg=#f8f2ed
+          div[Footer Content] 1200x240@120,3043.94 row pad=25px 62px 0px
+            div 118.94x26.41@182,3068.94 col
+              p 118.94x26.41@182,3068.94 F8 "Kyle Stiebel"
+            div[Right Stack] 310.63x20@947.38,3068.94 row gap=30px
+              a[Mail] 161x19.2@947.38,3069.33 row gap=8px href=mailto:mail@kylestbl.com
+                div[Mail Icon] 18x15@947.38,3071.42
+                  div 18x15@947.38,3071.42
+                    svg 18x15@947.38,3071.42
+                div 135x19.2@973.38,3069.33 col
+                  p 135x19.2@973.38,3069.33 F9 "mail@kylestbl.com"
+              div[Location] 119.63x20@1138.38,3068.94 row gap=8px
+                div[Pin Icon] 20x20@1138.38,3068.94
+                  div 20x20@1138.38,3068.94
+                    svg 20x20@1138.38,3068.94
+                div 91.63x19.2@1166.38,3069.33 col
+                  p 91.63x19.2@1166.38,3069.33 F9 "St. Louis, MO"
+    div 1440x0@0,3283.94
+  div 0x0@0,900
+    svg 0x0@0,911
+    svg 0x0@0,925
