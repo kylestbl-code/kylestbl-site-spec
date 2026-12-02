@@ -9,7 +9,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -17,15 +17,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -37,7 +37,7 @@
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals."
    },
    {
     "name": "og:image",
@@ -53,7 +53,7 @@
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals."
    },
    {
     "name": "twitter:image",
@@ -66,22 +66,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/"
    }
   ],
   "jsonLd": []
  },
  "/openingday2026": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Opening Day 2026 | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -90,7 +98,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -98,15 +106,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A looping animation for Major League Baseball’s Opening Day 2026."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -114,11 +122,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Opening Day 2026 | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A looping animation for Major League Baseball’s Opening Day 2026."
    },
    {
     "name": "og:image",
@@ -130,11 +138,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Opening Day 2026 | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A looping animation for Major League Baseball’s Opening Day 2026."
    },
    {
     "name": "twitter:image",
@@ -147,22 +155,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/openingday2026"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/openingday2026"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/openingday2026"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/openingday2026"
    }
   ],
   "jsonLd": []
  },
  "/about": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "About | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -171,7 +187,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -179,15 +195,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -195,11 +211,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "About | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch."
    },
    {
     "name": "og:image",
@@ -211,11 +227,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "About | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch."
    },
    {
     "name": "twitter:image",
@@ -228,22 +244,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/about"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/about"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/about"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/about"
    }
   ],
   "jsonLd": []
  },
  "/shoutvideo": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Shout Video | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -252,7 +276,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -260,15 +284,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "The Shout between-innings music video for the Cardinals, compositing green-screen Team Fredbird performances, fan footage and animation, cut with live crowd shots."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -276,11 +300,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Shout Video | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "The Shout between-innings music video for the Cardinals, compositing green-screen Team Fredbird performances, fan footage and animation, cut with live crowd shots."
    },
    {
     "name": "og:image",
@@ -292,11 +316,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Shout Video | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "The Shout between-innings music video for the Cardinals, compositing green-screen Team Fredbird performances, fan footage and animation, cut with live crowd shots."
    },
    {
     "name": "twitter:image",
@@ -309,22 +333,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/shoutvideo"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/shoutvideo"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/shoutvideo"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/shoutvideo"
    }
   ],
   "jsonLd": []
  },
  "/misc": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Misc Projects | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -333,7 +365,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -341,15 +373,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A grab bag of Cardinals work: a circus-themed Top 3, hair-on-fire VFX, the Kids Sunday Dance Cam and broadcast promo elements."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -357,11 +389,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Misc Projects | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A grab bag of Cardinals work: a circus-themed Top 3, hair-on-fire VFX, the Kids Sunday Dance Cam and broadcast promo elements."
    },
    {
     "name": "og:image",
@@ -373,11 +405,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Misc Projects | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A grab bag of Cardinals work: a circus-themed Top 3, hair-on-fire VFX, the Kids Sunday Dance Cam and broadcast promo elements."
    },
    {
     "name": "twitter:image",
@@ -390,22 +422,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/misc"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/misc"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/misc"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/misc"
    }
   ],
   "jsonLd": []
  },
  "/brand-motion": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Brand Motion | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -414,7 +454,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -422,15 +462,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Brand motion for the Cardinals: a shared Animation Library to help manage motion design standards across the brand."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -438,11 +478,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Brand Motion | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Brand motion for the Cardinals: a shared Animation Library to help manage motion design standards across the brand."
    },
    {
     "name": "og:image",
@@ -454,11 +494,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Brand Motion | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Brand motion for the Cardinals: a shared Animation Library to help manage motion design standards across the brand."
    },
    {
     "name": "twitter:image",
@@ -471,22 +511,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/brand-motion"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/brand-motion"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/brand-motion"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/brand-motion"
    }
   ],
   "jsonLd": []
  },
  "/holiday-ecard": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Holiday E-Card | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -495,7 +543,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -503,15 +551,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "An animated Holiday E-Card for Cardinals season ticket holders."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -519,11 +567,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Holiday E-Card | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "An animated Holiday E-Card for Cardinals season ticket holders."
    },
    {
     "name": "og:image",
@@ -535,11 +583,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Holiday E-Card | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "An animated Holiday E-Card for Cardinals season ticket holders."
    },
    {
     "name": "twitter:image",
@@ -552,22 +600,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/holiday-ecard"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/holiday-ecard"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/holiday-ecard"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/holiday-ecard"
    }
   ],
   "jsonLd": []
  },
  "/2026pregame": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Pregame Segments 2026 | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -576,7 +632,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -584,15 +640,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A motion graphics template for rotating pregame segments."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -600,11 +656,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Pregame Segments 2026 | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A motion graphics template for rotating pregame segments."
    },
    {
     "name": "og:image",
@@ -616,11 +672,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Pregame Segments 2026 | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "A motion graphics template for rotating pregame segments."
    },
    {
     "name": "twitter:image",
@@ -633,22 +689,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/2026pregame"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/2026pregame"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/2026pregame"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/2026pregame"
    }
   ],
   "jsonLd": []
  },
  "/ks-headshots": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Kids Sunday Player Headshots | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -657,7 +721,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -665,15 +729,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "St. Louis Cardinals player headshots in the Kids Sunday theme."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -681,11 +745,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Kids Sunday Player Headshots | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "St. Louis Cardinals player headshots in the Kids Sunday theme."
    },
    {
     "name": "og:image",
@@ -697,11 +761,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Kids Sunday Player Headshots | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "St. Louis Cardinals player headshots in the Kids Sunday theme."
    },
    {
     "name": "twitter:image",
@@ -714,22 +778,30 @@
   ],
   "links": [
    {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/ks-headshots"
-   },
-   {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
    },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/ks-headshots"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/ks-headshots"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/ks-headshots"
    }
   ],
   "jsonLd": []
  },
  "/playfreebird": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+  "title": "Play Free Bird & DAWG Boards | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -738,7 +810,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -746,15 +818,15 @@
    },
    {
     "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Win-celebration boards built around “Free Bird,” drawing on Americana and ’70s rock posters, plus the meaner DAWG home-run boards for the Cardinals."
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -762,11 +834,11 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Play Free Bird & DAWG Boards | Kyle Stiebel"
    },
    {
     "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Win-celebration boards built around “Free Bird,” drawing on Americana and ’70s rock posters, plus the meaner DAWG home-run boards for the Cardinals."
    },
    {
     "name": "og:image",
@@ -778,11 +850,11 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Play Free Bird & DAWG Boards | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
+    "content": "Win-celebration boards built around “Free Bird,” drawing on Americana and ’70s rock posters, plus the meaner DAWG home-run boards for the Cardinals."
    },
    {
     "name": "twitter:image",
@@ -795,9 +867,94 @@
   ],
   "links": [
    {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+   },
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
     "rel": "canonical",
     "href": "https://www.kylestbl.com/playfreebird"
    },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/playfreebird"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/playfreebird"
+   }
+  ],
+  "jsonLd": []
+ },
+ "/bigarchmarch": {
+  "title": "Big Arch March | Kyle Stiebel",
+  "lang": "en-US",
+  "metas": [
+   {
+    "name": "viewport",
+    "content": "width=1200"
+   },
+   {
+    "name": "generator",
+    "content": "Framer b01dfd3"
+   },
+   {
+    "name": "og:url",
+    "content": "https://www.kylestbl.com/bigarchmarch"
+   },
+   {
+    "name": "description",
+    "content": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other."
+   },
+   {
+    "name": "framer-search-index",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
+   },
+   {
+    "name": "framer-search-index-fallback",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
+   },
+   {
+    "name": "og:type",
+    "content": "website"
+   },
+   {
+    "name": "og:title",
+    "content": "Big Arch March | Kyle Stiebel"
+   },
+   {
+    "name": "og:description",
+    "content": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other."
+   },
+   {
+    "name": "og:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Big Arch March | Kyle Stiebel"
+   },
+   {
+    "name": "twitter:description",
+    "content": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other."
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "robots",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "links": [
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
@@ -805,6 +962,285 @@
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/bigarchmarch"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/bigarchmarch"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/bigarchmarch"
+   }
+  ],
+  "jsonLd": []
+ },
+ "/tarpsoff": {
+  "title": "Tarps Off | Kyle Stiebel",
+  "lang": "en-US",
+  "metas": [
+   {
+    "name": "viewport",
+    "content": "width=1200"
+   },
+   {
+    "name": "generator",
+    "content": "Framer b01dfd3"
+   },
+   {
+    "name": "og:url",
+    "content": "https://www.kylestbl.com/tarpsoff"
+   },
+   {
+    "name": "description",
+    "content": "Tarps Off ballpark boards for the Cardinals: loose, comedic animation with C4D-simulated towels, made to play alongside live shots of the crowd."
+   },
+   {
+    "name": "framer-search-index",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
+   },
+   {
+    "name": "framer-search-index-fallback",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
+   },
+   {
+    "name": "og:type",
+    "content": "website"
+   },
+   {
+    "name": "og:title",
+    "content": "Tarps Off | Kyle Stiebel"
+   },
+   {
+    "name": "og:description",
+    "content": "Tarps Off ballpark boards for the Cardinals: loose, comedic animation with C4D-simulated towels, made to play alongside live shots of the crowd."
+   },
+   {
+    "name": "og:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Tarps Off | Kyle Stiebel"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Tarps Off ballpark boards for the Cardinals: loose, comedic animation with C4D-simulated towels, made to play alongside live shots of the crowd."
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "robots",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "links": [
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+   },
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/tarpsoff"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/tarpsoff"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/tarpsoff"
+   }
+  ],
+  "jsonLd": []
+ },
+ "/timetofly": {
+  "title": "Time To Fly | Kyle Stiebel",
+  "lang": "en-US",
+  "metas": [
+   {
+    "name": "viewport",
+    "content": "width=1200"
+   },
+   {
+    "name": "generator",
+    "content": "Framer b01dfd3"
+   },
+   {
+    "name": "og:url",
+    "content": "https://www.kylestbl.com/timetofly"
+   },
+   {
+    "name": "description",
+    "content": "Time To Fly big moment boards for the Cardinals, combining volumetric clouds and heavy grain for a rough, grungy look."
+   },
+   {
+    "name": "framer-search-index",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
+   },
+   {
+    "name": "framer-search-index-fallback",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
+   },
+   {
+    "name": "og:type",
+    "content": "website"
+   },
+   {
+    "name": "og:title",
+    "content": "Time To Fly | Kyle Stiebel"
+   },
+   {
+    "name": "og:description",
+    "content": "Time To Fly big moment boards for the Cardinals, combining volumetric clouds and heavy grain for a rough, grungy look."
+   },
+   {
+    "name": "og:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Time To Fly | Kyle Stiebel"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Time To Fly big moment boards for the Cardinals, combining volumetric clouds and heavy grain for a rough, grungy look."
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "robots",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "links": [
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+   },
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/timetofly"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/timetofly"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/timetofly"
+   }
+  ],
+  "jsonLd": []
+ },
+ "/instagram-stickers": {
+  "title": "Instagram Stickers | Kyle Stiebel",
+  "lang": "en-US",
+  "metas": [
+   {
+    "name": "viewport",
+    "content": "width=1200"
+   },
+   {
+    "name": "generator",
+    "content": "Framer b01dfd3"
+   },
+   {
+    "name": "og:url",
+    "content": "https://www.kylestbl.com/instagram-stickers"
+   },
+   {
+    "name": "description",
+    "content": "Animated Instagram stickers featuring Cardinals logos and vintage brand artwork, kept under 5 MB at 15 fps. Find them on the Cardinals GIPHY page."
+   },
+   {
+    "name": "framer-search-index",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
+   },
+   {
+    "name": "framer-search-index-fallback",
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
+   },
+   {
+    "name": "og:type",
+    "content": "website"
+   },
+   {
+    "name": "og:title",
+    "content": "Instagram Stickers | Kyle Stiebel"
+   },
+   {
+    "name": "og:description",
+    "content": "Animated Instagram stickers featuring Cardinals logos and vintage brand artwork, kept under 5 MB at 15 fps. Find them on the Cardinals GIPHY page."
+   },
+   {
+    "name": "og:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   },
+   {
+    "name": "twitter:title",
+    "content": "Instagram Stickers | Kyle Stiebel"
+   },
+   {
+    "name": "twitter:description",
+    "content": "Animated Instagram stickers featuring Cardinals logos and vintage brand artwork, kept under 5 MB at 15 fps. Find them on the Cardinals GIPHY page."
+   },
+   {
+    "name": "twitter:image",
+    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+   },
+   {
+    "name": "robots",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "links": [
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+   },
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/instagram-stickers"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/instagram-stickers"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/instagram-stickers"
    }
   ],
   "jsonLd": []
@@ -819,7 +1255,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
@@ -831,11 +1267,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -871,26 +1307,34 @@
    },
    {
     "name": "robots",
-    "content": "max-image-preview:large"
+    "content": "noindex"
    }
   ],
   "links": [
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+   },
+   {
+    "rel": "icon",
+    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
    {
     "rel": "canonical",
     "href": "https://www.kylestbl.com/dawgs"
    },
    {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/dawgs"
    },
    {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/dawgs"
    }
   ],
   "jsonLd": []
  },
- "/bigarchmarch": {
+ "/page": {
   "title": "Kyle Stiebel | Motion Design Portfolio",
   "lang": "en-US",
   "metas": [
@@ -900,11 +1344,11 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
-    "content": "https://www.kylestbl.com/bigarchmarch"
+    "content": "https://www.kylestbl.com/page"
    },
    {
     "name": "description",
@@ -912,11 +1356,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -952,14 +1396,10 @@
    },
    {
     "name": "robots",
-    "content": "max-image-preview:large"
+    "content": "noindex"
    }
   ],
   "links": [
-   {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/bigarchmarch"
-   },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
@@ -967,12 +1407,24 @@
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+   },
+   {
+    "rel": "canonical",
+    "href": "https://www.kylestbl.com/page"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/page"
+   },
+   {
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/page"
    }
   ],
   "jsonLd": []
  },
- "/tarpsoff": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
+ "/style": {
+  "title": "Style | Kyle Stiebel",
   "lang": "en-US",
   "metas": [
    {
@@ -981,11 +1433,11 @@
    },
    {
     "name": "generator",
-    "content": "Framer 1683339"
+    "content": "Framer b01dfd3"
    },
    {
     "name": "og:url",
-    "content": "https://www.kylestbl.com/tarpsoff"
+    "content": "https://www.kylestbl.com/style"
    },
    {
     "name": "description",
@@ -993,11 +1445,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-MyIhg10Oe01O.json"
    },
    {
     "name": "og:type",
@@ -1005,7 +1457,7 @@
    },
    {
     "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Style | Kyle Stiebel"
    },
    {
     "name": "og:description",
@@ -1021,7 +1473,7 @@
    },
    {
     "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
+    "content": "Style | Kyle Stiebel"
    },
    {
     "name": "twitter:description",
@@ -1033,14 +1485,10 @@
    },
    {
     "name": "robots",
-    "content": "max-image-preview:large"
+    "content": "noindex"
    }
   ],
   "links": [
-   {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/tarpsoff"
-   },
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
@@ -1048,168 +1496,18 @@
    {
     "rel": "icon",
     "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
-   }
-  ],
-  "jsonLd": []
- },
- "/timetofly": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
-  "lang": "en-US",
-  "metas": [
-   {
-    "name": "viewport",
-    "content": "width=1200"
    },
-   {
-    "name": "generator",
-    "content": "Framer 1683339"
-   },
-   {
-    "name": "og:url",
-    "content": "https://www.kylestbl.com/timetofly"
-   },
-   {
-    "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
-   },
-   {
-    "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
-   },
-   {
-    "name": "og:type",
-    "content": "website"
-   },
-   {
-    "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
-   },
-   {
-    "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "og:image",
-    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
-   },
-   {
-    "name": "twitter:card",
-    "content": "summary_large_image"
-   },
-   {
-    "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
-   },
-   {
-    "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "twitter:image",
-    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
-   },
-   {
-    "name": "robots",
-    "content": "max-image-preview:large"
-   }
-  ],
-  "links": [
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/timetofly"
+    "href": "https://www.kylestbl.com/style"
    },
    {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/style"
    },
    {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
-   }
-  ],
-  "jsonLd": []
- },
- "/instagram-stickers": {
-  "title": "Kyle Stiebel | Motion Design Portfolio",
-  "lang": "en-US",
-  "metas": [
-   {
-    "name": "viewport",
-    "content": "width=1200"
-   },
-   {
-    "name": "generator",
-    "content": "Framer 1683339"
-   },
-   {
-    "name": "og:url",
-    "content": "https://www.kylestbl.com/instagram-stickers"
-   },
-   {
-    "name": "description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json"
-   },
-   {
-    "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-GCczIitOHb9N.json"
-   },
-   {
-    "name": "og:type",
-    "content": "website"
-   },
-   {
-    "name": "og:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
-   },
-   {
-    "name": "og:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "og:image",
-    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
-   },
-   {
-    "name": "twitter:card",
-    "content": "summary_large_image"
-   },
-   {
-    "name": "twitter:title",
-    "content": "Kyle Stiebel | Motion Design Portfolio"
-   },
-   {
-    "name": "twitter:description",
-    "content": "Motion Designer based in St. Louis, Missouri."
-   },
-   {
-    "name": "twitter:image",
-    "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
-   },
-   {
-    "name": "robots",
-    "content": "max-image-preview:large"
-   }
-  ],
-  "links": [
-   {
-    "rel": "canonical",
-    "href": "https://www.kylestbl.com/instagram-stickers"
-   },
-   {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/kKmC5tNjd1hYQdaTCePncL6k.png"
-   },
-   {
-    "rel": "icon",
-    "href": "https://framerusercontent.com/images/KoLlaKXKK61y258SbSmH941CAmQ.png"
+    "rel": "alternate",
+    "href": "https://www.kylestbl.com/style"
    }
   ],
   "jsonLd": []

@@ -10,8 +10,9 @@
   const VIEWPORT = { width: 1440, height: 900 };
   const SETTLE_MS = 3000; // Home covers finish fading at about 1.2s.
   const SCROLL_STEP_MS = 120;
-  // Possible published pages that are not in the sitemap.
-  const EXTRA_PATHS = ["/page", "/page2"];
+  // Published pages that are not in the sitemap. Pages hidden from search
+  // (/dawgs, /page, /style) are left out of it, so list them here.
+  const EXTRA_PATHS = ["/dawgs", "/page", "/page2", "/style"];
 
   const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
   const round = (n) => Math.round(n * 100) / 100;

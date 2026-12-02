@@ -1,10 +1,10 @@
 {
- "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-iHNyntw47sO5.json",
+ "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json",
  "data": {
   "/instagram-stickers": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Instagram Stickers | Kyle Stiebel",
+   "description": "Animated Instagram stickers featuring Cardinals logos and vintage brand artwork, kept under 5 MB at 15 fps. Find them on the Cardinals GIPHY page.",
    "keywords": "",
    "h1": [
     "Instagram Stickers",
@@ -18,21 +18,20 @@
    "p": [
     "Work",
     "About",
-    "I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork from across the team’s history, including the primary mark and vintage brand graphics. These stickers can be found on the Cardinals GIPHY page, alongside additional work created by my colleagues.",
+    "I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork from across the team’s history, including the primary mark and vintage brand graphics.",
+    "These stickers can be found on the Cardinals GIPHY page, alongside additional work created by my colleagues.",
     "Each sticker was kept under 5 MB and animated at 15 fps. Built from vector artwork and using basic After Effects tools, the animations feature limited frames, colors, and effects to stay fast and readable at small sizes.",
     "Big Arch March",
     "Time To Fly",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/instagram-stickers"
   },
   "/timetofly": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Time To Fly | Kyle Stiebel",
+   "description": "Time To Fly big moment boards for the Cardinals, combining volumetric clouds and heavy grain for a rough, grungy look.",
    "keywords": "",
    "h1": [
     "Time To Fly",
@@ -49,17 +48,42 @@
     "I designed and animated the Time To Fly big moment boards, combining volumetric clouds and heavy grain to give it a rough, grungy aesthetic. Speaker warning.",
     "Instagram Stickers",
     "Shout Video",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/timetofly"
   },
+  "/tarpsoff": {
+   "version": 1,
+   "title": "Tarps Off | Kyle Stiebel",
+   "description": "Tarps Off ballpark boards for the Cardinals: loose, comedic animation with C4D-simulated towels, made to play alongside live shots of the crowd.",
+   "keywords": "",
+   "h1": [
+    "Tarps Off",
+    "Frames + References"
+   ],
+   "h2": [],
+   "h3": [],
+   "h4": [
+    "The towels were animated using a C4D physics simulation (simple arm rig + hand collision), then composited onto recreated arms in After Effects ↓"
+   ],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "About",
+    "I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style attempts to match the energy of a group of shirtless men scream-cheering at a baseball game.",
+    "Pregame Segments",
+    "Big Arch March",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/tarpsoff"
+  },
   "/bigarchmarch": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Big Arch March | Kyle Stiebel",
+   "description": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
    "keywords": "",
    "h1": [
     "Big Arch March",
@@ -76,73 +100,42 @@
     "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
     "Tarps Off",
     "Instagram Stickers",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/bigarchmarch"
   },
-  "/tarpsoff": {
+  "/ks-headshots": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Kids Sunday Player Headshots | Kyle Stiebel",
+   "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
    "keywords": "",
    "h1": [
-    "Tarps Off",
-    "Frames + References"
+    "Kids Sunday Player Headshots",
+    "Frames"
    ],
    "h2": [],
-   "h3": [],
-   "h4": [
-    "The towels were animated using a C4D physics simulation (simple arm rig + hand collision), then composited onto recreated arms in After Effects."
+   "h3": [
+    "All player-specific elements were controlled by a main slider →"
    ],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "About",
-    "I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style attempts to match the energy of a group of shirtless men scream-cheering at a baseball game.",
-    "Pregame Segments",
-    "Big Arch March",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
-   ],
-   "codeblock": [],
-   "url": "/tarpsoff"
-  },
-  "/dawgs": {
-   "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
-   "keywords": "",
-   "h1": [
-    "DAWG Home Run Boards",
-    "Frames + References"
-   ],
-   "h2": [],
-   "h3": [],
    "h4": [],
    "h5": [],
    "h6": [],
    "p": [
     "Work",
     "About",
-    "I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner.",
+    "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
+    "Play Free Bird",
     "Pregame Segments",
-    "Big Arch March",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
-   "url": "/dawgs"
+   "url": "/ks-headshots"
   },
   "/playfreebird": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Play Free Bird & DAWG Boards | Kyle Stiebel",
+   "description": "Win-celebration boards built around “Free Bird,” drawing on Americana and ’70s rock posters, plus the meaner DAWG home-run boards for the Cardinals.",
    "keywords": "",
    "h1": [
     "Play Free Bird",
@@ -151,7 +144,7 @@
    ],
    "h2": [],
    "h3": [
-    "PLAY FREE BIRD RUNNING AFTER A WALK-OFF WIN"
+    "Play Free Bird running after a walk-off win →"
    ],
    "h4": [],
    "h5": [],
@@ -159,21 +152,19 @@
    "p": [
     "Work",
     "About",
-    "I designed and animated these Play Free Bird boards for the ballpark's win celebration, built around “Free Bird” as the victory anthem. The visuals draw from Americana, 1970s rock posters, and classic bald cardinal eagle imagery",
+    "I designed and animated these Play Free Bird boards for the ballpark's win celebration, built around “Free Bird” as the victory anthem. The visuals draw from Americana, 1970s rock posters, and classic bald cardinal eagle imagery.",
     "I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner.",
     "Brand Motion",
     "Kids Sunday Headshots",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/playfreebird"
   },
   "/2026pregame": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Pregame Segments 2026 | Kyle Stiebel",
+   "description": "A motion graphics template for rotating pregame segments.",
    "keywords": "",
    "h1": [
     "Pregame Segments 2026",
@@ -181,7 +172,7 @@
    ],
    "h2": [],
    "h3": [
-    "I separated this 1950s Cardinals logo into individual pieces in Illustrator, then animated it in After Effects."
+    "I separated this 1950s Cardinals logo into individual pieces in Illustrator, then animated it in After Effects →"
    ],
    "h4": [],
    "h5": [],
@@ -192,17 +183,15 @@
     "I developed a template for the venue’s rotating pregame segments. Each title could be swapped into the template and was automatically reformatted, cropped, and animated across multiple LED formats, allowing me to produce more than 140 renders efficiently.",
     "Kids Sunday Headshots",
     "Tarps Off",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/2026pregame"
   },
   "/holiday-ecard": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Holiday E-Card | Kyle Stiebel",
+   "description": "An animated Holiday E-Card for Cardinals season ticket holders.",
    "keywords": "",
    "h1": [
     "Holiday E-Card",
@@ -219,46 +208,15 @@
     "I designed and animated this Holiday E-Card for season ticket holders, mixing holiday cheer with a few nods to the season. Starring: Mr. Squirrel, a Gold Glove, and one slightly cross-eyed shape layer cardinal.",
     "Shout Video",
     "Misc Projects",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/holiday-ecard"
   },
-  "/ks-headshots": {
-   "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
-   "keywords": "",
-   "h1": [
-    "Kids Sunday Player Headshots",
-    "Frames"
-   ],
-   "h2": [],
-   "h3": [
-    "ALL PLAYER-SPECIFIC ELEMENTS WERE CONTROLLED BY A MAIN SLIDER"
-   ],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "About",
-    "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
-    "Play Free Bird",
-    "Pregame Segments",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
-   ],
-   "codeblock": [],
-   "url": "/ks-headshots"
-  },
   "/shoutvideo": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Shout Video | Kyle Stiebel",
+   "description": "The Shout between-innings music video for the Cardinals, compositing green-screen Team Fredbird performances, fan footage and animation, cut with live crowd shots.",
    "keywords": "",
    "h1": [
     "Shout Video",
@@ -275,17 +233,78 @@
     "I created the Shout between-innings music video, compositing green-screen performances with pre-recorded fan footage and other animated elements. The piece is designed to be cut with live crowd shots during playback.",
     "Time To Fly",
     "Holiday E-Card",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/shoutvideo"
   },
+  "/misc": {
+   "version": 1,
+   "title": "Misc Projects | Kyle Stiebel",
+   "description": "A grab bag of Cardinals work: a circus-themed Top 3, hair-on-fire VFX, the Kids Sunday Dance Cam and broadcast promo elements.",
+   "keywords": "",
+   "h1": [
+    "Misc Projects",
+    "Top 3 Circus",
+    "Brendan Donovan Hair on Fire VFX",
+    "Kids Dance Cam",
+    "Broadcast Promo … Things"
+   ],
+   "h2": [],
+   "h3": [
+    "Hair masks drive the particles →"
+   ],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "About",
+    "A collection of projects I wanted to put somewhere other than my personal hard drive, featuring a little VFX action.",
+    "I designed and animated this circus-themed Top 3 feature, drawing from vintage circus posters and Cuphead (the video game).A displacement-map setup made it easy to swap any logo or graphic onto the curtains (carousel below).",
+    "I created this shot using tracking, compositing, and Particular particles to sell the “hair on fire” effect.",
+    "I designed and animated the Kids Sunday Dance Cam package, including the intro and a set of animated overlays for live crowd shots. This one has sound, as it rightly should.",
+    "Internally, we inexplicably call these “elevators.” I animate existing promo-item artwork into short broadcast elements that run alongside an ad read and some B-roll.",
+    "Holiday E-Card",
+    "Opening Day 2026",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/misc"
+  },
+  "/about": {
+   "version": 1,
+   "title": "About | Kyle Stiebel",
+   "description": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch.",
+   "keywords": "",
+   "h1": [
+    "Hello, I'm Kyle."
+   ],
+   "h2": [
+    "I'm a motion designer for the St. Louis Cardinals.",
+    "Previously, I spent several years freelancing across motion design and other post-production work.",
+    "I'm interested in:"
+   ],
+   "h3": [],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "About",
+    "making 400 slightly different versions of the same thing",
+    "creating objects out of 3D cubes",
+    "interactive design (smashing my logo with a blob)",
+    "you can reach me at",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/about"
+  },
   "/brand-motion": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Brand Motion | Kyle Stiebel",
+   "description": "Brand motion for the Cardinals: a shared Animation Library to help manage motion design standards across the brand.",
    "keywords": "",
    "h1": [
     "Brand Motion"
@@ -304,8 +323,7 @@
     "Work",
     "About",
     "When you have hundreds of videos to produce and different people making them, keeping everything consistent can get complicated.",
-    "So, I hand-coded (Claude did it) the Cardinals Animation Library  to help with that.",
-    "It gives our video editors and motion designers access to shared templates, animations, and brand assets for After Effects and Premiere Pro.",
+    "So, I hand-coded (Claude did it) the Cardinals Animation Library to help with that, giving our video editors and motion designers access to shared templates, animations, and brand assets.",
     "Text MOGRTS",
     "Social Media Templates",
     "Logo Animations",
@@ -314,98 +332,27 @@
     "1985 Weekend Theme",
     "2026 Theme",
     "City Connect Theme",
-    "Reusable templates for the final frame of our promotional adsWe produce 100+ promotional ads over the course of a season, with several different people pitching in. These reusable end-slide templates help keep the motion consistent while allowing each promotion to use its own artwork.",
+    "Reusable templates for the final frame of our promotional adsWe produce 100+ promotional ads over the course of a season, with several different people pitching in.",
     "Social End Slide",
-    "MOGRTs give our video editors an easy way to match the language of the larger graphics package. The animation stays relatively subtle, often pairing oversized type with rotoscoped players or other footage.",
+    "MOGRTs give our video editors an easy way to match the language of the larger graphics package. This style was usually combined with a rotoscoped element.",
     "Lens Blurred Text",
     "For 1985 Weekend, I built a set of motion elements around the throwback look, including reusable text treatments, animated backgrounds, and title graphics.",
-    "These pieces could then be used across promos and other event content without rebuilding the style each time.",
     "Throwback Text",
     "For Kids Sunday, I built a library of reusable motion elements around the event’s playful visual style, including transitions, text animations, and character elements. Keeping them together in the Animation Library makes it easy to carry the same look across different pieces of content.",
-    "Hero Bird Animated",
     "Kids Sunday Elements",
     "Transitions",
+    "Hero Bird Animated",
     "Opening Day 2026",
     "Play Free Bird",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/brand-motion"
   },
-  "/misc": {
-   "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
-   "keywords": "",
-   "h1": [
-    "Misc Projects",
-    "Top 3 Circus",
-    "Brendan Donovan Hair on Fire VFX",
-    "Kids Dance Cam",
-    "Broadcast Promo … Things"
-   ],
-   "h2": [],
-   "h3": [
-    "HAIR MASKS DRIVE THE PARTICLES"
-   ],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "About",
-    "A collection of projects I wanted to put somewhere other than my personal hard drive, featuring a little VFX action.",
-    "I designed and animated this circus-themed Top 3 feature, drawing from vintage circus posters and Cuphead (the video game).A displacement-map setup made it easy to swap any logo or graphic onto the curtains (carousel below).",
-    "I created this shot using tracking, compositing, and Particular particles to sell the “hair on fire” effect.",
-    "I designed and animated the Kids Sunday Dance Cam package, including the intro and a set of animated overlays for live crowd shots. This one has sound, as it rightly should.",
-    "Internally, we inexplicably call these “elevators.” I animate existing promo-item artwork into short broadcast elements that run alongside an ad read and some B-roll.",
-    "Holiday E-Card",
-    "Opening Day 2026",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
-   ],
-   "codeblock": [],
-   "url": "/misc"
-  },
-  "/about": {
-   "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
-   "keywords": "",
-   "h1": [
-    "Hello, I'm Kyle."
-   ],
-   "h2": [
-    "I'm a motion designer for the St. Louis Cardinals.",
-    "Previously, I spent several years freelancing across motion design and other post-production work.",
-    "I'm interested in:"
-   ],
-   "h3": [],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "About",
-    "-making 400 slightly different versions of the same thing",
-    "-creating objects out of 3D cubes",
-    "-smashing my logo with a blob (interactive design",
-    ")",
-    "you can reach me at mail@kylestbl.com",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
-   ],
-   "codeblock": [],
-   "url": "/about"
-  },
   "/openingday2026": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Opening Day 2026 | Kyle Stiebel",
+   "description": "A looping animation for Major League Baseball’s Opening Day 2026.",
    "keywords": "",
    "h1": [
     "Opening Day 2026",
@@ -422,9 +369,7 @@
     "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
     "Misc Projects",
     "Brand Motion",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/openingday2026"
@@ -432,7 +377,7 @@
   "/": {
    "version": 1,
    "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "description": "Kyle Stiebel is a motion designer for the St. Louis Cardinals.",
    "keywords": "",
    "h1": [],
    "h2": [],
@@ -443,9 +388,7 @@
    "p": [
     "Work",
     "About",
-    "Kyle Stiebel",
-    "mail@kylestbl.com",
-    "St. Louis, MO"
+    "Kyle Stiebel"
    ],
    "codeblock": [],
    "url": "/"

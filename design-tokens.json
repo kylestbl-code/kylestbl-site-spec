@@ -1,52 +1,58 @@
 {
   "$meta": {
-    "captured": "2026-11-04",
+    "captured": "2026-12-02",
     "viewport": 1440,
-    "sources": "Named colors and text styles come from the Framer project. Measured values come from the published pages (raw/capture.json)."
+    "sources": "Named colors and text styles come from the Framer project. Measured values come from the published pages (raw/capture.json). Borders and shadows aren't recorded by the capture, so they come from the Framer project.",
+    "styleReference": "https://www.kylestbl.com/style shows these colors, type, bubbles and components on one page."
   },
   "colors": {
     "named": {
-      "1D1D1D": { "value": "#1d1d1d", "role": "Ink: primary text and icons", "id": "67606350-f336-4f99-b6c6-ca2f5f728151" },
-      "F8F2ED": { "value": "#f8f2ed", "role": "Beige: page background", "id": "5dd42f14-f847-4b2a-b591-9417bdd474e6" },
-      "CD1653": { "value": "#cd1653", "role": "Pink accent: current nav item", "id": "563fd770-6bfc-44c5-98ea-19cd8fc3e14b" },
-      "469BCA": { "value": "#469bca", "role": "Blue header band on /playfreebird", "id": "b4375e43-f8f9-4641-8848-17b5d2340550" },
-      "DCCFC5": { "value": "#dccfc5", "role": "Header band on /2026pregame", "id": "2b959b4e-92ce-4782-8a21-c8ed0a186a9a" },
-      "Bright/F9EA60": { "value": "#f9ea60", "role": "Home header band", "id": "2b12273b-821f-42e2-a3ba-a3b91bf19f4d" },
-      "Bright/FA6E64": { "value": "#fa6e64", "role": "Home Stack 3 bubble", "id": "TT5WnbtCg" },
-      "Bright/FA9E58": { "value": "#fa9e58", "role": "Home Stack 1 bubble", "id": "QUT65frb_" },
-      "Bright/FA96C8": { "value": "#fa96c8", "id": "jn00IaMEe" },
+      "1D1D1D": { "value": "#1d1d1d", "role": "Ink: logo, nav, footer text, icons, media borders", "id": "67606350-f336-4f99-b6c6-ca2f5f728151" },
+      "F8F2ED": { "value": "#f8f2ed", "role": "Beige: page background; on Home, the nav and the large panel", "id": "5dd42f14-f847-4b2a-b591-9417bdd474e6" },
       "Bright/75EBE7": {
         "value": "#fff0b3",
-        "role": "Home Stack 2 bubble",
+        "role": "Pale yellow: nav, footer and outer panels on most pages; About's text and photo bubbles; Home's page background",
         "id": "vJy9jBjbJ",
         "note": "The name says 75EBE7, but the token's value is #fff0b3."
-      }
+      },
+      "Bright/FA9E58": { "value": "#fa9e58", "role": "Orange: bubbles, the first Home row, the About panel", "id": "QUT65frb_" },
+      "Bright/F9EA60": { "value": "#f9ea60", "role": "Yellow: bubbles, flavor bubbles, the second Home row, the Home footer", "id": "2b12273b-821f-42e2-a3ba-a3b91bf19f4d" },
+      "Bright/FA6E64": { "value": "#fa6e64", "role": "Red: bubbles, the third Home row", "id": "TT5WnbtCg" },
+      "Bright/FA96C8": { "value": "#fa96c8", "role": "Pink: bubbles and flavor bubbles", "id": "jn00IaMEe" },
+      "DCCFC5": { "value": "#dccfc5", "role": "Tan: frames on /instagram-stickers", "id": "2b959b4e-92ce-4782-8a21-c8ed0a186a9a" },
+      "469BCA": { "value": "#469bca", "role": "Blue: folder icon in the Animation Library cards on /brand-motion", "id": "b4375e43-f8f9-4641-8848-17b5d2340550" },
+      "CD1653": { "value": "#cd1653", "role": "Not used on any page", "id": "563fd770-6bfc-44c5-98ea-19cd8fc3e14b" }
     },
-    "headerBandByPage": {
-      "/": "#f9ea60",
-      "/about": "#ffffff",
-      "/openingday2026": "#ffffff",
-      "/brand-motion": "#ffffff",
-      "/playfreebird": "#469bca",
-      "/ks-headshots": "#3b9bcc",
-      "/2026pregame": "#dccfc5",
-      "/tarpsoff": "#3b9bcc",
-      "/bigarchmarch": "#ffffff",
-      "/instagram-stickers": "#f8f2ed",
-      "/timetofly": "#d11d50",
-      "/shoutvideo": "#ffffff",
-      "/holiday-ecard": "#ffffff",
-      "/misc": "#ffffff",
-      "/dawgs": "#d11d50"
+    "pageColorsByPage": {
+      "$note": "The Main Layout template has Nav Color, Page Color and Footer Color variables, set per page. Measured on the live site.",
+      "/": { "nav": "#f8f2ed", "page": "#fff0b3", "footer": "#f9ea60" },
+      "/about": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/openingday2026": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/brand-motion": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/playfreebird": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/ks-headshots": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/2026pregame": { "nav": "#f9ea60", "page": "#f8f2ed", "footer": "#f9ea60" },
+      "/tarpsoff": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/bigarchmarch": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/instagram-stickers": { "nav": "#fa9e58", "page": "#f8f2ed", "footer": "#fa9e58" },
+      "/timetofly": { "nav": "#f9ea60", "page": "#f8f2ed", "footer": "#f9ea60" },
+      "/shoutvideo": { "nav": "#fa96c8", "page": "#f8f2ed", "footer": "#fa96c8" },
+      "/holiday-ecard": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/misc": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/dawgs": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/style": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
+      "/page": { "nav": "#ffffff", "page": "#f8f2ed", "footer": "#f8f2ed" }
     },
     "text": {
       "ink": "#1d1d1d",
       "headingBlack": "#000000",
       "body": "#191412",
-      "accent": "#cd1653"
+      "$note": "#191412 isn't saved as a Framer color style."
     },
     "components": {
-      "homeCoverFill": "#d8d2ca",
+      "bubbleBorder": "#000000",
+      "bubbleShadow": "inset 0px -8px 0px 0px rgba(160, 40, 0, 0.2)",
+      "animationLibraryCardFrame": "#323232",
       "videoBar": "#171614",
       "videoIcons": "#ddcfc5"
     }
@@ -55,50 +61,70 @@
     "families": {
       "display": { "name": "Cooper Hewitt", "source": "custom upload", "weightsLoaded": [500, 600, 700] },
       "body": { "name": "IBM Plex Sans Condensed", "weightsLoaded": [400, 500, 600] },
-      "footerLabels": { "name": "Inter", "weightsLoaded": [400, 700, 900] }
+      "prevNextLabels": { "name": "Inter", "weightsLoaded": [400], "note": "Only used for the prev/next project labels." }
     },
     "namedTextStyles": {
-      "Heading 1": { "tag": "h1", "font": "Cooper Hewitt", "size": "30px", "weight": 700, "color": "#000000", "paragraphSpacing": "0px" },
-      "Heading 2": { "tag": "h2", "font": "Cooper Hewitt", "size": "20px", "weight": 600, "lineHeight": "2.2em", "color": "#191412", "paragraphSpacing": "40px" },
-      "Heading 3": { "tag": "h3", "font": "Cooper Hewitt", "size": "22px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff", "align": "center", "paragraphSpacing": "40px" },
-      "Heading 4": { "tag": "h4", "font": "Cooper Hewitt", "size": "18px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff", "align": "center", "paragraphSpacing": "40px" },
-      "Body": { "font": "IBM Plex Sans Condensed", "size": "18px", "weight": 400, "lineHeight": "1.2em", "letterSpacing": "0.02em", "color": "#191412", "align": "left", "paragraphSpacing": "10px" }
+      "Heading 1": { "tag": "h1", "font": "Cooper Hewitt", "size": "30px", "weight": 700, "color": "#000000", "usedFor": "Section titles such as \"Frames\"" },
+      "Heading 2": { "tag": "h2", "font": "Cooper Hewitt", "size": "20px", "weight": 600, "lineHeight": "2.2em", "color": "#191412" },
+      "Heading 3": { "tag": "h3", "font": "Cooper Hewitt", "size": "22px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff" },
+      "Heading 4": { "tag": "h4", "font": "Cooper Hewitt", "size": "18px", "weight": 700, "lineHeight": "1.6em", "color": "#ffffff" },
+      "Body": { "font": "IBM Plex Sans Condensed", "size": "18px", "weight": 400, "lineHeight": "1.2em", "letterSpacing": "0.02em", "color": "#191412" }
     },
-    "commonMeasuredStyles": {
-      "navLink": { "font": "Cooper Hewitt", "size": "20px", "lineHeight": "24px", "weight": 500 },
+    "commonStyles": {
+      "$note": "Set directly on the text in Framer, not saved as text styles.",
+      "aboutHeading": { "font": "Cooper Hewitt", "size": "38px", "weight": 700 },
+      "projectTitle": { "font": "Cooper Hewitt", "size": "26px", "weight": 700, "lineHeight": "1.2em" },
+      "bubbleHeading": { "font": "Cooper Hewitt", "size": "20px", "weight": 600, "lineHeight": "2.2em" },
+      "flavorText": { "font": "Cooper Hewitt", "size": "18px", "weight": 500, "lineHeight": "1.3em", "note": "Ends with →" },
+      "navLink": { "font": "Cooper Hewitt", "size": "20px", "lineHeight": "24px", "weight": 500, "currentPageWeight": 600 },
       "footerName": { "font": "Cooper Hewitt", "size": "22px", "lineHeight": "26.4px", "weight": 700 },
-      "footerContact": { "font": "Cooper Hewitt", "size": "16px", "lineHeight": "19.2px", "weight": 500 },
-      "footerPrevNextLabel": { "font": "Inter", "size": "16px", "lineHeight": "19.2px", "weight": 400 }
+      "footerContact": { "font": "Cooper Hewitt", "size": "16px", "weight": 500 },
+      "aboutIntro": { "font": "IBM Plex Sans Condensed", "size": "20px", "weight": 400, "lineHeight": "1.4em" },
+      "aboutList": { "font": "IBM Plex Sans Condensed", "size": "17px", "weight": 400, "lineHeight": "1.7em", "letterSpacing": "0.02em" },
+      "projectBody": { "font": "IBM Plex Sans Condensed", "size": "16px", "weight": 400, "lineHeight": "1.2em", "letterSpacing": "0.02em" },
+      "prevNextLabel": { "font": "Inter", "size": "16px", "lineHeight": "19.2px", "weight": 400, "color": "#000000" }
     }
   },
   "layout": {
     "viewport": 1440,
     "headerHeight": 125,
     "footerHeight": 240,
-    "navAndFooterContentWidth": 1200,
-    "projectPageMainStackWidth": 1080,
-    "homeBubbleWidth": 1228,
-    "homeCard": {
-      "videoSize": { "width": 266, "height": 316 },
-      "row1Size": { "width": 283, "height": "336-337" },
-      "rows2And3Size": { "width": 287.5, "height": 316 }
+    "navAndFooterContentWidth": "72% (1036.8px at 1440)",
+    "projectPage": {
+      "pageStackPadding": "30px 60px 0",
+      "mainStackMaxWidth": 1280,
+      "mainStackGap": 30,
+      "heroPanelPadding": "70px 30px (most project pages)",
+      "panelPadding": "30px",
+      "heroBubbleMaxWidth": 960,
+      "prevNextRow": { "height": 250, "padding": "50px 0" }
     },
-    "homeRowsGap": 20,
-    "gaps": { "default": "10px", "projectMainStack": "30px", "homeMainStack": "12px", "navLinks": "20px" },
-    "padding": {
-      "projectMainStack": "30px 0 0",
-      "homeMainStack": "50px 0 0",
-      "homeBubble": "30px",
-      "footerContent": "25px 62px 0",
-      "navContent": "0 0 10px"
+    "home": {
+      "pageStackPadding": "60px",
+      "mainPanel": { "width": 1320, "padding": "50px", "fill": "#f8f2ed" },
+      "rowsGap": 20,
+      "rowBubble": { "width": 1220, "padding": "30px" },
+      "cardGap": 12,
+      "card": { "width": 281, "height": "about 334" }
+    },
+    "about": {
+      "panel": { "width": 1280, "padding": "30px", "fill": "#fa9e58" },
+      "rowGap": 30,
+      "photoBubble": { "width": 455, "padding": "30px" },
+      "textBubble": { "width": 735, "padding": "30px 30px 40px 40px" }
     }
   },
   "radii": {
-    "homeBubble": "26px",
-    "mediaDefault": "10px",
-    "secondary": "8px",
+    "panelsAndBubbles": "26px",
+    "media": "10px",
+    "animationLibraryCard": "8px",
+    "aboutPhoto": "6px",
     "videoBar": "6px",
     "checker": "4px",
     "pill": "999px"
+  },
+  "borders": {
+    "panelsAndBubbles": "1px solid #000000",
+    "media": "1px solid #1d1d1d"
   }
 }

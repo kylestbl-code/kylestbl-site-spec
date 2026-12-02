@@ -1,0 +1,580 @@
+# /style  (measured at 1440px, page height 6221px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F3 = Cooper Hewitt 38px/45.6px weight 700 #000000
+F4 = IBM Plex Sans Condensed 20px/28px weight 400 #191412
+F5 = Cooper Hewitt 26px/31.2px weight 700 #000000
+F6 = Cooper Hewitt 18px/21.6px weight 700 #191412
+F7 = Cooper Hewitt 18px/21.6px weight 600 #191412
+F8 = IBM Plex Sans Condensed 16px/19.2px weight 400 tracking 0.32px #191412
+F9 = Cooper Hewitt 30px/36px weight 700 #000000
+F10 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F11 = Cooper Hewitt 20px/44px weight 600 #191412
+F12 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F13 = Cooper Hewitt 18px/23.4px weight 500 #191412
+F14 = IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
+F15 = IBM Plex Sans Condensed 16px/19.2px weight 400 tracking 0.32px #dbdbdb align-center
+F16 = Inter 16px/19.2px weight 400 #000000 align-center
+F17 = Inter 16px/19.2px weight 400 #000000 align-end
+F18 = Cooper Hewitt 16px/16px weight 500 #1d1d1d
+F19 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+
+# Tree
+body 1440x6221.19@0,0 bg=#f8f2ed
+  div 1440x6221.19@0,0
+    div 1440x6221.19@0,0 col bg=#f8f2ed
+      div[Top Nav bar] 1440x125@0,0
+        div[Variant 1] 1440x125@0,0 row bg=#fff0b3
+          div[Nav Content] 1036.8x125@201.59,0 row pad=0px 0px 10px
+            div 437x153@25.59,-38
+              div[Rive Logo] 437x153@25.59,-38
+                div 437x153@25.59,-38
+                  canvas 437x153@25.59,-38
+              a 85x40@201.09,71 href=./
+            div 119.59x24@1118.8,91 row gap=20px
+              div 46.09x24@1118.8,91 col
+                p 46.09x24@1118.8,91 href=./ F1 "Work"
+              div 53.5x24@1184.89,91 col
+                p 53.5x24@1184.89,91 href=./about F2 "About"
+      div 0x0@0,0 bg=#ffffff
+        div[Page Stack] 1440x5856.19@0,125 col pad=30px 60px 60px
+          div[Main Stack] 1280x5766.19@80,155 col gap=30px
+            div[Intro Panel] 1280x269.59@80,155 col gap=30px pad=30px bg=#fa9e58 r=26px
+              div[Intro Bubble] 1220x209.59@110,185 col gap=10px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x45.59@140,215 col
+                  h1 1160x45.59@140,215 F3 "Style"
+                div 820x84@140,270.59 col
+                  p 820x84@140,270.59 F4 "The colors, type, bubbles, components, icons and motion that make up kylestbl.com. Swatches use the project’s color sty…"
+            div[Color Panel] 1280x875.78@80,454.59 col gap=30px pad=30px bg=#fa6e64 r=26px
+              div[Color Bubble] 1220x815.78@110,484.59 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,514.59 col
+                  h2 1160x31.2@140,514.59 F5 "Color"
+                div 1160x21.59@140,565.8 col
+                  h3 1160x21.59@140,565.8 F6 "Base"
+                div[Base Swatches] 1160x183@140,607.39 row gap=20px
+                  div[#1D1D1D Swatch] 275x163.8@140,607.39 col gap=10px
+                    div[Swatch] 275x110@140,607.39 col bg=#1d1d1d r=10px
+                    div[Swatch Label] 275x43.8@140,727.39 col gap=3px
+                      div 275x21.59@140,727.39 col
+                        p 275x21.59@140,727.39 F7 "#1D1D1D"
+                      div 275x19.2@140,751.98 col
+                        p 275x19.2@140,751.98 F8 "Logo, nav and icons, media borders"
+                  div[#F8F2ED Swatch] 275x183@435,607.39 col gap=10px
+                    div[Swatch] 275x110@435,607.39 col bg=#f8f2ed r=10px
+                    div[Swatch Label] 275x63@435,727.39 col gap=3px
+                      div 275x21.59@435,727.39 col
+                        p 275x21.59@435,727.39 F7 "#F8F2ED"
+                      div 275x38.41@435,751.98 col
+                        p 275x38.41@435,751.98 F8 "Page background; the large panel on Home"
+                  div[#FFF0B3 Swatch] 275x163.8@730,607.39 col gap=10px
+                    div[Swatch] 275x110@730,607.39 col bg=#fff0b3 r=10px
+                    div[Swatch Label] 275x43.8@730,727.39 col gap=3px
+                      div 275x21.59@730,727.39 col
+                        p 275x21.59@730,727.39 F7 "#FFF0B3"
+                      div 275x19.2@730,751.98 col
+                        p 275x19.2@730,751.98 F8 "Nav, footer and outer panels"
+                  div[#191412 Swatch] 275x163.8@1025,607.39 col gap=10px
+                    div[Swatch] 275x110@1025,607.39 col bg=#191412 r=10px
+                    div[Swatch Label] 275x43.8@1025,727.39 col gap=3px
+                      div 275x21.59@1025,727.39 col
+                        p 275x21.59@1025,727.39 F7 "#191412"
+                      div 275x19.2@1025,751.98 col
+                        p 275x19.2@1025,751.98 F8 "Body text (not saved as a color style)"
+                div 1160x21.59@140,810.39 col
+                  h3 1160x21.59@140,810.39 F6 "Bright bubbles"
+                div[Bright Swatches] 1160x183@140,851.98 row gap=20px
+                  div[#FA9E58 Swatch] 275x183@140,851.98 col gap=10px
+                    div[Swatch] 275x110@140,851.98 col bg=#fa9e58 r=10px
+                    div[Swatch Label] 275x63@140,971.98 col gap=3px
+                      div 275x21.59@140,971.98 col
+                        p 275x21.59@140,971.98 F7 "#FA9E58"
+                      div 275x38.41@140,996.58 col
+                        p 275x38.41@140,996.58 F8 "Bubbles, the top row on Home and the About panel"
+                  div[#F9EA60 Swatch] 275x183@435,851.98 col gap=10px
+                    div[Swatch] 275x110@435,851.98 col bg=#f9ea60 r=10px
+                    div[Swatch Label] 275x63@435,971.98 col gap=3px
+                      div 275x21.59@435,971.98 col
+                        p 275x21.59@435,971.98 F7 "#F9EA60"
+                      div 275x38.41@435,996.58 col
+                        p 275x38.41@435,996.58 F8 "Bubbles, flavor text, the middle row on Home and the Home footer"
+                  div[#FA6E64 Swatch] 275x163.8@730,851.98 col gap=10px
+                    div[Swatch] 275x110@730,851.98 col bg=#fa6e64 r=10px
+                    div[Swatch Label] 275x43.8@730,971.98 col gap=3px
+                      div 275x21.59@730,971.98 col
+                        p 275x21.59@730,971.98 F7 "#FA6E64"
+                      div 275x19.2@730,996.58 col
+                        p 275x19.2@730,996.58 F8 "Bubbles and the bottom row on Home"
+                  div[#FA96C8 Swatch] 275x163.8@1025,851.98 col gap=10px
+                    div[Swatch] 275x110@1025,851.98 col bg=#fa96c8 r=10px
+                    div[Swatch Label] 275x43.8@1025,971.98 col gap=3px
+                      div 275x21.59@1025,971.98 col
+                        p 275x21.59@1025,971.98 F7 "#FA96C8"
+                      div 275x19.2@1025,996.58 col
+                        p 275x19.2@1025,996.58 F8 "Bubbles and flavor text"
+                div 1160x21.59@140,1054.98 col
+                  h3 1160x21.59@140,1054.98 F6 "Supporting"
+                div[Supporting Swatches] 1160x163.8@140,1096.58 row gap=20px
+                  div[#DCCFC5 Swatch] 275x163.8@140,1096.58 col gap=10px
+                    div[Swatch] 275x110@140,1096.58 col bg=#dccfc5 r=10px
+                    div[Swatch Label] 275x43.8@140,1216.58 col gap=3px
+                      div 275x21.59@140,1216.58 col
+                        p 275x21.59@140,1216.58 F7 "#DCCFC5"
+                      div 275x19.2@140,1241.17 col
+                        p 275x19.2@140,1241.17 F8 "Instagram Stickers frames"
+                  div[#469BCA Swatch] 275x163.8@435,1096.58 col gap=10px
+                    div[Swatch] 275x110@435,1096.58 col bg=#469bca r=10px
+                    div[Swatch Label] 275x43.8@435,1216.58 col gap=3px
+                      div 275x21.59@435,1216.58 col
+                        p 275x21.59@435,1216.58 F7 "#469BCA"
+                      div 275x19.2@435,1241.17 col
+                        p 275x19.2@435,1241.17 F8 "Animation Library folder icon"
+                  div[#323232 Swatch] 275x163.8@730,1096.58 col gap=10px
+                    div[Swatch] 275x110@730,1096.58 col bg=#323232 r=10px
+                    div[Swatch Label] 275x43.8@730,1216.58 col gap=3px
+                      div 275x21.59@730,1216.58 col
+                        p 275x21.59@730,1216.58 F7 "#323232"
+                      div 275x19.2@730,1241.17 col
+                        p 275x19.2@730,1241.17 F8 "Animation Library card frame"
+                  div[#A02800, 20% Swatch] 275x163.8@1025,1096.58 col gap=10px
+                    div[Swatch] 275x110@1025,1096.58 col bg=#a02800@0.2 r=10px
+                    div[Swatch Label] 275x43.8@1025,1216.58 col gap=3px
+                      div 275x21.59@1025,1216.58 col
+                        p 275x21.59@1025,1216.58 F7 "#A02800, 20%"
+                      div 275x19.2@1025,1241.17 col
+                        p 275x19.2@1025,1241.17 F8 "Bubble shadow"
+            div[Page Color Panel] 1280x504.2@80,1360.38 col gap=30px pad=30px bg=#fa96c8 r=26px
+              div[Page Color Bubble] 1220x444.2@110,1390.38 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,1420.38 col
+                  h2 1160x31.2@140,1420.38 F5 "Page color schemes"
+                div[Schemes] 1160x323@140,1471.58 row gap=20px
+                  div[Home Scheme] 373.33x323@140,1471.58 col gap=10px
+                    div[Mini Page] 373.33x250@140,1471.58 col bg=#fff0b3 r=10px
+                      div[Mini Nav] 373.33x34@140,1471.58 col bg=#f8f2ed
+                      div[Mini Body] 373.33x178@140,1505.58 col pad=15px
+                        div[Mini Panel] 343.33x148@155,1520.58 col gap=10px pad=15px bg=#f8f2ed r=10px
+                          div[Mini Bubble] 313.33x32.66@170,1535.58 col bg=#fa9e58 r=8px
+                          div[Mini Bubble] 313.33x32.67@170,1578.23 col bg=#f9ea60 r=8px
+                          div[Mini Bubble] 313.33x32.67@170,1620.91 col bg=#fa6e64 r=8px
+                      div[Mini Footer] 373.33x38@140,1683.58 col bg=#f9ea60
+                    div[Scheme Label] 373.33x63@140,1731.58 col gap=3px
+                      div 373.33x21.59@140,1731.58 col
+                        p 373.33x21.59@140,1731.58 F7 "Home"
+                      div 373.33x38.41@140,1756.17 col
+                        p 373.33x38.41@140,1756.17 F8 "Beige nav and panel on a pale yellow page, bright yellow footer."
+                  div[Project pages Scheme] 373.34x323@533.33,1471.58 col gap=10px
+                    div[Mini Page] 373.34x250@533.33,1471.58 col bg=#f8f2ed r=10px
+                      div[Mini Nav] 373.34x34@533.33,1471.58 col bg=#fff0b3
+                      div[Mini Body] 373.34x178@533.33,1505.58 col pad=15px
+                        div[Mini Panel] 343.34x148@548.33,1520.58 col gap=10px pad=15px bg=#fff0b3 r=10px
+                          div[Mini Bubble] 313.34x118@563.33,1535.58 col bg=#fa9e58 r=8px
+                      div[Mini Footer] 373.34x38@533.33,1683.58 col bg=#fff0b3
+                    div[Scheme Label] 373.34x63@533.33,1731.58 col gap=3px
+                      div 373.34x21.59@533.33,1731.58 col
+                        p 373.34x21.59@533.33,1731.58 F7 "Project pages"
+                      div 373.34x38.41@533.33,1756.17 col
+                        p 373.34x38.41@533.33,1756.17 F8 "Nav, footer and outer panels match. Beige is the page. Bubble colors vary."
+                  div[About Scheme] 373.33x323@926.67,1471.58 col gap=10px
+                    div[Mini Page] 373.33x250@926.67,1471.58 col bg=#f8f2ed r=10px
+                      div[Mini Nav] 373.33x34@926.67,1471.58 col bg=#fff0b3
+                      div[Mini Body] 373.33x178@926.67,1505.58 col pad=15px
+                        div[Mini Panel] 343.33x148@941.67,1520.58 col gap=10px pad=15px bg=#fa9e58 r=10px
+                          div[Mini Bubble] 313.33x118@956.67,1535.58 col bg=#fff0b3 r=8px
+                      div[Mini Footer] 373.33x38@926.67,1683.58 col bg=#fff0b3
+                    div[Scheme Label] 373.33x63@926.67,1731.58 col gap=3px
+                      div 373.33x21.59@926.67,1731.58 col
+                        p 373.33x21.59@926.67,1731.58 F7 "About"
+                      div 373.33x38.41@926.67,1756.17 col
+                        p 373.33x38.41@926.67,1756.17 F8 "Same page as a project, with an orange panel and pale yellow bubbles."
+            div[Type Panel] 1280x987.36@80,1894.58 col gap=30px pad=30px bg=#f9ea60 r=26px
+              div[Type Bubble] 1220x927.36@110,1924.58 col gap=30px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,1954.58 col
+                  h2 1160x31.2@140,1954.58 F5 "Type"
+                div[Cooper Hewitt Group] 1160x533.97@140,2015.78 col gap=20px
+                  div 1160x21.59@140,2015.78 col
+                    h3 1160x21.59@140,2015.78 F6 "Cooper Hewitt: headings, nav and flavor text"
+                  div[About heading Row] 1160x45.59@140,2057.38 row gap=30px
+                    div 790x45.59@140,2057.38 col
+                      p 790x45.59@140,2057.38 F3 "Hello, I’m Kyle."
+                    div[Spec] 340x43.8@960,2058.27 col gap=3px
+                      div 340x21.59@960,2058.27 col
+                        p 340x21.59@960,2058.27 F7 "About heading"
+                      div 340x19.2@960,2082.86 col
+                        p 340x19.2@960,2082.86 F8 "Bold, 38px"
+                  div[Heading 1 style Row] 1160x43.8@140,2122.97 row gap=30px
+                    div 790x36@140,2126.86 col
+                      h1 790x36@140,2126.86 F9 "Frames"
+                    div[Spec] 340x43.8@960,2122.97 col gap=3px
+                      div 340x21.59@960,2122.97 col
+                        p 340x21.59@960,2122.97 F7 "Heading 1 style"
+                      div 340x19.2@960,2147.56 col
+                        p 340x19.2@960,2147.56 F8 "Bold, 30px"
+                  div[Project title Row] 1160x43.8@140,2186.77 row gap=30px
+                    div 790x31.2@140,2193.06 col
+                      p 790x31.2@140,2193.06 F5 "Opening Day 2026"
+                    div[Spec] 340x43.8@960,2186.77 col gap=3px
+                      div 340x21.59@960,2186.77 col
+                        p 340x21.59@960,2186.77 F7 "Project title"
+                      div 340x19.2@960,2211.36 col
+                        p 340x19.2@960,2211.36 F8 "Bold, 26px, 1.2em line height"
+                  div[Footer name Row] 1160x43.8@140,2250.56 row gap=30px
+                    div 790x26.41@140,2259.25 col
+                      p 790x26.41@140,2259.25 F10 "Kyle Stiebel"
+                    div[Spec] 340x43.8@960,2250.56 col gap=3px
+                      div 340x21.59@960,2250.56 col
+                        p 340x21.59@960,2250.56 F7 "Footer name"
+                      div 340x19.2@960,2275.16 col
+                        p 340x19.2@960,2275.16 F8 "Bold, 22px"
+                  div[Bubble heading Row] 1160x44@140,2314.36 row gap=30px
+                    div 790x44@140,2314.36 col
+                      p 790x44@140,2314.36 F11 "Text MOGRTS"
+                    div[Spec] 340x43.8@960,2314.45 col gap=3px
+                      div 340x21.59@960,2314.45 col
+                        p 340x21.59@960,2314.45 F7 "Bubble heading"
+                      div 340x19.2@960,2339.05 col
+                        p 340x19.2@960,2339.05 F8 "Semibold, 20px, 2.2em line height"
+                  div[Nav link Row] 1160x43.8@140,2378.36 row gap=30px
+                    div 790x24@140,2388.25 col
+                      p 790x24@140,2388.25 F12 "Work"
+                    div[Spec] 340x43.8@960,2378.36 col gap=3px
+                      div 340x21.59@960,2378.36 col
+                        p 340x21.59@960,2378.36 F7 "Nav link"
+                      div 340x19.2@960,2402.95 col
+                        p 340x19.2@960,2402.95 F8 "Medium, 20px. Current page is Semibold."
+                  div[Flavor text Row] 1160x43.8@140,2442.16 row gap=30px
+                    div 790x23.41@140,2452.34 col
+                      p 790x23.41@140,2452.34 F13 "Hair masks drive the particles →"
+                    div[Spec] 340x43.8@960,2442.16 col gap=3px
+                      div 340x21.59@960,2442.16 col
+                        p 340x21.59@960,2442.16 F7 "Flavor text"
+                      div 340x19.2@960,2466.75 col
+                        p 340x19.2@960,2466.75 F8 "Medium, 18px, 1.3em line height, with a → arrow"
+                  div[List heading Row] 1160x43.8@140,2505.95 row gap=30px
+                    div 790x21.59@140,2517.05 col
+                      p 790x21.59@140,2517.05 F6 "I’m interested in:"
+                    div[Spec] 340x43.8@960,2505.95 col gap=3px
+                      div 340x21.59@960,2505.95 col
+                        p 340x21.59@960,2505.95 F7 "List heading"
+                      div 340x19.2@960,2530.55 col
+                        p 340x19.2@960,2530.55 F8 "Bold, 18px"
+                div[Plex Group] 1160x232.19@140,2579.75 col gap=20px
+                  div 1160x21.59@140,2579.75 col
+                    h3 1160x21.59@140,2579.75 F6 "IBM Plex Sans Condensed: body text"
+                  div[About intro Row] 1160x63@140,2621.34 row gap=30px
+                    div 790x28@140,2638.84 col
+                      p 790x28@140,2638.84 F4 "I’m a motion designer for the St. Louis Cardinals."
+                    div[Spec] 340x63@960,2621.34 col gap=3px
+                      div 340x21.59@960,2621.34 col
+                        p 340x21.59@960,2621.34 F7 "About intro"
+                      div 340x38.41@960,2645.94 col
+                        p 340x38.41@960,2645.94 F8 "Regular, 20px, 1.4em line height. Medium for emphasis."
+                  div[About list Row] 1160x43.8@140,2704.34 row gap=30px
+                    div 790x28.91@140,2711.78 col
+                      p 790x28.91@140,2711.78 F14 "creating objects out of 3D cubes"
+                    div[Spec] 340x43.8@960,2704.34 col gap=3px
+                      div 340x21.59@960,2704.34 col
+                        p 340x21.59@960,2704.34 F7 "About list"
+                      div 340x19.2@960,2728.94 col
+                        p 340x19.2@960,2728.94 F8 "Regular, 17px, 1.7em line height, 0.02em spacing"
+                  div[Project body Row] 1160x43.8@140,2768.14 row gap=30px
+                    div 790x19.2@140,2780.44 col
+                      p 790x19.2@140,2780.44 F8 "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026."
+                    div[Spec] 340x43.8@960,2768.14 col gap=3px
+                      div 340x21.59@960,2768.14 col
+                        p 340x21.59@960,2768.14 F7 "Project body"
+                      div 340x19.2@960,2792.73 col
+                        p 340x19.2@960,2792.73 F8 "Regular, 16px, 1.2em line height, 0.02em spacing"
+            div[Bubble Panel] 1280x556.41@80,2911.94 col gap=30px pad=30px bg=#fa9e58 r=26px
+              div[Bubble Section] 1220x496.41@110,2941.94 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,2971.94 col
+                  h2 1160x31.2@140,2971.94 F5 "Bubbles"
+                div[Bubble Types] 1160x292.2@140,3023.14 row gap=20px
+                  div[Outer panel Example] 275x292.2@140,3023.14 col gap=10px
+                    div[Example] 275x200@140,3023.14 col
+                      div[Outer Panel] 275x200@140,3023.14 col bg=#fff0b3 r=26px
+                    div[Example Label] 275x82.2@140,3233.14 col gap=3px
+                      div 275x21.59@140,3233.14 col
+                        p 275x21.59@140,3233.14 F7 "Outer panel"
+                      div 275x57.61@140,3257.73 col
+                        p 275x57.61@140,3257.73 F8 "1px black border, 26px radius, 30px padding, no shadow. Most project heroes use 70px top and bottom."
+                  div[Inner bubble Example] 275x292.2@435,3023.14 col gap=10px
+                    div[Example] 275x200@435,3023.14 col
+                      div[Inner Bubble] 275x200@435,3023.14 col bg=#fa96c8 r=26px
+                    div[Example Label] 275x82.2@435,3233.14 col gap=3px
+                      div 275x21.59@435,3233.14 col
+                        p 275x21.59@435,3233.14 F7 "Inner bubble"
+                      div 275x57.61@435,3257.73 col
+                        p 275x57.61@435,3257.73 F8 "Bright fill, 1px black border, 26px radius, 30px padding, inner bottom shadow."
+                  div[Flavor bubble Example] 275x273@730,3023.14 col gap=10px
+                    div[Example] 275x200@730,3023.14 col
+                      div[Flavor Bubble] 275x200@730,3023.14 col pad=24px bg=#f9ea60 r=26px
+                        div 227x46.81@754,3099.73 col
+                          p 227x46.81@754,3099.73 F13 "Hair masks drive the particles →"
+                    div[Example Label] 275x63@730,3233.14 col gap=3px
+                      div 275x21.59@730,3233.14 col
+                        p 275x21.59@730,3233.14 F7 "Flavor bubble"
+                      div 275x38.41@730,3257.73 col
+                        p 275x38.41@730,3257.73 F8 "Yellow or pink, with 24px padding. Text is centered vertically."
+                  div[Media frame Example] 275x292.2@1025,3023.14 col gap=10px
+                    div[Example] 275x200@1025,3023.14 col
+                      div[Media Frame] 275x200@1025,3023.14 col bg=#1d1d1d r=10px
+                    div[Example Label] 275x82.2@1025,3233.14 col gap=3px
+                      div 275x21.59@1025,3233.14 col
+                        p 275x21.59@1025,3233.14 F7 "Media frame"
+                      div 275x57.61@1025,3257.73 col
+                        p 275x57.61@1025,3257.73 F8 "1px #1D1D1D border, 10px radius. On Home, only the outside corners of a row are rounded."
+                div[Layout Notes] 1160x63@140,3335.34 row gap=20px
+                  div[Shadow Note] 275x43.8@140,3335.34 col gap=3px
+                    div 275x21.59@140,3335.34 col
+                      p 275x21.59@140,3335.34 F7 "Shadow"
+                    div 275x19.2@140,3359.94 col
+                      p 275x19.2@140,3359.94 F8 "inset 0 -8px 0 0, rgba(160, 40, 0, 0.2)"
+                  div[Panel gap Note] 275x43.8@435,3335.34 col gap=3px
+                    div 275x21.59@435,3335.34 col
+                      p 275x21.59@435,3335.34 F7 "Panel gap"
+                    div 275x19.2@435,3359.94 col
+                      p 275x19.2@435,3359.94 F8 "30px between panels"
+                  div[Content gap Note] 275x43.8@730,3335.34 col gap=3px
+                    div 275x21.59@730,3335.34 col
+                      p 275x21.59@730,3335.34 F7 "Content gap"
+                    div 275x19.2@730,3359.94 col
+                      p 275x19.2@730,3359.94 F8 "10, 15 and 20px inside bubbles"
+                  div[Page Note] 275x63@1025,3335.34 col gap=3px
+                    div 275x21.59@1025,3335.34 col
+                      p 275x21.59@1025,3335.34 F7 "Page"
+                    div 275x38.41@1025,3359.94 col
+                      p 275x38.41@1025,3359.94 F8 "30px top, 60px sides, 1280px maximum width"
+            div[Component Panel] 1280x1510.83@80,3498.34 col gap=30px pad=30px bg=#fa6e64 r=26px
+              div[Component Bubble] 1220x1450.83@110,3528.34 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,3558.34 col
+                  h2 1160x31.2@140,3558.34 F5 "Components"
+                div[Video Components] 1160x468.39@140,3609.55 row gap=20px
+                  div[Player Example] 738x468.39@140,3609.55 col gap=10px
+                    div[Player Frame] 738x414.59@140,3609.55 col r=10px
+                      div[Video Player] 738x414.59@140,3609.55
+                        div 738x414.59@140,3609.55 bg=#000000
+                          video 738x414.59@140,3609.55 src=https://stream.mux.com/4zq7fP7n008DRI01IMoyirnUB1cgME3SYYnpi9tu48QDw/1080p.mp4
+                          button 84x84@467,3774.84 row bg=#171614 r=999px
+                            span 48x48@487,3792.84 row
+                              svg 48x48@487,3792.84
+                    div[Label] 738x43.8@140,4034.14 col gap=3px
+                      div 738x21.59@140,4034.14 col
+                        p 738x21.59@140,4034.14 F7 "CustomMuxVideo"
+                      div 738x19.2@140,4058.73 col
+                        p 738x19.2@140,4058.73 F8 "Main project video. Click to play, with sound."
+                  div[Loop Example] 402x356.05@898,3609.55 col gap=10px
+                    div[Loop Frame] 402x302.25@898,3609.55 col r=10px
+                      div[4:3 Loop] 402x302.25@898,3609.55
+                        div[Playing] 402x302.25@898,3609.55 r=10px
+                          div 402x302.25@898,3609.55
+                            video 402x302.25@898,3609.55 src=https://stream.mux.com/jml7w2D34TAWDjApDvYe4Mz11d7p49bMXzP02801kjzNs/1080p.mp4
+                          div 402x302.25@898,3609.55 row gap=10px op=0
+                    div[Label] 402x43.8@898,3921.8 col gap=3px
+                      div 402x21.59@898,3921.8 col
+                        p 402x21.59@898,3921.8 F7 "4:3 Video PausePlay 2"
+                      div 402x19.2@898,3946.39 col
+                        p 402x19.2@898,3946.39 F8 "Looping clip in a 10px frame."
+                div[Card Components] 1160x517.44@140,4097.94 row gap=20px
+                  div[Project Card Example] 373.33x517.44@140,4097.94 col gap=10px
+                    div[Project Card] 373.33x444.44@140,4097.94
+                      a[Variant 1] 373.33x444.44@140,4097.94 col gap=10px href=./openingday2026
+                        div 373.33x444.44@140,4097.94 r=10px
+                          div 373.33x444.44@140,4097.94
+                            video 373.33x444.44@140,4097.94 src=https://stream.mux.com/5PBIZlbmNoB02C00gmf5VOipbPFVdfUy8sNlNjDkLPy3U/1080p.mp4
+                          div 373.33x444.44@140,4097.94
+                            div 373.33x444.44@140,4097.94
+                              img 373.33x444.44@140,4097.94 src=https://framerusercontent.com/images/EmenrSITx0uZ1gJA7vMLfInxY60.png?width=1080&height=1283
+                        div[Cover Fill] 373.33x444.44@140,4097.94
+                          div 373.33x444.44@140,4097.94 bg=#fff0b3 op=0
+                    div[Label] 373.33x63@140,4552.38 col gap=3px
+                      div 373.33x21.59@140,4552.38 col
+                        p 373.33x21.59@140,4552.38 F7 "Project Card 3"
+                      div 373.33x38.41@140,4576.97 col
+                        p 373.33x38.41@140,4576.97 F8 "Home card. Its cover matches the bubble behind it and fades out on load."
+                  div[Library Card Example] 373.34x384.19@533.33,4097.94 col gap=10px
+                    div[Library Card] 373.34x330.39@533.33,4097.94
+                      div[Variant 1] 373.34x330.39@533.33,4097.94 r=8px
+                        div 373.34x330.39@533.83,4098.44
+                          div 373.34x330.39@533.83,4098.44 bg=#252525 r=4px
+                        div[Border] 373.34x330.39@532.83,4097.44 r=8px
+                        div[Bottom] 373.34x49.55@533.33,4378.78 bg=#323232
+                          div 373.34x19.2@533.33,4393.95 col
+                            p 373.34x19.2@533.33,4393.95 F15 "Social Media Templates"
+                        div 373.34x280.83@532.83,4097.94
+                          svg 205.33x205.33@616.84,4135.68
+                    div[Label] 373.34x43.8@533.33,4438.33 col gap=3px
+                      div 373.34x21.59@533.33,4438.33 col
+                        p 373.34x21.59@533.33,4438.33 F7 "Animation Library Card"
+                      div 373.34x19.2@533.33,4462.92 col
+                        p 373.34x19.2@533.33,4462.92 F8 "Folder card from the Brand Motion library."
+                  div[Library Video Example] 373.33x384.17@926.67,4097.94 col gap=10px
+                    div[Library Video Card] 373.33x330.38@926.67,4097.94
+                      div[Variant 1] 373.33x330.38@926.67,4097.94 r=8px
+                        div 373.33x330.38@927.17,4098.44
+                          div 373.33x330.38@927.17,4098.44 bg=#252525 r=4px
+                        div 373.33x330.38@926.17,4097.44
+                          video 373.33x330.38@926.17,4097.44 src=https://stream.mux.com/oAXmikrjzDxehNc6zbOI3uLVqVTM0200bcbxkehfc77i00/1080p.mp4
+                        div[Border] 373.33x330.38@926.17,4097.44 r=8px
+                        div[Bottom] 373.33x49.55@926.67,4378.77 bg=#1d1d1d
+                          div 373.33x19.2@926.66,4393.93 col
+                            p 373.33x19.2@926.66,4393.93 F15 "Kids Sunday Elements"
+                    div[Label] 373.33x43.8@926.67,4438.31 col gap=3px
+                      div 373.33x21.59@926.67,4438.31 col
+                        p 373.33x21.59@926.67,4438.31 F7 "Animation Library Card Video"
+                      div 373.33x19.2@926.67,4462.91 col
+                        p 373.33x19.2@926.67,4462.91 F8 "The same card with a video inside."
+                div[Prev Next Example] 1160x303.8@140,4635.38 col gap=10px
+                  div[Prev and Next] 1160x250@140,4635.38
+                    div[Variant 1] 1160x250@140,4635.38 col pad=50px 0px
+                      div 1160x150@140,4685.38 row pad=0px 10px
+                        div[Left Stack] 261.86x150@150,4685.38 row gap=10px
+                          div 150x150@150,4685.38
+                            div 150x150@150,4685.38
+                              div 150x150@150,4685.38
+                                svg 150x150@150,4685.38 LOTTIE
+                            a 150x150@150,4685.38 href=./misc
+                          div 101.86x19.2@310,4750.77 col
+                            p 101.86x19.2@310,4750.77 F16 "Misc Projects"
+                        div[Right Stack] 261.44x150@1028.56,4685.38 row gap=10px
+                          div 101.44x19.2@1028.56,4750.77 col
+                            p 101.44x19.2@1028.56,4750.77 F17 "Brand Motion"
+                          div 150x150@1140,4685.38
+                            div 150x150@1140,4685.38
+                              div 150x150@1140,4685.38
+                                svg 150x150@1140,4685.38 LOTTIE
+                            a 150x150@1140,4685.38 href=./brand-motion
+                  div[Label] 1160x43.8@140,4895.38 col gap=3px
+                    div 1160x21.59@140,4895.38 col
+                      p 1160x21.59@140,4895.38 F7 "Footer 1"
+                    div 1160x19.2@140,4919.97 col
+                      p 1160x19.2@140,4919.97 F8 "Previous and next project links. Sits on the beige page, above the footer."
+            div[Icon Panel] 1280x588.61@80,5039.17 col gap=30px pad=30px bg=#fa96c8 r=26px
+              div[Icon Bubble] 1220x528.61@110,5069.17 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,5099.17 col
+                  h2 1160x31.2@140,5099.17 F5 "Logo and icons"
+                div 1160x19.2@140,5150.38 col
+                  p 1160x19.2@140,5150.38 F8 "All of these are Rive artboards from website_icons.riv. Hover and click them."
+                div[Icon Row] 1160x152.2@140,5189.58 row gap=20px
+                  div[Mail Example] 216x152.2@140,5189.58 col gap=10px
+                    div[Mail Holder] 216x60@140,5189.58 row
+                      div[Rive Mail] 30x33@140,5203.08
+                        div 30x30@140,5203.08 row
+                          div 30x30@140,5203.08
+                            canvas 180x90@140,5143.08
+                    div[Label] 216x82.2@140,5259.58 col gap=3px
+                      div 216x21.59@140,5259.58 col
+                        p 216x21.59@140,5259.58 F7 "Mail"
+                      div 216x57.61@140,5284.17 col
+                        p 216x57.61@140,5284.17 F8 "20px in the footer, 24px on About. Click copies the address."
+                  div[Pin Example] 216x113.8@376,5189.58 col gap=10px
+                    div[Pin Holder] 216x60@376,5189.58 row
+                      div[Rive Pin] 30x33@376,5203.08
+                        div 30x30@376,5203.08 row
+                          canvas 30x30@376,5203.08
+                    div[Label] 216x43.8@376,5259.58 col gap=3px
+                      div 216x21.59@376,5259.58 col
+                        p 216x21.59@376,5259.58 F7 "Pin"
+                      div 216x19.2@376,5284.17 col
+                        p 216x19.2@376,5284.17 F8 "20px in the footer."
+                  div[Repeat Example] 216x113.8@612,5189.58 col gap=10px
+                    div[Repeat Holder] 216x60@612,5189.58 row
+                      div[Rive Repeat] 30x33@612,5203.08
+                        div 30x30@612,5203.08 row
+                          canvas 30x30@612,5203.08
+                    div[Label] 216x43.8@612,5259.58 col gap=3px
+                      div 216x21.59@612,5259.58 col
+                        p 216x21.59@612,5259.58 F7 "Repeat"
+                      div 216x19.2@612,5284.17 col
+                        p 216x19.2@612,5284.17 F8 "30px on About."
+                  div[Cube Example] 216x113.8@848,5189.58 col gap=10px
+                    div[Cube Holder] 216x60@848,5189.58 row
+                      div[Rive Cube] 30x33@848,5203.08
+                        div 30x30@848,5203.08 row
+                          canvas 30x30@848,5203.08
+                    div[Label] 216x43.8@848,5259.58 col gap=3px
+                      div 216x21.59@848,5259.58 col
+                        p 216x21.59@848,5259.58 F7 "Cube"
+                      div 216x19.2@848,5284.17 col
+                        p 216x19.2@848,5284.17 F8 "30px on About."
+                  div[Keycap Example] 216x113.8@1084,5189.58 col gap=10px
+                    div[Keycap Holder] 216x60@1084,5189.58 row
+                      div[Rive Keycap] 28x31@1084,5204.08
+                        div 28x28@1084,5204.08 row
+                          canvas 28x28@1084,5204.08
+                    div[Label] 216x43.8@1084,5259.58 col gap=3px
+                      div 216x21.59@1084,5259.58 col
+                        p 216x21.59@1084,5259.58 F7 "Keycap"
+                      div 216x19.2@1084,5284.17 col
+                        p 216x19.2@1084,5284.17 F8 "28px on About."
+                div[Labelled Icons] 1160x23@140,5361.78 row gap=30px
+                  div[Rive Mail Labelled] 159x23@140,5361.78
+                    div 159x20@140,5361.78 row gap=4px
+                      div 20x20@140,5361.78
+                        canvas 120x60@140,5321.78
+                      span 135x16@164,5363.78 F18 "mail@kylestbl.com"
+                  div[Rive Pin Labelled] 119.63x23@329,5361.78
+                    div 119.63x20@329,5361.78 row gap=8px
+                      canvas 20x20@329,5361.78
+                      span 91.63x16@357,5363.78 F18 "St. Louis, MO"
+                  div 821.38x19.2@478.63,5363.67 col
+                    p 821.38x19.2@478.63,5363.67 F8 "With labels: Cooper Hewitt Medium, 16px"
+                div[Logo Example] 1160x153@140,5404.78 row gap=30px
+                  div[Rive Logo] 164x153@140,5404.78
+                    div 164x153@140,5404.78
+                      canvas 164x153@140,5404.78
+                  div[Logo Label] 966x43.8@334,5513.98 col
+                    div[Label] 966x43.8@334,5513.98 col gap=3px
+                      div 966x21.59@334,5513.98 col
+                        p 966x21.59@334,5513.98 F7 "Logo"
+                      div 966x19.2@334,5538.58 col
+                        p 966x19.2@334,5538.58 F8 "The blob smashes the logo on hover, and the eyes follow the cursor."
+            div[Motion Panel] 1280x263.41@80,5657.78 col gap=30px pad=30px bg=#f9ea60 r=26px
+              div[Motion Bubble] 1220x203.41@110,5687.78 col gap=20px pad=30px 30px 40px bg=#fff0b3 r=26px
+                div 1160x31.2@140,5717.78 col
+                  h2 1160x31.2@140,5717.78 F5 "Motion"
+                div[Motion Notes] 1160x82.2@140,5768.98 row gap=20px
+                  div[Project page intro Note] 275x63@140,5768.98 col
+                    div[Label] 275x63@140,5768.98 col gap=3px
+                      div 275x21.59@140,5768.98 col
+                        p 275x21.59@140,5768.98 F7 "Project page intro"
+                      div 275x38.41@140,5793.58 col
+                        p 275x38.41@140,5793.58 F8 "Slides up 100px over 0.3s. Ease (0.1, 1, 0.1, 1). Used on this page too."
+                  div[About intro Note] 275x63@435,5768.98 col
+                    div[Label] 275x63@435,5768.98 col gap=3px
+                      div 275x21.59@435,5768.98 col
+                        p 275x21.59@435,5768.98 F7 "About intro"
+                      div 275x38.41@435,5793.58 col
+                        p 275x38.41@435,5793.58 F8 "Slides up 120px over 0.5s after 0.03s. Ease (0, 0.68, 0.21, 1)."
+                  div[Home card reveal Note] 275x82.2@730,5768.98 col
+                    div[Label] 275x82.2@730,5768.98 col gap=3px
+                      div 275x21.59@730,5768.98 col
+                        p 275x21.59@730,5768.98 F7 "Home card reveal"
+                      div 275x57.61@730,5793.58 col
+                        p 275x57.61@730,5793.58 F8 "Covers fade over 0.17 to 0.30s, starting 0.25 to 0.76s after load. Order varies card to card."
+                  div[Nav replay Note] 275x63@1025,5768.98 col
+                    div[Label] 275x63@1025,5768.98 col gap=3px
+                      div 275x21.59@1025,5768.98 col
+                        p 275x21.59@1025,5768.98 F7 "Nav replay"
+                      div 275x38.41@1025,5793.58 col
+                        p 275x38.41@1025,5793.58 F8 "Clicking the nav link for the current page replays its intro without reloading."
+      div 0x0@720,5981.19
+      div 0x0@720,5981.19
+      div[Bot Nav Bar] 1440x240@0,5981.19
+        div[Variant 1] 1440x240@0,5981.19 row bg=#fff0b3
+          div[Footer Content] 1036.8x240@201.59,5981.19 row pad=25px 0px 0px
+            div 118.94x26.41@201.59,6006.19 col
+              p 118.94x26.41@201.59,6006.19 F19 "Kyle Stiebel"
+            div[Right Stack] 308.63x23@929.77,6006.19 row gap=30px
+              div[Rive Mail] 159x23@929.77,6006.19
+                div 159x20@929.77,6006.19 row gap=4px
+                  div 20x20@929.77,6006.19
+                    canvas 120x60@929.77,5966.19
+                  span 135x16@953.77,6008.19 F18 "mail@kylestbl.com"
+              div[Rive Pin] 119.63x23@1118.77,6006.19
+                div 119.63x20@1118.77,6006.19 row gap=8px
+                  canvas 20x20@1118.77,6006.19
+                  span 91.63x16@1146.77,6008.19 F18 "St. Louis, MO"
+    div 1440x0@0,6221.19
+  div 0x0@0,900
+    svg 0x0@0,900

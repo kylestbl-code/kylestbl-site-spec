@@ -6,11 +6,11 @@
 
 | Field | Value |
 |---|---|
-| Title | Kyle Stiebel \| Motion Design Portfolio |
-| Description | Motion Designer based in St. Louis, Missouri. |
+| Title | About \| Kyle Stiebel |
+| Description | Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch. |
 | Robots | max-image-preview:large |
-| OG title | Kyle Stiebel \| Motion Design Portfolio |
-| OG description | Motion Designer based in St. Louis, Missouri. |
+| OG title | About \| Kyle Stiebel |
+| OG description | Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch. |
 | OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/about |
@@ -24,27 +24,30 @@ In page order. Style names are defined at the end of this section.
 - `h1` `F3` Hello, I'm Kyle.
 - `h2` `F4` I'm a motion designer for the St. Louis Cardinals.
 - `h2` `F5` Previously, I spent several years freelancing across motion design and other post-production work.
-- `h2` `F5` I'm interested in:
-- `p` `F6` -making 400 slightly different versions of the same thing
-- `p` `F6` -creating objects out of 3D cubes
-- `p` `F6` -smashing my logo with a blob (interactive design
-- `p` `F6` )
-- `p` `F7` you can reach me at mail@kylestbl.com
-- `p` `F8` Kyle Stiebel
-- `p` `F9` mail@kylestbl.com
-- `p` `F9` St. Louis, MO
+- `h2` `F6` I'm interested in:
+- `p` `F7` making 400 slightly different versions of the same thing
+- `p` `F7` creating objects out of 3D cubes
+- `p` `F8` interactive design (smashing my logo with a blob)
+- `p` `F9` you can reach me at
+- `span` `F10` mail@kylestbl.com
+- `p` `F11` Kyle Stiebel
+- `span` `F12` mail@kylestbl.com
+- `span` `F12` St. Louis, MO
 
 **Styles**
 
 - `F1`: Cooper Hewitt 20px/24px weight 500 #1d1d1d
-- `F2`: Cooper Hewitt 20px/24px weight 500 #cd1653
+- `F2`: Cooper Hewitt 20px/24px weight 600 #1d1d1d
 - `F3`: Cooper Hewitt 38px/45.6px weight 700 #000000
-- `F4`: Cooper Hewitt 20px/24px weight 500 #191412
-- `F5`: Cooper Hewitt 18px/21.6px weight 500 #191412
-- `F6`: IBM Plex Sans Condensed 18px/30.6px weight 400 tracking 0.36px #191412
-- `F7`: Cooper Hewitt 18px/30.6px weight 500 #000000
-- `F8`: Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
-- `F9`: Cooper Hewitt 16px/19.2px weight 500 #1d1d1d
+- `F4`: IBM Plex Sans Condensed 16px/9.6px weight 400 #191412
+- `F5`: IBM Plex Sans Condensed 16px/22.4px weight 400 #191412
+- `F6`: Cooper Hewitt 18px/21.6px weight 700 #191412
+- `F7`: IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
+- `F8`: IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
+- `F9`: Cooper Hewitt 17px/17px weight 500 #1d1d1d
+- `F10`: Cooper Hewitt 17px/17px weight 500 #1d1d1d
+- `F11`: Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+- `F12`: Cooper Hewitt 16px/16px weight 500 #1d1d1d
 
 ## Links
 
