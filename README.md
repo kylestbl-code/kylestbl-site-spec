@@ -17,6 +17,7 @@ The custom React code lives in a separate repo, [`kylestbl-framer-code`](https:/
 | [`pages/`](pages/README.md) | One Markdown file per page: URL, SEO, all copy in page order with its text style, prev/next links, and every video and image with its source URL |
 | [`layout/`](layout/) | Full layout tree for each page: every frame with its Framer layer name, size and position, flex direction, gap, padding, color, radius, and text style |
 | [`media.csv`](media.csv) | Every image and video on the site, listed once per page (219 rows, 199 unique URLs) |
+| [`TODO.md`](TODO.md) | Things to do on the site |
 | [`raw/`](raw/) | Unprocessed capture data: Framer's search index (all page text), `@font-face` rules with font file URLs, `<head>` tags, and the full capture JSON |
 
 ### Reading a layout file
