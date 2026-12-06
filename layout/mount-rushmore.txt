@@ -1,0 +1,75 @@
+# /mount-rushmore  (measured at 1440px, page height 1146px)
+
+# Text styles
+F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F2 = Cooper Hewitt Semibold 20px/24px weight 709 #1d1d1d
+F3 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F4 = Cooper Hewitt 13px/15.6px weight 600 #1d1d1d@0.6
+F5 = Cooper Hewitt 24px/28.8px weight 700 #1d1d1d
+F6 = IBM Plex Sans Condensed 16px/19.2px weight 400 #191412
+F7 = Cooper Hewitt 21px/25.2px weight 600 #f8f2ed align-center
+F8 = Cooper Hewitt 14px/16.8px weight 600 #1d1d1d@0.6
+F9 = Cooper Hewitt 20px/21px weight 600 #1d1d1d
+F10 = Cooper Hewitt 17px/17.85px weight 600 #1d1d1d
+
+# Tree
+body 1440x1146@0,0 bg=#f8f2ed
+  div 1440x1146@0,0
+    div 1440x1146@0,0 col bg=#f8f2ed
+      div[Top Nav Bar] 1440x125@0,0
+        div[Mount Rushmore Active] 1440x125@0,0 row bg=#fff0b3
+          div[Nav Content] 1036.8x125@201.59,0 row pad=0px 0px 10px
+            div 437x153@25.59,-38
+              div[Rive Logo] 437x153@25.59,-38
+                div 437x153@25.59,-38
+              a 85x40@201.09,71 href=./
+            div[Links] 293.48x24@944.91,91 row gap=20px
+              div 46.09x24@944.91,91 col
+                p 46.09x24@944.91,91 href=./ F1 "Work"
+              div[Mount Rushmore] 153.89x24@1011,91 col
+                p 153.89x24@1011,91 href=./mount-rushmore F2 "Mount Rushmore"
+              div 53.5x24@1184.89,91 col
+                p 53.5x24@1184.89,91 href=./about F3 "About"
+      div[Game Row] 1400x1021@20,125 row gap=23px pad=23px 39px
+        div[Side Column] 280x764.58@59,148 col pad=1px 0px 1px 1px
+          div[Side Panel] 279x762.58@60,149 col gap=14px pad=20px 20px 28px bg=#f9ea60 r=26px
+            div[Kicker] 85.05x15.59@80,169 col
+              p 85.05x15.59@80,169 F4 "WHAT IS THIS?"
+            div[Logo] 238x238@80,198.59 row r=24px
+              div 238x238@80,198.59 r=24px
+                img 238x238@80,198.59 r=24px src=https://framerusercontent.com/images/1wPKllrKNtZeMCZF3j0GDUxQDA.png?width=800&height=800
+            div[Heading] 239x52@80,450.59 col gap=4px
+              div[Title] 239x28.8@80,450.59 col
+                h1 239x28.8@80,450.59 F5 "MOUNT RUSHMORE"
+              div[Description] 239x19.2@80,483.39 col
+                p 239x19.2@80,483.39 F6 "Rank the top 4 of any topic."
+            div[Share Button] 239x49.19@80,516.59
+              button 239x49.19@80,516.59 pad=12px 14px bg=#1d1d1d r=20px
+                span 55x27@172,527.59 F7 "Share"
+            div[Divider] 239x1@80,579.78 bg=#1d1d1d@0.2
+            div[Topics Kicker] 46.45x16.8@80,594.78 col
+              p 46.45x16.8@80,594.78 F8 "TOPICS"
+            div[Topics] 239x258@80,625.58
+              div 0x0@0,0
+                div 239x258@80,625.58 col gap=10px
+                  div 130.89x40@80,625.58 row
+                    button 130.89x47@80,622.08 row pad=12px 19px bg=#fff0b3 r=18px
+                      span 90.89x21@100,631.08 F9 "US States"
+                  div 149.25x58@80,675.58 row
+                    button 149.25x58@80,675.58 row pad=10px 16px bg=#f9ea60 r=15px
+                      span 115.25x35.69@97,686.73 F10 "Woodstock '99 Performers"
+                  div 192.84x40@80,743.58 row
+                    button 192.84x40@80,743.58 row pad=10px 16px bg=#f9ea60 r=15px
+                      span 158.84x17.84@97,754.66 F10 "American Presidents"
+                  div 164.16x40@80,793.58 row
+                    button 164.16x40@80,793.58 row pad=10px 16px bg=#f9ea60 r=15px
+                      span 130.16x17.84@97,804.66 F10 "Fast Food Chains"
+                  div 152.27x40@80,843.58 row
+                    button 152.27x40@80,843.58 row pad=10px 16px bg=#f9ea60 r=15px
+                      span 118.27x17.84@97,854.66 F10 "Big Ten Schools"
+        div[Mount Rushmore Game] 1019x975@362,148
+          div 0x0@0,0
+            div 1019x975@362,148
+              canvas 1019x975@362,148
+    div 1440x0@0,1146
+  div 0x0@0,900

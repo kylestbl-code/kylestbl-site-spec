@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Holiday E-Card
 - `p` `F4` I designed and animated this Holiday E-Card for season ticket holders, mixing holiday cheer with a few nods to the season. Starring: Mr. Squirrel, a Gold Glove, and one slightly cross-eyed shape layer cardinal.
@@ -55,6 +56,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./shoutvideo` |
 |  | `./misc` |
@@ -72,6 +74,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/kTUSeezSXiD4zrrmoEouphLudFA.png?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/cR5Rq8j5AyTM6ZJOmGmp0U8j8w.png?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/zwi73J6BS6cdmJs8UBNnX5wA44.png?width=1920&height=1080 |

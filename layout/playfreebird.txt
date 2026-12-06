@@ -23,11 +23,12 @@ body 1440x6683.73@0,0 bg=#f8f2ed
             div 437x153@25.59,-38
               div[Rive Logo] 437x153@25.59,-38
                 div 437x153@25.59,-38
-                  canvas 437x153@25.59,-38
               a 85x40@201.09,71 href=./
-            div 119.59x24@1118.8,91 row gap=20px
-              div 46.09x24@1118.8,91 col
-                p 46.09x24@1118.8,91 href=./ F1 "Work"
+            div[Links] 290.06x24@948.33,91 row gap=20px
+              div 46.09x24@948.33,91 col
+                p 46.09x24@948.33,91 href=./ F1 "Work"
+              div[Mount Rushmore] 150.47x24@1014.42,91 col
+                p 150.47x24@1014.42,91 href=./mount-rushmore F2 "Mount Rushmore"
               div 53.5x24@1184.89,91 col
                 p 53.5x24@1184.89,91 href=./about F2 "About"
       div 0x0@0,0
@@ -239,4 +240,3 @@ body 1440x6683.73@0,0 bg=#f8f2ed
                   span 91.63x16@1146.77,6470.73 F11 "St. Louis, MO"
     div 1440x0@0,6683.73
   div 0x0@0,900
-    svg 0x0@0,900

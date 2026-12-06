@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Misc Projects
 - `p` `F4` A collection of projects I wanted to put somewhere other than my personal hard drive, featuring a little VFX action.
@@ -63,6 +64,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./holiday-ecard` |
 |  | `./openingday2026` |
@@ -90,6 +92,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 572.5x322.67 |  | https://framerusercontent.com/images/mrnKK5pb8MWnQnXqrOmOaJ1oicQ.png?width=1440&height=810 |
 | image |  | 572.5x322.67 |  | https://framerusercontent.com/images/Wq1Iull88KucrzEAv3AVcvDXZ8.png?width=1440&height=810 |
 | image |  | 572.5x322.67 |  | https://framerusercontent.com/images/cqIZZ8gHflga2Gk6N0C2eqXwCAY.png?width=1440&height=810 |

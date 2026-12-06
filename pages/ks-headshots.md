@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Kids Sunday Player Headshots
 - `p` `F4` Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!
@@ -57,6 +58,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./playfreebird` |
 |  | `./2026pregame` |
@@ -74,6 +76,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/7J5Awf2qCvyLyxeUelnPtObYpqM.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/NhcpJB0aDprbPqpQeO7fNQlKmY.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/ExuNqvB7wg0tH6afwBTiU8h5K8.jpg?width=1848&height=924 |

@@ -80,6 +80,14 @@ try {
     });
 
   await send("Page.enable");
+  // A Windows contrast theme makes Chrome override every colour on the page
+  // (forced colors). Switch that off so the capture records the site's own colours.
+  await send("Emulation.setEmulatedMedia", {
+    features: [
+      { name: "forced-colors", value: "none" },
+      { name: "prefers-color-scheme", value: "light" },
+    ],
+  });
   await send("Page.navigate", { url: SITE });
   await sleep(4000);
   await send("Runtime.evaluate", { expression: "window.__CAPTURE_RETURN = true" });

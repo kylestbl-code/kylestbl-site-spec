@@ -1,6 +1,6 @@
 {
   "$meta": {
-    "captured": "2026-12-02",
+    "captured": "2026-12-06",
     "viewport": 1440,
     "sources": "Named colors and text styles come from the Framer project. Measured values come from the published pages (raw/capture.json). Borders and shadows aren't recorded by the capture, so they come from the Framer project.",
     "styleReference": "https://www.kylestbl.com/style shows these colors, type, bubbles and components on one page."
@@ -41,7 +41,7 @@
       "/misc": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
       "/dawgs": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
       "/style": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": "#fff0b3" },
-      "/page": { "nav": "#ffffff", "page": "#f8f2ed", "footer": "#f8f2ed" }
+      "/mount-rushmore": { "nav": "#fff0b3", "page": "#f8f2ed", "footer": null, "$note": "Doesn't use the Main Layout template and has no footer. Its side panel is #f9ea60." }
     },
     "text": {
       "ink": "#1d1d1d",

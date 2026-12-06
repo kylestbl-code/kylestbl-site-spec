@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Pregame Segments 2026
 - `p` `F4` I developed a template for the venue’s rotating pregame segments. Each title could be swapped into the template and was automatically reformatted, cropped, and animated across multiple LED formats, allowing me to produce more than 140 renders efficiently.
@@ -57,6 +58,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./ks-headshots` |
 |  | `./tarpsoff` |
@@ -75,6 +77,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/M8x8sCLYN73kJUgfjFHtmEnDs.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/52MmECNFezE0tRBgYpB4DrMmVdc.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/kf83yyhpRfE4YwudxBSloC4SU.jpg?width=1920&height=1080 |

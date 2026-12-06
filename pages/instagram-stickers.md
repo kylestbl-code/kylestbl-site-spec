@@ -20,9 +20,10 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Instagram Stickers
-- `p` `F4` I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork from across the team’s history, including the primary mark and vintage brand graphics.
+- `p` `F4` I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork, including the primary mark and vintage brand graphics.
 - `p` `F4` These stickers can be found on the Cardinals GIPHY page, alongside additional work created by my colleagues.
 - `h1` `F3` Specs
 - `p` `F5` Each sticker was kept under 5 MB and animated at 15 fps. Built from vector artwork and using basic After Effects tools, the animations feature limited frames, colors, and effects to stay fast and readable at small sizes.
@@ -57,6 +58,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./bigarchmarch` |
 |  | `./timetofly` |
@@ -75,4 +77,6 @@ Internal links in page order, top to bottom.
 
 ## Images and other media
 
-None.
+| Type | Layer | Size | Alt | Source |
+|---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |

@@ -22,6 +22,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` DAWG Home Run Boards
 - `p` `F4` I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner.
@@ -57,6 +58,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 | I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner. | `./playfreebird` |
 |  | `./2026pregame` |
@@ -78,6 +80,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/tZVVVHWVUu8BSBIVByYRKAHJQjw.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/Ry4J8wAnhCU0Hz9rvnXt1LRaKA.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/CAJgukBeum7WUdJjVCtrY9T4C4.jpg?width=1848&height=924 |

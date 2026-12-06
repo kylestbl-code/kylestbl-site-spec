@@ -1,6 +1,30 @@
 {
- "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-vEaZpRjC3zXq.json",
+ "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json",
  "data": {
+  "/mount-rushmore": {
+   "version": 1,
+   "title": "Kyle Stiebel | Motion Design Portfolio",
+   "description": "Motion Designer based in St. Louis, Missouri.",
+   "keywords": "",
+   "h1": [
+    "MOUNT RUSHMORE"
+   ],
+   "h2": [],
+   "h3": [],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "WHAT IS THIS?",
+    "Rank the top 4 of any topic.",
+    "TOPICS"
+   ],
+   "codeblock": [],
+   "url": "/mount-rushmore"
+  },
   "/instagram-stickers": {
    "version": 1,
    "title": "Instagram Stickers | Kyle Stiebel",
@@ -17,8 +41,9 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
-    "I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork from across the team’s history, including the primary mark and vintage brand graphics.",
+    "I animated a collection of Instagram stickers featuring Cardinals logos and brand artwork, including the primary mark and vintage brand graphics.",
     "These stickers can be found on the Cardinals GIPHY page, alongside additional work created by my colleagues.",
     "Each sticker was kept under 5 MB and animated at 15 fps. Built from vector artwork and using basic After Effects tools, the animations feature limited frames, colors, and effects to stay fast and readable at small sizes.",
     "Big Arch March",
@@ -44,6 +69,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I designed and animated the Time To Fly big moment boards, combining volumetric clouds and heavy grain to give it a rough, grungy aesthetic. Speaker warning.",
     "Instagram Stickers",
@@ -71,6 +97,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style attempts to match the energy of a group of shirtless men scream-cheering at a baseball game.",
     "Pregame Segments",
@@ -96,6 +123,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
     "Tarps Off",
@@ -123,6 +151,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
     "Play Free Bird",
@@ -151,6 +180,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I designed and animated these Play Free Bird boards for the ballpark's win celebration, built around “Free Bird” as the victory anthem. The visuals draw from Americana, 1970s rock posters, and classic bald cardinal eagle imagery.",
     "I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner.",
@@ -179,6 +209,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I developed a template for the venue’s rotating pregame segments. Each title could be swapped into the template and was automatically reformatted, cropped, and animated across multiple LED formats, allowing me to produce more than 140 renders efficiently.",
     "Kids Sunday Headshots",
@@ -204,6 +235,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I designed and animated this Holiday E-Card for season ticket holders, mixing holiday cheer with a few nods to the season. Starring: Mr. Squirrel, a Gold Glove, and one slightly cross-eyed shape layer cardinal.",
     "Shout Video",
@@ -229,6 +261,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "I created the Shout between-innings music video, compositing green-screen performances with pre-recorded fan footage and other animated elements. The piece is designed to be cut with live crowd shots during playback.",
     "Time To Fly",
@@ -237,6 +270,36 @@
    ],
    "codeblock": [],
    "url": "/shoutvideo"
+  },
+  "/about": {
+   "version": 1,
+   "title": "About | Kyle Stiebel",
+   "description": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch.",
+   "keywords": "",
+   "h1": [
+    "Hello, I'm Kyle."
+   ],
+   "h2": [
+    "I'm a motion designer for the St. Louis Cardinals.",
+    "Previously, I spent several years freelancing across motion design and other post-production work.",
+    "I'm interested in:"
+   ],
+   "h3": [],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "making 400 slightly different versions of the same thing",
+    "creating objects out of 3D cubes",
+    "interactive design",
+    "you can reach me at",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/about"
   },
   "/misc": {
    "version": 1,
@@ -259,6 +322,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "A collection of projects I wanted to put somewhere other than my personal hard drive, featuring a little VFX action.",
     "I designed and animated this circus-themed Top 3 feature, drawing from vintage circus posters and Cuphead (the video game).A displacement-map setup made it easy to swap any logo or graphic onto the curtains (carousel below).",
@@ -271,35 +335,6 @@
    ],
    "codeblock": [],
    "url": "/misc"
-  },
-  "/about": {
-   "version": 1,
-   "title": "About | Kyle Stiebel",
-   "description": "Kyle Stiebel is a motion designer for the St. Louis Cardinals. Get in touch.",
-   "keywords": "",
-   "h1": [
-    "Hello, I'm Kyle."
-   ],
-   "h2": [
-    "I'm a motion designer for the St. Louis Cardinals.",
-    "Previously, I spent several years freelancing across motion design and other post-production work.",
-    "I'm interested in:"
-   ],
-   "h3": [],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "About",
-    "making 400 slightly different versions of the same thing",
-    "creating objects out of 3D cubes",
-    "interactive design (smashing my logo with a blob)",
-    "you can reach me at",
-    "Kyle Stiebel"
-   ],
-   "codeblock": [],
-   "url": "/about"
   },
   "/brand-motion": {
    "version": 1,
@@ -321,6 +356,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "When you have hundreds of videos to produce and different people making them, keeping everything consistent can get complicated.",
     "So, I hand-coded (Claude did it) the Cardinals Animation Library to help with that, giving our video editors and motion designers access to shared templates, animations, and brand assets.",
@@ -365,6 +401,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
     "Misc Projects",
@@ -387,6 +424,7 @@
    "h6": [],
    "p": [
     "Work",
+    "Mount Rushmore",
     "About",
     "Kyle Stiebel"
    ],

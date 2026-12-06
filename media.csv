@@ -1,4 +1,5 @@
 page,type,layer,width,height,alt,url,poster
+/,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /,video,,281,333.81,,https://stream.mux.com/5PBIZlbmNoB02C00gmf5VOipbPFVdfUy8sNlNjDkLPy3U/1080p.mp4,
 /,image,,281,333.81,,https://framerusercontent.com/images/EmenrSITx0uZ1gJA7vMLfInxY60.png?width=1080&height=1283,
 /,video,,281,335.08,,https://stream.mux.com/g855dBlZap02A5m00o0101V2gi3p6kg2FiiDgS01HXsAJLlE/1080p.mp4,
@@ -23,6 +24,7 @@ page,type,layer,width,height,alt,url,poster
 /,image,,281,334.52,,https://framerusercontent.com/images/tfxeuQTmZ5HNjYTYQNTMA8EzI8.png?width=1080&height=1283,
 /,video,,281,334.52,,https://stream.mux.com/m01u78W9GY85Wd00MtaXoKub9iYAlkVgnC3bbyt02O01BK4/1080p.mp4,
 /,image,,281,334.52,,https://framerusercontent.com/images/jCU8h8MBEYxICwyfi96OGBnBnP4.png?width=1080&height=1283,
+/openingday2026,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /openingday2026,video,,900,505.61,,https://stream.mux.com/4zq7fP7n008DRI01IMoyirnUB1cgME3SYYnpi9tu48QDw/1080p.mp4,https://framerusercontent.com/images/JokStV1tSzeaOXgAF6Gqld6Y030.png?width=1920&height=1080
 /openingday2026,video,,575,431.25,,https://stream.mux.com/jml7w2D34TAWDjApDvYe4Mz11d7p49bMXzP02801kjzNs/1080p.mp4,https://framerusercontent.com/images/ATnsCa7hRws6IK9ajZ6VBLgsQ.png?width=1080&height=810
 /openingday2026,video,,575,431.25,,https://stream.mux.com/fG02pijGZ6XQD00gtKiByyxmiMgqZQaEgN00Yl8j02EhZEo/1080p.mp4,https://framerusercontent.com/images/URMRMEaGTpJdfyHsNMmiS670E.png?width=1080&height=810
@@ -36,7 +38,9 @@ page,type,layer,width,height,alt,url,poster
 /openingday2026,image,,420,237.28,,https://framerusercontent.com/images/tx2TruqA7jFTjNbRHfI8BAjHg8.jpg?width=1848&height=924,
 /openingday2026,image,,420,237.28,,https://framerusercontent.com/images/g2EWA6uMmr6JMUL35PI3oS8RtQ.png?width=480&height=270,
 /openingday2026,image,,420,237.28,,https://framerusercontent.com/images/9gSSOjVKLFAPyRZfvhUMg5ksQZw.png?width=480&height=270,
+/about,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /about,image,,395,423,,https://framerusercontent.com/images/Opo5qBd5fcWyYv2p6XsxqShVqHs.png?width=395&height=495,
+/shoutvideo,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /shoutvideo,video,,900,505.61,,https://stream.mux.com/QYrKhZjMLGaGqJxf2nc02gDPo64026JKgpxw0101rq7VeyM/1080p.mp4,https://framerusercontent.com/images/LRjeSOJiHW4BiQkbQ42mNaMfrc.png?width=1920&height=1080
 /shoutvideo,video,,575,431.25,,https://stream.mux.com/17AUoue33HhLt02fpu7v45E2vXorj1nAwlSV44dcPejE/1080p.mp4,https://framerusercontent.com/images/ML5U1CdJNuhtHep9sbc8sagZ80.png?width=1080&height=810
 /shoutvideo,video,,575,431.25,,https://stream.mux.com/IECRhDVzyvqrrG8JkbDU5QwB7BwrwUf7iqXFXmQXy3s/1080p.mp4,https://framerusercontent.com/images/w5LqVOWTj16bZsUvKmz8lqhODkA.png?width=1080&height=810
@@ -50,6 +54,7 @@ page,type,layer,width,height,alt,url,poster
 /shoutvideo,image,,420,237.28,,https://framerusercontent.com/images/qs0sfRiK9ETS1f1n9B1EsNAQmo0.jpg?width=1920&height=1080,
 /shoutvideo,image,,420,237.28,,https://framerusercontent.com/images/nH7L6bBrvPFjKbq3tBacCgEeq4c.jpg?width=1920&height=1080,
 /shoutvideo,image,,420,237.28,,https://framerusercontent.com/images/02AMF4cDP7AKCgQgfj6OTK3G0.jpg?width=1920&height=1080,
+/misc,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /misc,video,,769.59,432.34,,https://stream.mux.com/01SQ02jUvlkbbDhnH7THbQaDkRN02bnygoOIEuKB8lZlmk/1080p.mp4,https://framerusercontent.com/images/qy7cGlsPFZUDJDW52NizBKmtwo.png?width=1920&height=1080
 /misc,video,,649.59,365.39,,https://stream.mux.com/87fcyGWshAsMY01fKjmrZHAsm8whpbtoSGjCSFOhLYV8/1080p.mp4,https://framerusercontent.com/images/qdpV1YSjJag20Ub3wIkBrqf1VQ.png?width=1440&height=810
 /misc,video,,495.41,371.55,,https://stream.mux.com/2wsqjiq2oAGLVDJNBr02PpKoP00Bp202AUVYuknpFGsbcc/1080p.mp4,https://framerusercontent.com/images/isgxnwEFHyYl1sJit4Zru607ibE.png?width=1080&height=810
@@ -73,6 +78,7 @@ page,type,layer,width,height,alt,url,poster
 /misc,video,,348,435.17,,https://stream.mux.com/OR0101f2jxhFzvUcEBx02brmKEncU00025e3YwFIAt3BWokY/1080p.mp4,https://framerusercontent.com/images/P2sfQRpk1pRa6nIvoLw6cChSLKo.png?width=1080&height=1350
 /misc,video,,348,435,,https://stream.mux.com/p01ccTK94Ol00lUKx2JnuY00N6xVoX7X4IKxSTm6dGzFk4/1080p.mp4,https://framerusercontent.com/images/EkBUSAeIZIugHW1xB7uCRTd64.png?width=1080&height=1350
 /misc,video,,434,434,,https://stream.mux.com/X8Z39DkjdNrjPEAF6eKe1IN8S5DlFql47G8mNpH7l4U/1080p.mp4,https://framerusercontent.com/images/5BSCorObTqJPnb9Cgqq1WuePJg.png?width=1080&height=1080
+/brand-motion,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /brand-motion,image,,30.94,30.94,,https://framerusercontent.com/images/fErjSPfm7EudCPgtO8VRPZdyTc.svg?width=64&height=64,
 /brand-motion,video,,335.83,297.19,,https://stream.mux.com/7ETHRPTrJ28iRpXO1vZoiUV9ZMkYsFpfSzYMFnTGBLM/1080p.mp4,https://framerusercontent.com/images/FbRVTM4e74zorBJ1KaoD6328.png?width=540&height=540
 /brand-motion,video,,356.2,633.25,,https://stream.mux.com/HRg1SbtHNmcAWX8tfY800OaO9z7D6oP2WS7QxohUOtZ00/1080p.mp4,https://framerusercontent.com/images/zyTipyHKOvxcdrX0dDjIsUSm57M.png?width=540&height=960
@@ -89,6 +95,7 @@ page,type,layer,width,height,alt,url,poster
 /brand-motion,video,,356.2,315.22,,https://stream.mux.com/n4pQHNAWytyGVu4uRjZXziQBa2vInuUvgjSLijWbARk/1080p.mp4,https://framerusercontent.com/images/3m4zkTOyFoEQANq3hoBzB9g8fM.png?width=1120&height=992
 /brand-motion,video,,356.2,315.22,,https://stream.mux.com/NBRjJetu6NQ1iEaMj3SJOEF8lpwPf67hm6EXuMapygQ/1080p.mp4,https://framerusercontent.com/images/eQfiVoNqEP4a8J0BUAVeN4guztg.png?width=1120&height=992
 /brand-motion,video,,356.2,315.22,,https://stream.mux.com/AX13sLbDSi1R9mtcxSu1l3Cfa02kFnMnoADfUxdf2PrI/1080p.mp4,https://framerusercontent.com/images/f0Pev7UblYJUInAhMfb7U1arsgM.png?width=1120&height=992
+/holiday-ecard,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /holiday-ecard,video,,900,505.61,,https://stream.mux.com/LetRhKbJW2xYvFV7vc7y026d02Te00RNkcc33D7rrIHSRA/1080p.mp4,https://framerusercontent.com/images/Cm5OvmxYfiTx4abwGAqszoRcQvc.jpg?width=1920&height=1080
 /holiday-ecard,video,,765.59,574.19,,https://stream.mux.com/D6Az29MJjDX701wvjruxCxXs5101puD37lGwA33PFMOZI/1080p.mp4,https://framerusercontent.com/images/PaD5MK5AokGl0aHCLpHdpMg2Oa8.png?width=1080&height=810
 /holiday-ecard,video,,371.19,279.08,,https://stream.mux.com/Qts1HvIRdAMyXQx4CgqiO1zdAVIyuflX4D5y9fifDXc/1080p.mp4,https://framerusercontent.com/images/qVv1D4KCWXizmA1stbYbVMMNXc.png?width=1080&height=810
@@ -101,6 +108,7 @@ page,type,layer,width,height,alt,url,poster
 /holiday-ecard,image,,420,237.28,,https://framerusercontent.com/images/YkwSMOo7tTIe0wrYgXJvJlGs8.png?width=1920&height=1080,
 /holiday-ecard,image,,420,237.28,,https://framerusercontent.com/images/n9RPgCYENZBRKsAyuTrgNdWdkyM.png?width=1920&height=1080,
 /holiday-ecard,image,,420,237.28,,https://framerusercontent.com/images/63JMDJbxEgRK9ielNbyMVooJQ.png?width=1920&height=1080,
+/2026pregame,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /2026pregame,video,,900,505.61,,https://stream.mux.com/iTth4KaO00TutYjUXm2PV51IWMc7KO4D02DM5g5MUq3028/1080p.mp4,https://framerusercontent.com/images/LwcwVkIwVbQyAMbH8TObZDKFf0Q.jpg?width=1920&height=1080
 /2026pregame,video,,765.59,575.63,,https://stream.mux.com/O9qyMU6N99dlWdE3VMk026GnB56GI02eRjKpNs01H15TTI/1080p.mp4,https://framerusercontent.com/images/b74CEbldT7pGLqaaF7s5lW9t8.png?width=1080&height=810
 /2026pregame,video,,379.41,285.27,,https://stream.mux.com/PXimFaTZcIJ42BF3T00HFbytDzqRmoiRbAX8NRBptSzU/1080p.mp4,https://framerusercontent.com/images/ObdabTu1R2pRxfnCGp62UP8ag8.png?width=1080&height=810
@@ -114,6 +122,7 @@ page,type,layer,width,height,alt,url,poster
 /2026pregame,image,,420,237.28,,https://framerusercontent.com/images/hbh6XPxQ4UVX0nP5NJY96orLM.jpg?width=1920&height=1080,
 /2026pregame,image,,420,237.28,,https://framerusercontent.com/images/KXvZg6JSLyF46ik2vrx1Q9ICI.jpg?width=1920&height=1080,
 /2026pregame,image,,420,237.28,,https://framerusercontent.com/images/kQK4iKOlJcAwjJ6n8gcHormgZyw.jpg?width=1920&height=1080,
+/ks-headshots,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /ks-headshots,video,,900,505.61,,https://stream.mux.com/02TF02tbc7IFUPsGOnqFT0074HCJ9gCXBTxEIAHdthosM8/1080p.mp4,https://framerusercontent.com/images/P3wlx2LBiz9aWA0lGsLLXZXXc.jpg?width=1920&height=1080
 /ks-headshots,video,,429.19,321.89,,https://stream.mux.com/kdJmfrKXC3UHGEHD00Yyu5xyCC5qX0201xUDoogJ5XJmq8/1080p.mp4,https://framerusercontent.com/images/NY22D3e1htwwjoGXC1OoECLytxc.png?width=1080&height=810
 /ks-headshots,video,,429.19,321.89,,https://stream.mux.com/lPYE4001T016S3TjSkA5EkQp66bHNTzfkcf017ZCRA3sp00/1080p.mp4,https://framerusercontent.com/images/ylIsKg5maMLnX8MmZcJO3E3jDY.png?width=1080&height=810
@@ -126,6 +135,7 @@ page,type,layer,width,height,alt,url,poster
 /ks-headshots,image,,420,237.28,,https://framerusercontent.com/images/2GhCK5kIi97fqinh1GKPIWCRbA8.jpg?width=1920&height=1080,
 /ks-headshots,image,,420,237.28,,https://framerusercontent.com/images/3DWrUhfUGks1oYizjMosJBJR6Vc.jpg?width=1848&height=924,
 /ks-headshots,image,,420,237.28,,https://framerusercontent.com/images/U08KAbV5DIUh5hjLsqrY2oWFZ58.jpg?width=1920&height=1080,
+/playfreebird,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /playfreebird,video,,900,505.61,,https://stream.mux.com/xzX00X01t91z5FCbXkDpq7nwY01QesGx101iFLw561iJjnQ/1080p.mp4,https://framerusercontent.com/images/Jhr5ix4oRXOURg0TPJU1WB5VGg.jpg?width=1920&height=1080
 /playfreebird,video,,556.8,417.59,,https://stream.mux.com/s8FX02rWD5o02X7TFGrisP2GUiIxrJGMzyh7soMZMqSqY/1080p.mp4,https://framerusercontent.com/images/4qmBvPDVkARxrg8GOjHXaF3I.png?width=1080&height=810
 /playfreebird,video,,556.8,417.59,,https://stream.mux.com/Sv32mZTIMOjLQzRDvNYLHePT6ZtOttj01zZWVg01flVkw/1080p.mp4,https://framerusercontent.com/images/8lBw9nt4wLHHHQwRp8MGkOMMWM.png?width=1080&height=810
@@ -151,6 +161,7 @@ page,type,layer,width,height,alt,url,poster
 /playfreebird,image,,420,237.28,,https://framerusercontent.com/images/zXwbs9Hnh7imQfH1Dn73w56Bpk.jpg?width=1848&height=924,
 /playfreebird,image,,420,237.28,,https://framerusercontent.com/images/TmEEOxL9r8CzBHqzXWIoMSvfcJM.jpg?width=1848&height=924,
 /playfreebird,image,,420,237.28,,https://framerusercontent.com/images/VCrtP2oUduSQTx65Zp3AVW2LXl0.jpg?width=1848&height=924,
+/bigarchmarch,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /bigarchmarch,video,,900,505.61,,https://stream.mux.com/3hjOTsK6VMw84L02bLJ2yqFz4VKrE77Q00KUYYdsnHhkk/1080p.mp4,https://framerusercontent.com/images/xznnlXie6YihfIkYqSCWHP8oA.jpg?width=1920&height=1080
 /bigarchmarch,video,,376.66,282.48,,https://stream.mux.com/G028GKTLDJJWWsDPFpjjH3y5ORMEabLD9Ew6UPbEfDR4/1080p.mp4,https://framerusercontent.com/images/gjgVXviZbrF0StNX3su37KvOZQ.png?width=1080&height=810
 /bigarchmarch,video,,376.67,282.5,,https://stream.mux.com/WjWiL0000LMey5kWB6xa5LEYzajzJgHTMeCIgm4wXwupI/1080p.mp4,https://framerusercontent.com/images/z2GRv58Xpm2UqkclbZu4ot7EhsQ.png?width=1080&height=810
@@ -163,6 +174,7 @@ page,type,layer,width,height,alt,url,poster
 /bigarchmarch,image,,635,358.75,,https://framerusercontent.com/images/xznnlXie6YihfIkYqSCWHP8oA.jpg?width=1920&height=1080,
 /bigarchmarch,image,,635,358.75,,https://framerusercontent.com/images/omqwGLmtPuJdgmqW4ht0EOCrPc.jpg?width=1920&height=1080,
 /bigarchmarch,image,,1280,235.72,,https://framerusercontent.com/images/yQze6cxLfNZR8C8uxeydu0WIXcE.jpg?width=1080&height=200,
+/tarpsoff,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /tarpsoff,video,,900,505.61,,https://stream.mux.com/KAU9HuCansBeEp56dfWpwyjBGTipj3mNk1VNB02bCq5Q/1080p.mp4,https://framerusercontent.com/images/Hcfik9rn4UglKe4ccOCJvZfdO4.jpg?width=1920&height=1080
 /tarpsoff,video,,429.19,322.69,,https://stream.mux.com/A74eJVD00P6gR31FUsKEy5fkGVdhu13glOeDs02Oz4m64/1080p.mp4,https://framerusercontent.com/images/kjQsZEjvT2bHTMQXFxfYsi3VTA.png?width=1080&height=810
 /tarpsoff,video,,715.81,322.86,,https://stream.mux.com/oz7p01ayZ0202cNFlIJ11X2r0000ffqnabp34qsXzfO1fdlk/1080p.mp4,https://framerusercontent.com/images/mXMwqEZXPyJx2WktVXMIK7Y1gOw.png?width=1796&height=810
@@ -178,6 +190,7 @@ page,type,layer,width,height,alt,url,poster
 /tarpsoff,image,,420,237.28,,https://framerusercontent.com/images/rFe5bIHWwtRIyRabZ7ehOfZL9A.jpg?width=1920&height=1080,
 /tarpsoff,image,,420,237.28,,https://framerusercontent.com/images/n9d6oCRZ5J6FIbItX7wsNpi4eCI.jpg?width=1848&height=924,
 /tarpsoff,image,,420,237.28,,https://framerusercontent.com/images/PY4un7vT0foF71klyHjvf8BVBw.jpg?width=1848&height=924,
+/timetofly,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /timetofly,video,,900,505.61,,https://stream.mux.com/lSPCUezHT5cOIxOGscXu4IuryDAheWIbKm8d5ZjEPGA/1080p.mp4,https://framerusercontent.com/images/iFB4mTNczMsnyQ4Hv6DVpR9ET8.png?width=1920&height=1080
 /timetofly,video,,572.5,429.38,,https://stream.mux.com/aWfahXwa02Ohgshj02vTAWM02gIycCQSNhLk77y3bfcd1Q/1080p.mp4,https://framerusercontent.com/images/TExn25c9EtOks9Y3BTuYyDuXKHI.png?width=1080&height=810
 /timetofly,video,,572.5,429.38,,https://stream.mux.com/x102gHCmSKMvCIqO6uw1XO7XTvgRxI5FvfGMuWzKvtOM/1080p.mp4,https://framerusercontent.com/images/AIxvlpASFwSY0BfoA5YRvaFNIA.png?width=1080&height=810
@@ -191,6 +204,7 @@ page,type,layer,width,height,alt,url,poster
 /timetofly,image,,420,237.28,,https://framerusercontent.com/images/qwxHjvuecffsB8XWer8tEtheU9s.jpg?width=1920&height=1080,
 /timetofly,image,,420,237.28,,https://framerusercontent.com/images/wV97SWfEOgNLSRGbOEjLvCuqBU.jpg?width=1920&height=1080,
 /timetofly,image,,420,237.28,,https://framerusercontent.com/images/UOQ7zQOVGCpCbOOx1e33pzjK4Y.jpg?width=1920&height=1080,
+/instagram-stickers,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /instagram-stickers,video,,379.8,379.8,,https://stream.mux.com/TQ2xKJZe004BqLD02lK2IxyQHDcPsRazkc6ZBcT8aK00SA/1080p.mp4,https://framerusercontent.com/images/dg2ANIkaZ7dWgJJPC7cEpAfE.png?width=1080&height=1080
 /instagram-stickers,video,,379.8,379.8,,https://stream.mux.com/01XCb78KM8YRLlkTE019D7jN8cRid3xYqCiAIU7Htm0001o/1080p.mp4,https://framerusercontent.com/images/nVHgrCnfvseuZH8cl8k68xqR31w.png?width=1080&height=1080
 /instagram-stickers,video,,1160,287.83,,https://stream.mux.com/GzEG6TK9cmsrZVyZ02AV442WIX8JwGlI9D0000SG6j6FsI/720p.mp4,https://framerusercontent.com/images/berzfgP5I7l0G3ZCzDvpCZZc5Uk.png?width=1080&height=268
@@ -198,6 +212,9 @@ page,type,layer,width,height,alt,url,poster
 /instagram-stickers,video,,214.58,214.58,,https://stream.mux.com/LwCQ7r8zrZKObAmRFgX4uIeM2CrBvj3tFuPhEgBzr00s/1080p.mp4,https://framerusercontent.com/images/4eMuCeRdZgORB9GHXItga763S0Q.png?width=1080&height=1080
 /instagram-stickers,video,,214.58,214.58,,https://stream.mux.com/lk8j9s1OHVk9ym9A01hcIVfdbUlVpbBTgNs1NsV01Fbqw/1080p.mp4,https://framerusercontent.com/images/GJ6ZKSkcm3Mz3SheOZR9KMWb0.png?width=1080&height=1080
 /instagram-stickers,video,,417.83,106.31,,https://stream.mux.com/qAIqMl2pLv4MvLUTb02nBY77osmz01O94R02G1zztMK9Wk/720p.mp4,https://framerusercontent.com/images/wc2UWtqEhwvpxYtVG0AcMQUPj8.png?width=1080&height=550
+/mount-rushmore,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
+/mount-rushmore,image,,238,238,"Lincoln, from the Mount Rushmore game",https://framerusercontent.com/images/1wPKllrKNtZeMCZF3j0GDUxQDA.png?width=800&height=800,
+/dawgs,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /dawgs,video,,900,505.61,,https://stream.mux.com/xVoK9gl01P4I7pJlACMLUrqeth501NsGO6qhA8i8BWFIs/1080p.mp4,https://framerusercontent.com/images/hMpDAdTm3z6BezssaJsuPPFn5zg.jpg?width=1920&height=1080
 /dawgs,video,,572.5,429.38,,https://stream.mux.com/aYnxVdBgzY02so2RwgLbAWI38W4aVK2d7cigLHM7FH4g/1080p.mp4,https://framerusercontent.com/images/INnQFCgMu1ct6gtJ3lKenjbm0yY.png?width=1080&height=810
 /dawgs,video,,572.5,429.38,,https://stream.mux.com/DH2Tq3orITN01RTn4uZ01LrUq02r8q9IpzJaTcEMi3fHFA/1080p.mp4,https://framerusercontent.com/images/mIl3WFXRvCLz0cAmaYqueirLk.png?width=1080&height=810
@@ -213,6 +230,7 @@ page,type,layer,width,height,alt,url,poster
 /dawgs,image,,420,237.28,,https://framerusercontent.com/images/zXwbs9Hnh7imQfH1Dn73w56Bpk.jpg?width=1848&height=924,
 /dawgs,image,,420,237.28,,https://framerusercontent.com/images/TmEEOxL9r8CzBHqzXWIoMSvfcJM.jpg?width=1848&height=924,
 /dawgs,image,,420,237.28,,https://framerusercontent.com/images/VCrtP2oUduSQTx65Zp3AVW2LXl0.jpg?width=1848&height=924,
+/style,background-image,,437,153,,https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080,
 /style,video,,738,414.59,,https://stream.mux.com/4zq7fP7n008DRI01IMoyirnUB1cgME3SYYnpi9tu48QDw/1080p.mp4,https://framerusercontent.com/images/JokStV1tSzeaOXgAF6Gqld6Y030.png?width=1920&height=1080
 /style,video,,402,302.25,,https://stream.mux.com/jml7w2D34TAWDjApDvYe4Mz11d7p49bMXzP02801kjzNs/1080p.mp4,https://framerusercontent.com/images/ATnsCa7hRws6IK9ajZ6VBLgsQ.png?width=1080&height=810
 /style,video,,373.33,444.44,,https://stream.mux.com/5PBIZlbmNoB02C00gmf5VOipbPFVdfUy8sNlNjDkLPy3U/1080p.mp4,

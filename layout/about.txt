@@ -2,17 +2,18 @@
 
 # Text styles
 F1 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
-F2 = Cooper Hewitt 20px/24px weight 600 #1d1d1d
-F3 = Cooper Hewitt 38px/45.6px weight 700 #000000
-F4 = IBM Plex Sans Condensed 16px/9.6px weight 400 #191412
-F5 = IBM Plex Sans Condensed 16px/22.4px weight 400 #191412
-F6 = Cooper Hewitt 18px/21.6px weight 700 #191412
-F7 = IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
+F2 = Cooper Hewitt 20px/24px weight 500 #1d1d1d
+F3 = Cooper Hewitt 20px/24px weight 600 #1d1d1d
+F4 = Cooper Hewitt 38px/45.6px weight 700 #000000
+F5 = IBM Plex Sans Condensed 16px/9.6px weight 400 #191412
+F6 = IBM Plex Sans Condensed 16px/22.4px weight 400 #191412
+F7 = Cooper Hewitt 18px/21.6px weight 700 #191412
 F8 = IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
-F9 = Cooper Hewitt 17px/17px weight 500 #1d1d1d
+F9 = IBM Plex Sans Condensed 17px/28.9px weight 400 tracking 0.34px #191412
 F10 = Cooper Hewitt 17px/17px weight 500 #1d1d1d
-F11 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
-F12 = Cooper Hewitt 16px/16px weight 500 #1d1d1d
+F11 = Cooper Hewitt 17px/17px weight 500 #1d1d1d
+F12 = Cooper Hewitt 22px/26.4px weight 700 #1d1d1d
+F13 = Cooper Hewitt 16px/16px weight 500 #1d1d1d
 
 # Tree
 body 1440x1188@0,0 bg=#f8f2ed
@@ -24,13 +25,14 @@ body 1440x1188@0,0 bg=#f8f2ed
             div 437x153@25.59,-38
               div[Rive Logo] 437x153@25.59,-38
                 div 437x153@25.59,-38
-                  canvas 437x153@25.59,-38
               a 85x40@201.09,71 href=./
-            div 120.72x24@1117.67,91 row gap=20px
-              div 46.09x24@1117.67,91 col
-                p 46.09x24@1117.67,91 href=./ F1 "Work"
+            div[Links] 291.19x24@947.2,91 row gap=20px
+              div 46.09x24@947.2,91 col
+                p 46.09x24@947.2,91 href=./ F1 "Work"
+              div[Mount Rushmore] 150.47x24@1013.3,91 col
+                p 150.47x24@1013.3,91 href=./mount-rushmore F2 "Mount Rushmore"
               div 54.63x24@1183.77,91 col
-                p 54.63x24@1183.77,91 href=./about F2 "About"
+                p 54.63x24@1183.77,91 href=./about F3 "About"
       div 0x0@0,0
         div[Page Stack] 1440x823@0,125 col pad=30px 60px 0px
           div[Main Stack] 1280x543@80,155 col gap=30px
@@ -45,13 +47,13 @@ body 1440x1188@0,0 bg=#f8f2ed
                   div[Intro Text] 665x294.38@635,215 col gap=26px
                     div 476.98x143.78@635,215 col gap=20px
                       div 249.89x45.59@635,215 col
-                        h1 249.89x45.59@635,215 F3 "Hello, I'm Kyle."
+                        h1 249.89x45.59@635,215 F4 "Hello, I'm Kyle."
                       div 476.98x78.19@635,280.59 col
-                        h2 476.98x22.19@635,280.59 F4 "I'm a motion designer for the St. Louis Cardinals."
-                        h2 476.98x56@635,302.78 F5 "Previously, I spent several years freelancing across motion design and other post-production work."
+                        h2 476.98x22.19@635,280.59 F5 "I'm a motion designer for the St. Louis Cardinals."
+                        h2 476.98x56@635,302.78 F6 "Previously, I spent several years freelancing across motion design and other post-production work."
                     div 665x124.59@635,384.78 col gap=3px
                       div 139.44x21.59@635,384.78 col
-                        h2 139.44x21.59@635,384.78 F6 "I'm interested in:"
+                        h2 139.44x21.59@635,384.78 F7 "I'm interested in:"
                       div 665x100@635,409.38 col gap=3px
                         div[Repeat Row] 665x29@635,412.38 row gap=6px
                           div[Repeat Icon] 30x29@635,412.38 row
@@ -59,29 +61,29 @@ body 1440x1188@0,0 bg=#f8f2ed
                               div 30x30@635,410.38 row
                                 canvas 30x30@635,410.38
                           div 629x28.91@671,412.38 col
-                            p 629x28.91@671,412.38 F7 "making 400 slightly different versions of the same thing"
+                            p 629x28.91@671,412.38 F8 "making 400 slightly different versions of the same thing"
                         div[Cube Row] 665x29@635,444.38 row gap=6px
                           div[Cube Icon] 30x29@635,444.38 row
                             div[Rive Cube] 30x33@635,442.38
                               div 30x30@635,442.38 row
                                 canvas 30x30@635,442.38
                           div 629x28.91@671,444.38 col
-                            p 629x28.91@671,444.38 F7 "creating objects out of 3D cubes"
+                            p 629x28.91@671,444.38 F8 "creating objects out of 3D cubes"
                         div[Interactive Row] 665x30@635,476.38 row gap=6px pad=1px 0px 0px
                           div[Interactive Icon] 28x29@635,477.38 row
                             div[Rive Interactive] 28x31@635,476.38
                               div 28x28@635,476.38 row
                                 canvas 28x28@635,476.38
                           div 631x28.91@669,477.38 col
-                            p 631x28.91@669,477.38 F8 "interactive design (smashing my logo with a blob)"
+                            p 631x28.91@669,477.38 F9 "interactive design"
                   div[Contact Row] 665x27@635,601 row gap=7px
                     div 148.5x17@635,606 col
-                      p 148.5x17@635,606 F9 "you can reach me at"
+                      p 148.5x17@635,606 F10 "you can reach me at"
                     div[Rive Mail] 170.44x27@790.5,601
                       div 170.44x24@790.5,601 row gap=3px
                         div 24x24@790.5,601
                           canvas 144x72@790.5,553
-                        span 143.44x17@817.5,604.5 F10 "mail@kylestbl.com"
+                        span 143.44x17@817.5,604.5 F11 "mail@kylestbl.com"
           div[Spacer Frame] 1320x250@60,698
       div 0x0@720,948
       div 0x0@720,948
@@ -89,16 +91,16 @@ body 1440x1188@0,0 bg=#f8f2ed
         div[Variant 1] 1440x240@0,948 row bg=#fff0b3
           div[Footer Content] 1036.8x240@201.59,948 row pad=25px 0px 0px
             div 118.94x26.41@201.59,973 col
-              p 118.94x26.41@201.59,973 F11 "Kyle Stiebel"
+              p 118.94x26.41@201.59,973 F12 "Kyle Stiebel"
             div[Right Stack] 308.63x23@929.77,973 row gap=30px
               div[Rive Mail] 159x23@929.77,973
                 div 159x20@929.77,973 row gap=4px
                   div 20x20@929.77,973
                     canvas 120x60@929.77,933
-                  span 135x16@953.77,975 F12 "mail@kylestbl.com"
+                  span 135x16@953.77,975 F13 "mail@kylestbl.com"
               div[Rive Pin] 119.63x23@1118.77,973
                 div 119.63x20@1118.77,973 row gap=8px
                   canvas 20x20@1118.77,973
-                  span 91.63x16@1146.77,975 F12 "St. Louis, MO"
+                  span 91.63x16@1146.77,975 F13 "St. Louis, MO"
     div 1440x0@0,1188
   div 0x0@0,900

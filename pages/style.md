@@ -22,6 +22,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Style
 - `p` `F4` The colors, type, bubbles, components, icons and motion that make up kylestbl.com. Swatches use the project’s color styles and components are live instances, so they update when the originals do. Text samples and bubbles are copies.
@@ -191,6 +192,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 | Variant 1 | `./openingday2026` |
 |  | `./misc` |
@@ -209,4 +211,5 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 373.33x444.44 |  | https://framerusercontent.com/images/EmenrSITx0uZ1gJA7vMLfInxY60.png?width=1080&height=1283 |

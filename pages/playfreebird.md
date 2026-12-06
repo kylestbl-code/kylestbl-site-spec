@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Play Free Bird
 - `p` `F4` I designed and animated these Play Free Bird boards for the ballpark's win celebration, built around “Free Bird” as the victory anthem. The visuals draw from Americana, 1970s rock posters, and classic bald cardinal eagle imagery.
@@ -60,6 +61,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./brand-motion` |
 |  | `./ks-headshots` |
@@ -84,6 +86,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/lBtq6OkGSQSOQabYn5RdIRLlLQ.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/yubJBlSjPvVnEsQGLEAeU6AuCcE.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/kQL0C3dOTEoZkivJDyZQ2pO0eKk.jpg?width=1848&height=924 |

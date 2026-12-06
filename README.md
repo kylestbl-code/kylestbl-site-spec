@@ -4,7 +4,7 @@ A readable, version-controlled snapshot of **[kylestbl.com](https://www.kylestbl
 
 This repo is **not** the site's source code. Framer doesn't export source. It records what the published site *is*: design tokens, typography, layout, copy, SEO, media, and interactions, measured from the live pages. You can use it for reference, for diffing changes over time, and as context for LLMs.
 
-**Last captured:** 2026-12-02 · desktop viewport 1440px · site published Nov 30, 2026, 6:17 PM UTC · generator `Framer b01dfd3`
+**Last captured:** 2026-12-06 · desktop viewport 1440px · site published Dec 6, 2026, 5:15 AM UTC · generator `Framer c72a88b`
 
 The custom React code lives in a separate repo, [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
@@ -13,10 +13,10 @@ The custom React code lives in a separate repo, [`kylestbl-framer-code`](https:/
 | File | What's in it |
 |---|---|
 | [`design-tokens.json`](design-tokens.json) | Colors (including Framer's named color tokens and the nav, page and footer colors on each page), font families, text styles, layout widths and gaps, corner radii, borders |
-| [`components-and-interactions.md`](components-and-interactions.md) | The bubble style, header, footer, Home grid, About, video players, Rive and Lottie animations, entrance motion, SEO notes. Each item is marked *observed*, *from Framer*, or *unverified*. |
+| [`components-and-interactions.md`](components-and-interactions.md) | The bubble style, header, footer, Home grid, About, the Mount Rushmore game page, video players, Rive and Lottie animations, entrance motion, SEO notes. Each item is marked *observed*, *from Framer*, or *unverified*. |
 | [`pages/`](pages/README.md) | One Markdown file per page: URL, SEO, all copy in page order with its text style, prev/next links, and every video and image with its source URL |
 | [`layout/`](layout/) | Full layout tree for each page: every frame with its Framer layer name, size and position, flex direction, gap, padding, color, radius, and text style |
-| [`media.csv`](media.csv) | Every image and video on the site, listed once per page (219 rows, 199 unique URLs) |
+| [`media.csv`](media.csv) | Every image and video on the site, listed once per page (237 rows, 201 unique URLs) |
 | [`TODO.md`](TODO.md) | Things to do on the site |
 | [`raw/`](raw/) | Unprocessed capture data: Framer's search index (all page text), `@font-face` rules with font file URLs, `<head>` tags, and the full capture JSON |
 
@@ -37,18 +37,20 @@ div[Main Stack] 1080x2296.7@180,125 col gap=30px pad=30px 0px 0px
 
 ## Site at a glance
 
-- **Pages:** Home (a 4×3 project grid), About and 12 project pages, plus 3 published pages that nothing links to and that are hidden from search: `/dawgs`, `/page` (tests) and `/style` (a style reference page). The prev/next links join the 12 projects into one loop.
+- **Pages:** Home (a 4×3 project grid), About, Mount Rushmore (a game, linked from the nav) and 12 project pages, plus 2 published pages that nothing links to and that are hidden from search: `/dawgs` and `/style` (a style reference page). The prev/next links join the 12 projects into one loop.
 - **Fonts:** Cooper Hewitt (display, custom upload), IBM Plex Sans Condensed (body), Inter (prev/next labels only)
 - **Look:** rounded "bubbles" with 1px black borders and an inset bottom shadow. Beige `#f8f2ed` page, pale yellow `#fff0b3` nav, footer and outer panels, ink `#1d1d1d`, and four bright bubble colors (orange, yellow, red, pink). Home swaps beige and pale yellow.
-- **Media:** videos hosted on Mux (1080p MP4), images and fonts on framerusercontent.com. The logo and the mail, pin and About icons are Rive; the prev/next arrows are Lottie.
-- **Responsive:** desktop only (`viewport width=1440`). Every page has a single "Desktop" breakpoint.
+- **Media:** videos hosted on Mux (1080p MP4), images and fonts on framerusercontent.com. The logo and the mail, pin and About icons are Rive, and so is the whole Mount Rushmore game; the prev/next arrows are Lottie.
+- **Responsive:** desktop only, except Mount Rushmore. Home sets `viewport width=1440` and the other pages `width=1200`, each with a single "Desktop" breakpoint. `/mount-rushmore` sets `width=device-width` and has Desktop and Phone breakpoints. The nav shrinks its link text on narrow screens on every page.
 - **CMS:** none. The project has no collections.
 
 ## What this does *not* capture
 
 - The Lottie JSON files and the Rive `.riv` file themselves
 - The media files themselves, only their URLs. For an offline copy of everything, add a static export, e.g. from a Framer-to-HTML exporter, into an `export/` folder.
-- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, Framer had no unpublished changes.
+- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, one code change was unpublished: the Save panel's 4:3 shape had been removed in Framer.
+- The phone layout. Pages are measured at 1440px only, so `/mount-rushmore`'s Phone breakpoint is described in `components-and-interactions.md` and not measured.
+- Anything drawn inside a canvas. The Mount Rushmore game is one Rive canvas, so its text and layout don't appear in `pages/` or `layout/`.
 - Most interaction states. The capture reads each page at rest, so hover states come from Framer's settings or stay marked *unverified*.
 
 ## Updating the snapshot
@@ -65,6 +67,8 @@ div[Main Stack] 1080x2296.7@180,125 col gap=30px pad=30px 0px 0px
 2. Open DevTools → Console, paste [`tools/capture-in-browser.js`](tools/capture-in-browser.js), and press Enter. It downloads `capture.json` after about a minute.
 3. Replace `raw/capture.json` with the downloaded file, then continue from step 2 above.
 
-Hand-written files (`README.md`, `design-tokens.json`, `components-and-interactions.md`) are not regenerated, so update them yourself when the design changes.
+Hand-written files (`README.md`, `design-tokens.json`, `components-and-interactions.md`) are not regenerated, so update them yourself when the design changes. The build doesn't delete files either: when a page is removed from the site, delete its files in `pages/` and `layout/` by hand.
+
+The capture switches off Windows contrast themes and dark mode in the browser it starts, so the colours it records are the site's own. The manual route below doesn't: on a computer with a contrast theme on, it records the theme's colours instead.
 
 The capture finds pages through `sitemap.xml` plus the `EXTRA_PATHS` list near the top of `tools/capture-in-browser.js`. Pages hidden from search aren't in the sitemap, so add any new hidden page to that list.

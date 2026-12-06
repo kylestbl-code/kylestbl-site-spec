@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Opening Day 2026
 - `p` `F4` Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.
@@ -55,6 +56,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./misc` |
 |  | `./brand-motion` |
@@ -73,6 +75,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/ImNbElYvTbcnq5eViWTCRk9As.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/Thfsq4S2nseL3iROeMvZK6YTGQ.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/KeMKqrgsC2bF3XcVt5ycCcXkE.jpg?width=1848&height=924 |

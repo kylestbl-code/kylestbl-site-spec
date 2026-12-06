@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Big Arch March
 - `p` `F4` I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.
@@ -55,6 +56,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./tarpsoff` |
 |  | `./instagram-stickers` |
@@ -72,6 +74,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 376.66x283.19 |  | https://framerusercontent.com/images/lO9eumugTb7N3ZczSOM1J2nt1o.jpg?width=1195&height=896 |
 | image |  | 572.5x322.77 |  | https://framerusercontent.com/images/SFyp1vSmyGe7eyUTvbQuEVJk.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/lOcJU2gT4eKiRweImx0WO6sc6s.jpg?width=1920&height=1080 |

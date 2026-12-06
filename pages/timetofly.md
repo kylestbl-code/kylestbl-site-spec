@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Time To Fly
 - `p` `F4` I designed and animated the Time To Fly big moment boards, combining volumetric clouds and heavy grain to give it a rough, grungy aesthetic. Speaker warning.
@@ -55,6 +56,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./instagram-stickers` |
 |  | `./shoutvideo` |
@@ -73,6 +75,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/ixCyqRYyQezq5M7cZ7GHjeOhTME.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/0e7zSG9tuHIP4gXyy1wC8ECvsFk.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/w2Okw2a3ft9qBtle5WJsd9aFL0.jpg?width=1920&height=1080 |

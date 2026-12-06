@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Shout Video
 - `p` `F4` I created the Shout between-innings music video, compositing green-screen performances with pre-recorded fan footage and other animated elements. The piece is designed to be cut with live crowd shots during playback.
@@ -55,6 +56,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./timetofly` |
 |  | `./holiday-ecard` |
@@ -73,6 +75,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/TgOY3hmCgaox6lnJUfqI4DzEmX8.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/iTi1OHWdhwbuUbmMIlnsfZDqv4.jpg?width=1920&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/FIl33fNzEcYX29jQV7ywOpQsg.jpg?width=1920&height=1080 |

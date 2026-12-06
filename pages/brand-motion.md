@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Brand Motion
 - `p` `F4` When you have hundreds of videos to produce and different people making them, keeping everything consistent can get complicated.
@@ -96,6 +97,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./openingday2026` |
 |  | `./playfreebird` |
@@ -124,4 +126,5 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 30.94x30.94 |  | https://framerusercontent.com/images/fErjSPfm7EudCPgtO8VRPZdyTc.svg?width=64&height=64 |

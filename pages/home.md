@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `p` `F3` Kyle Stiebel
 - `span` `F4` mail@kylestbl.com
@@ -40,6 +41,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 | Variant 1 | `./openingday2026` |
 | Variant 1 | `./brand-motion` |
@@ -75,6 +77,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 281x333.81 |  | https://framerusercontent.com/images/EmenrSITx0uZ1gJA7vMLfInxY60.png?width=1080&height=1283 |
 | image |  | 281x335.08 |  | https://framerusercontent.com/images/N8aiSG9cYaKHCdY2ZB8JmsdYtw.png?width=1080&height=1283 |
 | image |  | 281x333.81 |  | https://framerusercontent.com/images/QtNWjjWzl3XlBrHg78JvUWrkdU.png?width=1080&height=1283 |

@@ -20,6 +20,7 @@
 In page order. Style names are defined at the end of this section.
 
 - `p` `F1` Work
+- `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Tarps Off
 - `p` `F4` I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style attempts to match the energy of a group of shirtless men scream-cheering at a baseball game.
@@ -57,6 +58,7 @@ Internal links in page order, top to bottom.
 |---|---|
 |  | `./` |
 | Work | `./` |
+| Mount Rushmore | `./mount-rushmore` |
 | About | `./about` |
 |  | `./2026pregame` |
 |  | `./bigarchmarch` |
@@ -77,6 +79,7 @@ Internal links in page order, top to bottom.
 
 | Type | Layer | Size | Alt | Source |
 |---|---|---|---|---|
+| background-image |  | 437x153 |  | https://framerusercontent.com/images/r6tblmQ1hVb9x6XLW1mTYWZ52xs.png?width=1160&height=1080 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/GrDlJQoFDmktptrcIp0AU4uo.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/l5GtsfACVIaCz1NZe18AYKNkPxY.jpg?width=1848&height=924 |
 | image |  | 420x237.28 |  | https://framerusercontent.com/images/ngwqlaXG6ZLWDhwF1OSZNUvkulU.jpg?width=1848&height=924 |
