@@ -48,7 +48,7 @@ div[Main Stack] 1080x2296.7@180,125 col gap=30px pad=30px 0px 0px
 
 - The Lottie JSON files and the Rive `.riv` file themselves
 - The media files themselves, only their URLs. For an offline copy of everything, add a static export, e.g. from a Framer-to-HTML exporter, into an `export/` folder.
-- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, one code change was unpublished: the Save panel's 4:3 shape had been removed in Framer.
+- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, Framer had no unpublished changes.
 - The phone layout. Pages are measured at 1440px only, so `/mount-rushmore`'s Phone breakpoint is described in `components-and-interactions.md` and not measured.
 - Anything drawn inside a canvas. The Mount Rushmore game is one Rive canvas, so its text and layout don't appear in `pages/` or `layout/`.
 - Most interaction states. The capture reads each page at rest, so hover states come from Framer's settings or stay marked *unverified*.

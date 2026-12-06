@@ -8,7 +8,7 @@ Hand-written. Each item is marked:
 
 Source for the custom code: [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
-Captured 2026-12-06. The site was last published Dec 6, 2026. On the capture date Framer had one unpublished code change, noted under the Save panel below.
+Captured 2026-12-06. The site was last published Dec 6, 2026, and Framer had no unpublished changes on the capture date.
 
 ## Page shell
 
@@ -112,7 +112,7 @@ A game: pick a topic, drag four answers onto four slots under Mount Rushmore, an
 
 - `MountRushmoreSave` opens when Save is pressed. It draws a picture on a canvas: one of nine stills of the mountain, picked at random, with the topic, the four answers and an optional "BY: NAME" bubble (up to 12 characters). *from Framer*
 - The picture shows as a real image with a Download button; on a phone, press and hold it to save. *from Framer*
-- **Shapes:** 3:4 (1200×1600, the default), 4:3 (1600×1200), Square (1500×1500) and 9:16 (1080×1920). On a phone the order is 3:4, 9:16, Square, 4:3. The 4:3 shape has been removed in Framer but that change wasn't published on the capture date, so the live site still offered it. *from Framer*
+- **Shapes:** 3:4 (1200×1600, the default), Square (1500×1500) and 9:16 (1080×1920). On a phone the order is 3:4, 9:16, Square. *observed, from Framer*
 - The panel is cream with a yellow picture, and the page behind it gets a 50% cream wash with its colour drained. It enters by growing from 80% of its height while rising 40px over 225ms, without a bounce; then the picture, the controls and the X slide up on a spring. *from Framer*
 - None of this has been measured by the capture, which reads the page at rest. *unverified*
 
