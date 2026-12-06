@@ -13,7 +13,7 @@
 | Robots | noindex |
 | OG title | Style \| Kyle Stiebel |
 | OG description | Motion Designer based in St. Louis, Missouri. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/style |
 

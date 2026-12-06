@@ -104,3 +104,4 @@ body 1440x1188@0,0 bg=#f8f2ed
                   span 91.63x16@1146.77,975 F13 "St. Louis, MO"
     div 1440x0@0,1188
   div 0x0@0,900
+    svg 0x0@0,900

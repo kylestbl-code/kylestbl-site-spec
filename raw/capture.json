@@ -1,6 +1,6 @@
 {
  "origin": "https://www.kylestbl.com",
- "capturedAt": "2026-12-06T05:21:39.997Z",
+ "capturedAt": "2026-12-06T21:13:48.149Z",
  "viewport": {
   "width": 1440,
   "height": 900
@@ -25,7 +25,7 @@
  ],
  "htmlComments": [
   "Made in Framer · framer.com",
-  "Published Dec 6, 2026, 5:15 AM UTC",
+  "Published Dec 6, 2026, 8:36 PM UTC",
   "Open Graph",
   "X",
   "Start of headStart",
@@ -66,11 +66,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -86,7 +86,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -102,7 +102,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -2143,11 +2143,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -2163,7 +2163,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -2179,7 +2179,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -3854,16 +3854,7 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900,
-      "children": [
-       {
-        "tag": "svg",
-        "w": 0,
-        "h": 0,
-        "x": 0,
-        "y": 900
-       }
-      ]
+      "y": 900
      }
     ]
    }
@@ -3896,11 +3887,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -3916,7 +3907,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -3932,7 +3923,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -4988,7 +4979,16 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900
+      "y": 900,
+      "children": [
+       {
+        "tag": "svg",
+        "w": 0,
+        "h": 0,
+        "x": 0,
+        "y": 900
+       }
+      ]
      }
     ]
    }
@@ -5021,11 +5021,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -5041,7 +5041,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -5057,7 +5057,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -6739,7 +6739,16 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900
+      "y": 900,
+      "children": [
+       {
+        "tag": "svg",
+        "w": 0,
+        "h": 0,
+        "x": 0,
+        "y": 900
+       }
+      ]
      }
     ]
    }
@@ -6772,11 +6781,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -6792,7 +6801,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -6808,7 +6817,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -10093,16 +10102,7 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900,
-      "children": [
-       {
-        "tag": "svg",
-        "w": 0,
-        "h": 0,
-        "x": 0,
-        "y": 900
-       }
-      ]
+      "y": 900
      }
     ]
    }
@@ -10135,11 +10135,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -10155,7 +10155,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -10171,7 +10171,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -14232,11 +14232,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -14252,7 +14252,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -14268,7 +14268,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -15894,11 +15894,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -15914,7 +15914,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -15930,7 +15930,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -17656,16 +17656,7 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900,
-      "children": [
-       {
-        "tag": "svg",
-        "w": 0,
-        "h": 0,
-        "x": 0,
-        "y": 900
-       }
-      ]
+      "y": 900
      }
     ]
    }
@@ -17698,11 +17689,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -17718,7 +17709,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -17734,7 +17725,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -19399,11 +19390,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -19419,7 +19410,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -19435,7 +19426,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -22160,7 +22151,16 @@
       "w": 0,
       "h": 0,
       "x": 0,
-      "y": 900
+      "y": 900,
+      "children": [
+       {
+        "tag": "svg",
+        "w": 0,
+        "h": 0,
+        "x": 0,
+        "y": 900
+       }
+      ]
      }
     ]
    }
@@ -22193,11 +22193,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -22213,7 +22213,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -22229,7 +22229,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -23902,11 +23902,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -23922,7 +23922,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -23938,7 +23938,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -25851,11 +25851,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -25871,7 +25871,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -25887,7 +25887,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -27624,11 +27624,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -27644,7 +27644,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -27660,7 +27660,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -29201,7 +29201,7 @@
    "pageHeight": 1146,
    "bodyBackground": "rgb(248, 242, 237)",
    "head": {
-    "title": "Kyle Stiebel | Motion Design Portfolio",
+    "title": "Mount Rushmore Web Game | Kyle Stiebel",
     "lang": "en-US",
     "metas": [
      {
@@ -29218,15 +29218,15 @@
      },
      {
       "name": "description",
-      "content": "Motion Designer based in St. Louis, Missouri."
+      "content": "Pick your top 4 and put them on Mount Rushmore. The presidents will judge."
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -29234,15 +29234,15 @@
      },
      {
       "name": "og:title",
-      "content": "Kyle Stiebel | Motion Design Portfolio"
+      "content": "Mount Rushmore Web Game | Kyle Stiebel"
      },
      {
       "name": "og:description",
-      "content": "Motion Designer based in St. Louis, Missouri."
+      "content": "Pick your top 4 and put them on Mount Rushmore. The presidents will judge."
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/assets/AiKr69E0vaMHZU8V8wCVJYc8Y.png"
      },
      {
       "name": "twitter:card",
@@ -29250,15 +29250,15 @@
      },
      {
       "name": "twitter:title",
-      "content": "Kyle Stiebel | Motion Design Portfolio"
+      "content": "Mount Rushmore Web Game | Kyle Stiebel"
      },
      {
       "name": "twitter:description",
-      "content": "Motion Designer based in St. Louis, Missouri."
+      "content": "Pick your top 4 and put them on Mount Rushmore. The presidents will judge."
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/assets/AiKr69E0vaMHZU8V8wCVJYc8Y.png"
      },
      {
       "name": "robots",
@@ -29514,7 +29514,7 @@
             "tag": "div",
             "name": "Side Column",
             "w": 280,
-            "h": 764.58,
+            "h": 790.19,
             "x": 59,
             "y": 148,
             "dir": "col",
@@ -29524,7 +29524,7 @@
               "tag": "div",
               "name": "Side Panel",
               "w": 279,
-              "h": 762.58,
+              "h": 788.19,
               "x": 60,
               "y": 149,
               "dir": "col",
@@ -29598,7 +29598,7 @@
                 "tag": "div",
                 "name": "Heading",
                 "w": 239,
-                "h": 52,
+                "h": 77.61,
                 "x": 80,
                 "y": 450.59,
                 "dir": "col",
@@ -29637,7 +29637,7 @@
                   "tag": "div",
                   "name": "Description",
                   "w": 239,
-                  "h": 19.2,
+                  "h": 44.81,
                   "x": 80,
                   "y": 483.39,
                   "dir": "col",
@@ -29645,15 +29645,15 @@
                    {
                     "tag": "p",
                     "w": 239,
-                    "h": 19.2,
+                    "h": 44.81,
                     "x": 80,
                     "y": 483.39,
-                    "text": "Rank the top 4 of any topic.",
+                    "text": "Pick your top 4. \nThe presidents will judge.",
                     "font": {
-                     "family": "\"IBM Plex Sans Condensed\"",
+                     "family": "\"IBM Plex Sans Condensed\", \"IBM Plex Sans Condensed Placeholder\", sans-serif",
                      "size": "16px",
                      "weight": "400",
-                     "lineHeight": "19.2px",
+                     "lineHeight": "22.4px",
                      "letterSpacing": "normal",
                      "color": "rgb(25, 20, 18)",
                      "transform": "none",
@@ -29670,14 +29670,14 @@
                 "w": 239,
                 "h": 49.19,
                 "x": 80,
-                "y": 516.59,
+                "y": 542.2,
                 "children": [
                  {
                   "tag": "button",
                   "w": 239,
                   "h": 49.19,
                   "x": 80,
-                  "y": 516.59,
+                  "y": 542.2,
                   "pad": "12px 14px",
                   "bg": "rgb(29, 29, 29)",
                   "radius": "20px",
@@ -29687,7 +29687,7 @@
                     "w": 55,
                     "h": 27,
                     "x": 172,
-                    "y": 527.59,
+                    "y": 553.2,
                     "text": "Share",
                     "font": {
                      "family": "\"Cooper Hewitt\", sans-serif",
@@ -29710,7 +29710,7 @@
                 "w": 239,
                 "h": 1,
                 "x": 80,
-                "y": 579.78,
+                "y": 605.39,
                 "bg": "rgba(29, 29, 29, 0.2)"
                },
                {
@@ -29719,7 +29719,7 @@
                 "w": 46.45,
                 "h": 16.8,
                 "x": 80,
-                "y": 594.78,
+                "y": 620.39,
                 "dir": "col",
                 "children": [
                  {
@@ -29727,7 +29727,7 @@
                   "w": 46.45,
                   "h": 16.8,
                   "x": 80,
-                  "y": 594.78,
+                  "y": 620.39,
                   "text": "TOPICS",
                   "font": {
                    "family": "\"Cooper Hewitt\", \"Cooper Hewitt Placeholder\", sans-serif",
@@ -29748,7 +29748,7 @@
                 "w": 239,
                 "h": 258,
                 "x": 80,
-                "y": 625.58,
+                "y": 651.19,
                 "children": [
                  {
                   "tag": "div",
@@ -29762,7 +29762,7 @@
                     "w": 239,
                     "h": 258,
                     "x": 80,
-                    "y": 625.58,
+                    "y": 651.19,
                     "dir": "col",
                     "gap": "10px",
                     "children": [
@@ -29771,7 +29771,7 @@
                       "w": 130.89,
                       "h": 40,
                       "x": 80,
-                      "y": 625.58,
+                      "y": 651.19,
                       "dir": "row",
                       "children": [
                        {
@@ -29779,7 +29779,7 @@
                         "w": 130.89,
                         "h": 47,
                         "x": 80,
-                        "y": 622.08,
+                        "y": 647.69,
                         "dir": "row",
                         "pad": "12px 19px",
                         "bg": "rgb(255, 240, 179)",
@@ -29790,7 +29790,7 @@
                           "w": 90.89,
                           "h": 21,
                           "x": 100,
-                          "y": 631.08,
+                          "y": 656.69,
                           "text": "US States",
                           "font": {
                            "family": "\"Cooper Hewitt\", sans-serif",
@@ -29812,7 +29812,7 @@
                       "w": 149.25,
                       "h": 58,
                       "x": 80,
-                      "y": 675.58,
+                      "y": 701.19,
                       "dir": "row",
                       "children": [
                        {
@@ -29820,7 +29820,7 @@
                         "w": 149.25,
                         "h": 58,
                         "x": 80,
-                        "y": 675.58,
+                        "y": 701.19,
                         "dir": "row",
                         "pad": "10px 16px",
                         "bg": "rgb(249, 234, 96)",
@@ -29831,7 +29831,7 @@
                           "w": 115.25,
                           "h": 35.69,
                           "x": 97,
-                          "y": 686.73,
+                          "y": 712.34,
                           "text": "Woodstock '99\nPerformers",
                           "font": {
                            "family": "\"Cooper Hewitt\", sans-serif",
@@ -29853,7 +29853,7 @@
                       "w": 192.84,
                       "h": 40,
                       "x": 80,
-                      "y": 743.58,
+                      "y": 769.19,
                       "dir": "row",
                       "children": [
                        {
@@ -29861,7 +29861,7 @@
                         "w": 192.84,
                         "h": 40,
                         "x": 80,
-                        "y": 743.58,
+                        "y": 769.19,
                         "dir": "row",
                         "pad": "10px 16px",
                         "bg": "rgb(249, 234, 96)",
@@ -29872,7 +29872,7 @@
                           "w": 158.84,
                           "h": 17.84,
                           "x": 97,
-                          "y": 754.66,
+                          "y": 780.27,
                           "text": "American Presidents",
                           "font": {
                            "family": "\"Cooper Hewitt\", sans-serif",
@@ -29894,7 +29894,7 @@
                       "w": 164.16,
                       "h": 40,
                       "x": 80,
-                      "y": 793.58,
+                      "y": 819.19,
                       "dir": "row",
                       "children": [
                        {
@@ -29902,7 +29902,7 @@
                         "w": 164.16,
                         "h": 40,
                         "x": 80,
-                        "y": 793.58,
+                        "y": 819.19,
                         "dir": "row",
                         "pad": "10px 16px",
                         "bg": "rgb(249, 234, 96)",
@@ -29913,7 +29913,7 @@
                           "w": 130.16,
                           "h": 17.84,
                           "x": 97,
-                          "y": 804.66,
+                          "y": 830.27,
                           "text": "Fast Food Chains",
                           "font": {
                            "family": "\"Cooper Hewitt\", sans-serif",
@@ -29935,7 +29935,7 @@
                       "w": 152.27,
                       "h": 40,
                       "x": 80,
-                      "y": 843.58,
+                      "y": 869.19,
                       "dir": "row",
                       "children": [
                        {
@@ -29943,7 +29943,7 @@
                         "w": 152.27,
                         "h": 40,
                         "x": 80,
-                        "y": 843.58,
+                        "y": 869.19,
                         "dir": "row",
                         "pad": "10px 16px",
                         "bg": "rgb(249, 234, 96)",
@@ -29954,7 +29954,7 @@
                           "w": 118.27,
                           "h": 17.84,
                           "x": 97,
-                          "y": 854.66,
+                          "y": 880.27,
                           "text": "Big Ten Schools",
                           "font": {
                            "family": "\"Cooper Hewitt\", sans-serif",
@@ -30058,20 +30058,16 @@
       "content": "Framer c72a88b"
      },
      {
-      "name": "og:url",
-      "content": "https://www.kylestbl.com/dawgs"
-     },
-     {
       "name": "description",
       "content": "Motion Designer based in St. Louis, Missouri."
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -30087,7 +30083,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -30103,7 +30099,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -30187,7 +30183,7 @@
      "url": "https://stream.mux.com/ghjJ8plVs6tLnNza6SPevRZ5eBx5Vm56aCPOIhFHkXc/1080p.mp4",
      "layer": "",
      "w": 570,
-     "h": 320.61,
+     "h": 320.63,
      "poster": "https://framerusercontent.com/images/Mulfox6J1m2DeTcIqxQbekDMUk.png?width=1440&height=810"
     },
     {
@@ -30274,7 +30270,7 @@
    "tree": {
     "tag": "body",
     "w": 1440,
-    "h": 3778.09,
+    "h": 3778.11,
     "x": 0,
     "y": 0,
     "bg": "rgb(248, 242, 237)",
@@ -30282,14 +30278,14 @@
      {
       "tag": "div",
       "w": 1440,
-      "h": 3778.09,
+      "h": 3778.11,
       "x": 0,
       "y": 0,
       "children": [
        {
         "tag": "div",
         "w": 1440,
-        "h": 3778.09,
+        "h": 3778.11,
         "x": 0,
         "y": 0,
         "dir": "col",
@@ -30474,7 +30470,7 @@
             "tag": "div",
             "name": "Page Stack",
             "w": 1440,
-            "h": 3413.09,
+            "h": 3413.11,
             "x": 0,
             "y": 125,
             "dir": "col",
@@ -30484,7 +30480,7 @@
               "tag": "div",
               "name": "Main Stack",
               "w": 1280,
-              "h": 3133.09,
+              "h": 3133.11,
               "x": 80,
               "y": 155,
               "dir": "col",
@@ -30679,7 +30675,7 @@
                 "tag": "div",
                 "name": "Video Panel",
                 "w": 1280,
-                "h": 1329.36,
+                "h": 1329.38,
                 "x": 80,
                 "y": 1009.42,
                 "dir": "col",
@@ -30691,7 +30687,7 @@
                   "tag": "div",
                   "name": "Video Bubble",
                   "w": 1220,
-                  "h": 1269.36,
+                  "h": 1269.38,
                   "x": 110,
                   "y": 1039.42,
                   "dir": "col",
@@ -30702,7 +30698,7 @@
                    {
                     "tag": "div",
                     "w": 1160,
-                    "h": 1209.36,
+                    "h": 1209.38,
                     "x": 140,
                     "y": 1069.42,
                     "dir": "col",
@@ -31026,7 +31022,7 @@
                      {
                       "tag": "div",
                       "w": 1000,
-                      "h": 320.61,
+                      "h": 320.63,
                       "x": 220,
                       "y": 1958.17,
                       "dir": "row",
@@ -31035,7 +31031,7 @@
                        {
                         "tag": "div",
                         "w": 570,
-                        "h": 320.61,
+                        "h": 320.63,
                         "x": 220,
                         "y": 1958.17,
                         "bg": "rgb(248, 242, 237)",
@@ -31044,14 +31040,14 @@
                          {
                           "tag": "div",
                           "w": 570,
-                          "h": 320.61,
+                          "h": 320.63,
                           "x": 220,
                           "y": 1958.17,
                           "children": [
                            {
                             "tag": "div",
                             "w": 570,
-                            "h": 320.61,
+                            "h": 320.63,
                             "x": 220,
                             "y": 1958.17,
                             "bg": "rgb(0, 0, 0)",
@@ -31059,7 +31055,7 @@
                              {
                               "tag": "video",
                               "w": 570,
-                              "h": 320.61,
+                              "h": 320.63,
                               "x": 220,
                               "y": 1958.17,
                               "src": "https://stream.mux.com/ghjJ8plVs6tLnNza6SPevRZ5eBx5Vm56aCPOIhFHkXc/1080p.mp4",
@@ -31077,7 +31073,7 @@
                               "w": 84,
                               "h": 84,
                               "x": 463,
-                              "y": 2076.47,
+                              "y": 2076.48,
                               "dir": "row",
                               "bg": "rgb(23, 22, 20)",
                               "radius": "999px",
@@ -31087,7 +31083,7 @@
                                 "w": 48,
                                 "h": 48,
                                 "x": 483,
-                                "y": 2094.47,
+                                "y": 2094.48,
                                 "dir": "row",
                                 "children": [
                                  {
@@ -31095,7 +31091,7 @@
                                   "w": 48,
                                   "h": 48,
                                   "x": 483,
-                                  "y": 2094.47
+                                  "y": 2094.48
                                  }
                                 ]
                                }
@@ -31113,7 +31109,7 @@
                         "w": 420,
                         "h": 315.78,
                         "x": 800,
-                        "y": 1960.58,
+                        "y": 1960.59,
                         "dir": "col",
                         "radius": "10px",
                         "children": [
@@ -31122,7 +31118,7 @@
                           "w": 420,
                           "h": 315.78,
                           "x": 800,
-                          "y": 1960.58,
+                          "y": 1960.59,
                           "children": [
                            {
                             "tag": "div",
@@ -31130,7 +31126,7 @@
                             "w": 420,
                             "h": 315.78,
                             "x": 800,
-                            "y": 1960.58,
+                            "y": 1960.59,
                             "radius": "10px",
                             "children": [
                              {
@@ -31138,14 +31134,14 @@
                               "w": 420,
                               "h": 315.78,
                               "x": 800,
-                              "y": 1960.58,
+                              "y": 1960.59,
                               "children": [
                                {
                                 "tag": "video",
                                 "w": 420,
                                 "h": 315.78,
                                 "x": 800,
-                                "y": 1960.58,
+                                "y": 1960.59,
                                 "src": "https://stream.mux.com/YgQsL700rQfL5Qkbxedo00L501H34NUcKlErO9EmZ6wMsQ/1080p.mp4",
                                 "poster": "https://framerusercontent.com/images/ebRo4rbzOJ0M0w4z50lWoVFU.png?width=1080&height=810",
                                 "video": {
@@ -31163,7 +31159,7 @@
                               "w": 420,
                               "h": 315.78,
                               "x": 800,
-                              "y": 1960.58,
+                              "y": 1960.59,
                               "dir": "row",
                               "gap": "10px",
                               "op": "0"
@@ -31187,7 +31183,7 @@
                 "w": 525,
                 "h": 36,
                 "x": 457.5,
-                "y": 2368.78,
+                "y": 2368.8,
                 "dir": "col",
                 "children": [
                  {
@@ -31195,7 +31191,7 @@
                   "w": 525,
                   "h": 36,
                   "x": 457.5,
-                  "y": 2368.78,
+                  "y": 2368.8,
                   "text": "Frames + References",
                   "font": {
                    "family": "\"Cooper Hewitt\", \"Cooper Hewitt Placeholder\", sans-serif",
@@ -31216,7 +31212,7 @@
                 "w": 1280,
                 "h": 853.31,
                 "x": 80,
-                "y": 2434.78,
+                "y": 2434.8,
                 "dir": "col",
                 "gap": "10px",
                 "children": [
@@ -31226,7 +31222,7 @@
                   "w": 1280,
                   "h": 237.28,
                   "x": 80,
-                  "y": 2434.78,
+                  "y": 2434.8,
                   "dir": "row",
                   "gap": "10px",
                   "children": [
@@ -31236,7 +31232,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 80,
-                    "y": 2434.78,
+                    "y": 2434.8,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31244,21 +31240,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 80,
-                      "y": 2434.78,
+                      "y": 2434.8,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 80,
-                        "y": 2434.78,
+                        "y": 2434.8,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 80,
-                          "y": 2434.78,
+                          "y": 2434.8,
                           "src": "https://framerusercontent.com/images/tZVVVHWVUu8BSBIVByYRKAHJQjw.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31274,7 +31270,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 510,
-                    "y": 2434.78,
+                    "y": 2434.8,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31282,21 +31278,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 510,
-                      "y": 2434.78,
+                      "y": 2434.8,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 510,
-                        "y": 2434.78,
+                        "y": 2434.8,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 510,
-                          "y": 2434.78,
+                          "y": 2434.8,
                           "src": "https://framerusercontent.com/images/Ry4J8wAnhCU0Hz9rvnXt1LRaKA.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31312,7 +31308,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 940,
-                    "y": 2434.78,
+                    "y": 2434.8,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31320,21 +31316,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 940,
-                      "y": 2434.78,
+                      "y": 2434.8,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 940,
-                        "y": 2434.78,
+                        "y": 2434.8,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 940,
-                          "y": 2434.78,
+                          "y": 2434.8,
                           "src": "https://framerusercontent.com/images/CAJgukBeum7WUdJjVCtrY9T4C4.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31352,7 +31348,7 @@
                   "w": 1280,
                   "h": 358.75,
                   "x": 80,
-                  "y": 2682.06,
+                  "y": 2682.08,
                   "dir": "row",
                   "gap": "10px",
                   "children": [
@@ -31362,7 +31358,7 @@
                     "w": 635,
                     "h": 358.75,
                     "x": 80,
-                    "y": 2682.06,
+                    "y": 2682.08,
                     "bg": "rgb(255, 171, 102)",
                     "children": [
                      {
@@ -31370,21 +31366,21 @@
                       "w": 635,
                       "h": 358.75,
                       "x": 80,
-                      "y": 2682.06,
+                      "y": 2682.08,
                       "children": [
                        {
                         "tag": "div",
                         "w": 635,
                         "h": 358.75,
                         "x": 80,
-                        "y": 2682.06,
+                        "y": 2682.08,
                         "children": [
                          {
                           "tag": "img",
                           "w": 635,
                           "h": 358.75,
                           "x": 80,
-                          "y": 2682.06,
+                          "y": 2682.08,
                           "src": "https://framerusercontent.com/images/ykv4MijNDzFQnJjVEn79ernk51w.jpg?width=1920&height=1080",
                           "alt": ""
                          }
@@ -31400,7 +31396,7 @@
                     "w": 635,
                     "h": 358.75,
                     "x": 725,
-                    "y": 2682.06,
+                    "y": 2682.08,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31408,21 +31404,21 @@
                       "w": 635,
                       "h": 358.75,
                       "x": 725,
-                      "y": 2682.06,
+                      "y": 2682.08,
                       "children": [
                        {
                         "tag": "div",
                         "w": 635,
                         "h": 358.75,
                         "x": 725,
-                        "y": 2682.06,
+                        "y": 2682.08,
                         "children": [
                          {
                           "tag": "img",
                           "w": 635,
                           "h": 358.75,
                           "x": 725,
-                          "y": 2682.06,
+                          "y": 2682.08,
                           "src": "https://framerusercontent.com/images/gd5dziYg61qf6dSf6mqdptrA.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31440,7 +31436,7 @@
                   "w": 1280,
                   "h": 237.28,
                   "x": 80,
-                  "y": 3050.81,
+                  "y": 3050.83,
                   "dir": "row",
                   "gap": "10px",
                   "children": [
@@ -31450,7 +31446,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 80,
-                    "y": 3050.81,
+                    "y": 3050.83,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31458,21 +31454,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 80,
-                      "y": 3050.81,
+                      "y": 3050.83,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 80,
-                        "y": 3050.81,
+                        "y": 3050.83,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 80,
-                          "y": 3050.81,
+                          "y": 3050.83,
                           "src": "https://framerusercontent.com/images/zXwbs9Hnh7imQfH1Dn73w56Bpk.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31488,7 +31484,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 510,
-                    "y": 3050.81,
+                    "y": 3050.83,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31496,21 +31492,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 510,
-                      "y": 3050.81,
+                      "y": 3050.83,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 510,
-                        "y": 3050.81,
+                        "y": 3050.83,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 510,
-                          "y": 3050.81,
+                          "y": 3050.83,
                           "src": "https://framerusercontent.com/images/TmEEOxL9r8CzBHqzXWIoMSvfcJM.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31526,7 +31522,7 @@
                     "w": 420,
                     "h": 237.28,
                     "x": 940,
-                    "y": 3050.81,
+                    "y": 3050.83,
                     "bg": "rgb(248, 242, 237)",
                     "children": [
                      {
@@ -31534,21 +31530,21 @@
                       "w": 420,
                       "h": 237.28,
                       "x": 940,
-                      "y": 3050.81,
+                      "y": 3050.83,
                       "children": [
                        {
                         "tag": "div",
                         "w": 420,
                         "h": 237.28,
                         "x": 940,
-                        "y": 3050.81,
+                        "y": 3050.83,
                         "children": [
                          {
                           "tag": "img",
                           "w": 420,
                           "h": 237.28,
                           "x": 940,
-                          "y": 3050.81,
+                          "y": 3050.83,
                           "src": "https://framerusercontent.com/images/VCrtP2oUduSQTx65Zp3AVW2LXl0.jpg?width=1848&height=924",
                           "alt": ""
                          }
@@ -31569,7 +31565,7 @@
               "w": 1280,
               "h": 250,
               "x": 80,
-              "y": 3288.09,
+              "y": 3288.11,
               "children": [
                {
                 "tag": "div",
@@ -31577,7 +31573,7 @@
                 "w": 1280,
                 "h": 250,
                 "x": 80,
-                "y": 3288.09,
+                "y": 3288.11,
                 "dir": "col",
                 "pad": "50px 0px",
                 "children": [
@@ -31586,7 +31582,7 @@
                   "w": 1280,
                   "h": 150,
                   "x": 80,
-                  "y": 3338.09,
+                  "y": 3338.11,
                   "dir": "row",
                   "pad": "0px 10px",
                   "children": [
@@ -31596,7 +31592,7 @@
                     "w": 307.67,
                     "h": 150,
                     "x": 90,
-                    "y": 3338.09,
+                    "y": 3338.11,
                     "dir": "row",
                     "gap": "10px",
                     "children": [
@@ -31605,28 +31601,28 @@
                       "w": 150,
                       "h": 150,
                       "x": 90,
-                      "y": 3338.09,
+                      "y": 3338.11,
                       "children": [
                        {
                         "tag": "div",
                         "w": 150,
                         "h": 150,
                         "x": 90,
-                        "y": 3338.09,
+                        "y": 3338.11,
                         "children": [
                          {
                           "tag": "div",
                           "w": 150,
                           "h": 150,
                           "x": 90,
-                          "y": 3338.09,
+                          "y": 3338.11,
                           "children": [
                            {
                             "tag": "svg",
                             "w": 150,
                             "h": 150,
                             "x": 90,
-                            "y": 3338.09,
+                            "y": 3338.11,
                             "lottie": true
                            }
                           ]
@@ -31638,7 +31634,7 @@
                         "w": 150,
                         "h": 150,
                         "x": 90,
-                        "y": 3338.09,
+                        "y": 3338.11,
                         "href": "./2026pregame"
                        }
                       ]
@@ -31648,7 +31644,7 @@
                       "w": 147.67,
                       "h": 19.2,
                       "x": 250,
-                      "y": 3403.48,
+                      "y": 3403.5,
                       "dir": "col",
                       "children": [
                        {
@@ -31656,7 +31652,7 @@
                         "w": 147.67,
                         "h": 19.2,
                         "x": 250,
-                        "y": 3403.48,
+                        "y": 3403.5,
                         "text": "Pregame Segments",
                         "font": {
                          "family": "Inter, \"Inter Placeholder\", sans-serif",
@@ -31679,7 +31675,7 @@
                     "w": 276.36,
                     "h": 150,
                     "x": 1073.64,
-                    "y": 3338.09,
+                    "y": 3338.11,
                     "dir": "row",
                     "gap": "10px",
                     "children": [
@@ -31688,7 +31684,7 @@
                       "w": 116.36,
                       "h": 19.2,
                       "x": 1073.64,
-                      "y": 3403.48,
+                      "y": 3403.5,
                       "dir": "col",
                       "children": [
                        {
@@ -31696,7 +31692,7 @@
                         "w": 116.36,
                         "h": 19.2,
                         "x": 1073.64,
-                        "y": 3403.48,
+                        "y": 3403.5,
                         "text": "Big Arch March",
                         "font": {
                          "family": "Inter, \"Inter Placeholder\", sans-serif",
@@ -31716,28 +31712,28 @@
                       "w": 150,
                       "h": 150,
                       "x": 1200,
-                      "y": 3338.09,
+                      "y": 3338.11,
                       "children": [
                        {
                         "tag": "div",
                         "w": 150,
                         "h": 150,
                         "x": 1200,
-                        "y": 3338.09,
+                        "y": 3338.11,
                         "children": [
                          {
                           "tag": "div",
                           "w": 150,
                           "h": 150,
                           "x": 1200,
-                          "y": 3338.09,
+                          "y": 3338.11,
                           "children": [
                            {
                             "tag": "svg",
                             "w": 150,
                             "h": 150,
                             "x": 1200,
-                            "y": 3338.09,
+                            "y": 3338.11,
                             "lottie": true
                            }
                           ]
@@ -31749,7 +31745,7 @@
                         "w": 150,
                         "h": 150,
                         "x": 1200,
-                        "y": 3338.09,
+                        "y": 3338.11,
                         "href": "./bigarchmarch"
                        }
                       ]
@@ -31771,14 +31767,14 @@
           "w": 0,
           "h": 0,
           "x": 720,
-          "y": 3538.09
+          "y": 3538.11
          },
          {
           "tag": "div",
           "w": 0,
           "h": 0,
           "x": 720,
-          "y": 3538.09
+          "y": 3538.11
          },
          {
           "tag": "div",
@@ -31786,7 +31782,7 @@
           "w": 1440,
           "h": 240,
           "x": 0,
-          "y": 3538.09,
+          "y": 3538.11,
           "children": [
            {
             "tag": "div",
@@ -31794,7 +31790,7 @@
             "w": 1440,
             "h": 240,
             "x": 0,
-            "y": 3538.09,
+            "y": 3538.11,
             "dir": "row",
             "bg": "rgb(255, 240, 179)",
             "children": [
@@ -31804,7 +31800,7 @@
               "w": 1036.8,
               "h": 240,
               "x": 201.59,
-              "y": 3538.09,
+              "y": 3538.11,
               "dir": "row",
               "pad": "25px 0px 0px",
               "children": [
@@ -31813,7 +31809,7 @@
                 "w": 118.94,
                 "h": 26.41,
                 "x": 201.59,
-                "y": 3563.09,
+                "y": 3563.11,
                 "dir": "col",
                 "children": [
                  {
@@ -31821,7 +31817,7 @@
                   "w": 118.94,
                   "h": 26.41,
                   "x": 201.59,
-                  "y": 3563.09,
+                  "y": 3563.11,
                   "text": "Kyle Stiebel",
                   "font": {
                    "family": "\"Cooper Hewitt\", \"Cooper Hewitt Placeholder\", sans-serif",
@@ -31842,7 +31838,7 @@
                 "w": 308.63,
                 "h": 23,
                 "x": 929.77,
-                "y": 3563.09,
+                "y": 3563.11,
                 "dir": "row",
                 "gap": "30px",
                 "children": [
@@ -31852,14 +31848,14 @@
                   "w": 159,
                   "h": 23,
                   "x": 929.77,
-                  "y": 3563.09,
+                  "y": 3563.11,
                   "children": [
                    {
                     "tag": "div",
                     "w": 159,
                     "h": 20,
                     "x": 929.77,
-                    "y": 3563.09,
+                    "y": 3563.11,
                     "dir": "row",
                     "gap": "4px",
                     "children": [
@@ -31868,14 +31864,14 @@
                       "w": 20,
                       "h": 20,
                       "x": 929.77,
-                      "y": 3563.09,
+                      "y": 3563.11,
                       "children": [
                        {
                         "tag": "canvas",
                         "w": 120,
                         "h": 60,
                         "x": 929.77,
-                        "y": 3523.09
+                        "y": 3523.11
                        }
                       ]
                      },
@@ -31884,7 +31880,7 @@
                       "w": 135,
                       "h": 16,
                       "x": 953.77,
-                      "y": 3565.09,
+                      "y": 3565.11,
                       "text": "mail@kylestbl.com",
                       "font": {
                        "family": "\"Cooper Hewitt\", \"Cooper Hewitt Placeholder\", sans-serif",
@@ -31907,14 +31903,14 @@
                   "w": 119.63,
                   "h": 23,
                   "x": 1118.77,
-                  "y": 3563.09,
+                  "y": 3563.11,
                   "children": [
                    {
                     "tag": "div",
                     "w": 119.63,
                     "h": 20,
                     "x": 1118.77,
-                    "y": 3563.09,
+                    "y": 3563.11,
                     "dir": "row",
                     "gap": "8px",
                     "children": [
@@ -31923,14 +31919,14 @@
                       "w": 20,
                       "h": 20,
                       "x": 1118.77,
-                      "y": 3563.09
+                      "y": 3563.11
                      },
                      {
                       "tag": "span",
                       "w": 91.63,
                       "h": 16,
                       "x": 1146.77,
-                      "y": 3565.09,
+                      "y": 3565.11,
                       "text": "St. Louis, MO",
                       "font": {
                        "family": "\"Cooper Hewitt\", \"Cooper Hewitt Placeholder\", sans-serif",
@@ -31962,16 +31958,9 @@
         "w": 1440,
         "h": 0,
         "x": 0,
-        "y": 3778.09
+        "y": 3778.11
        }
       ]
-     },
-     {
-      "tag": "div",
-      "w": 0,
-      "h": 0,
-      "x": 0,
-      "y": 900
      }
     ]
    }
@@ -32004,11 +31993,11 @@
      },
      {
       "name": "framer-search-index",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
      },
      {
       "name": "framer-search-index-fallback",
-      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-DPY0SMUGrZ90.json"
+      "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
      },
      {
       "name": "og:type",
@@ -32024,7 +32013,7 @@
      },
      {
       "name": "og:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "twitter:card",
@@ -32040,7 +32029,7 @@
      },
      {
       "name": "twitter:image",
-      "content": "https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg"
+      "content": "https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png"
      },
      {
       "name": "robots",
@@ -39203,12 +39192,12 @@
   }
  },
  "searchIndex": {
-  "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json",
+  "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json",
   "data": {
    "/mount-rushmore": {
     "version": 1,
-    "title": "Kyle Stiebel | Motion Design Portfolio",
-    "description": "Motion Designer based in St. Louis, Missouri.",
+    "title": "Mount Rushmore Web Game | Kyle Stiebel",
+    "description": "Pick your top 4 and put them on Mount Rushmore. The presidents will judge.",
     "keywords": "",
     "h1": [
      "MOUNT RUSHMORE"
@@ -39223,7 +39212,7 @@
      "Mount Rushmore",
      "About",
      "WHAT IS THIS?",
-     "Rank the top 4 of any topic.",
+     "Pick your top 4. The presidents will judge.",
      "TOPICS"
     ],
     "codeblock": [],
@@ -39283,6 +39272,32 @@
     "codeblock": [],
     "url": "/timetofly"
    },
+   "/bigarchmarch": {
+    "version": 1,
+    "title": "Big Arch March | Kyle Stiebel",
+    "description": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
+    "keywords": "",
+    "h1": [
+     "Big Arch March",
+     "Frames"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": [],
+    "p": [
+     "Work",
+     "Mount Rushmore",
+     "About",
+     "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
+     "Tarps Off",
+     "Instagram Stickers",
+     "Kyle Stiebel"
+    ],
+    "codeblock": [],
+    "url": "/bigarchmarch"
+   },
    "/tarpsoff": {
     "version": 1,
     "title": "Tarps Off | Kyle Stiebel",
@@ -39310,60 +39325,6 @@
     ],
     "codeblock": [],
     "url": "/tarpsoff"
-   },
-   "/bigarchmarch": {
-    "version": 1,
-    "title": "Big Arch March | Kyle Stiebel",
-    "description": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
-    "keywords": "",
-    "h1": [
-     "Big Arch March",
-     "Frames"
-    ],
-    "h2": [],
-    "h3": [],
-    "h4": [],
-    "h5": [],
-    "h6": [],
-    "p": [
-     "Work",
-     "Mount Rushmore",
-     "About",
-     "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
-     "Tarps Off",
-     "Instagram Stickers",
-     "Kyle Stiebel"
-    ],
-    "codeblock": [],
-    "url": "/bigarchmarch"
-   },
-   "/ks-headshots": {
-    "version": 1,
-    "title": "Kids Sunday Player Headshots | Kyle Stiebel",
-    "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
-    "keywords": "",
-    "h1": [
-     "Kids Sunday Player Headshots",
-     "Frames"
-    ],
-    "h2": [],
-    "h3": [
-     "All player-specific elements were controlled by a main slider →"
-    ],
-    "h4": [],
-    "h5": [],
-    "h6": [],
-    "p": [
-     "Work",
-     "Mount Rushmore",
-     "About",
-     "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
-     "Play Free Bird",
-     "Pregame Segments",
-     "Kyle Stiebel"
-    ],
-    "codeblock": [],
-    "url": "/ks-headshots"
    },
    "/playfreebird": {
     "version": 1,
@@ -39394,6 +39355,34 @@
     ],
     "codeblock": [],
     "url": "/playfreebird"
+   },
+   "/ks-headshots": {
+    "version": 1,
+    "title": "Kids Sunday Player Headshots | Kyle Stiebel",
+    "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
+    "keywords": "",
+    "h1": [
+     "Kids Sunday Player Headshots",
+     "Frames"
+    ],
+    "h2": [],
+    "h3": [
+     "All player-specific elements were controlled by a main slider →"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": [],
+    "p": [
+     "Work",
+     "Mount Rushmore",
+     "About",
+     "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
+     "Play Free Bird",
+     "Pregame Segments",
+     "Kyle Stiebel"
+    ],
+    "codeblock": [],
+    "url": "/ks-headshots"
    },
    "/2026pregame": {
     "version": 1,
@@ -39540,6 +39529,32 @@
     "codeblock": [],
     "url": "/misc"
    },
+   "/openingday2026": {
+    "version": 1,
+    "title": "Opening Day 2026 | Kyle Stiebel",
+    "description": "A looping animation for Major League Baseball’s Opening Day 2026.",
+    "keywords": "",
+    "h1": [
+     "Opening Day 2026",
+     "Frames"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": [],
+    "p": [
+     "Work",
+     "Mount Rushmore",
+     "About",
+     "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
+     "Misc Projects",
+     "Brand Motion",
+     "Kyle Stiebel"
+    ],
+    "codeblock": [],
+    "url": "/openingday2026"
+   },
    "/brand-motion": {
     "version": 1,
     "title": "Brand Motion | Kyle Stiebel",
@@ -39588,32 +39603,6 @@
     ],
     "codeblock": [],
     "url": "/brand-motion"
-   },
-   "/openingday2026": {
-    "version": 1,
-    "title": "Opening Day 2026 | Kyle Stiebel",
-    "description": "A looping animation for Major League Baseball’s Opening Day 2026.",
-    "keywords": "",
-    "h1": [
-     "Opening Day 2026",
-     "Frames"
-    ],
-    "h2": [],
-    "h3": [],
-    "h4": [],
-    "h5": [],
-    "h6": [],
-    "p": [
-     "Work",
-     "Mount Rushmore",
-     "About",
-     "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
-     "Misc Projects",
-     "Brand Motion",
-     "Kyle Stiebel"
-    ],
-    "codeblock": [],
-    "url": "/openingday2026"
    },
    "/": {
     "version": 1,

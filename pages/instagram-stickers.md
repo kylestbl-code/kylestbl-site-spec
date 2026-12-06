@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Instagram Stickers \| Kyle Stiebel |
 | OG description | Animated Instagram stickers featuring Cardinals logos and vintage brand artwork, kept under 5 MB at 15 fps. Find them on the Cardinals GIPHY page. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/instagram-stickers |
 

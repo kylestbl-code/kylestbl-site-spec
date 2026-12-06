@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Brand Motion \| Kyle Stiebel |
 | OG description | Brand motion for the Cardinals: a shared Animation Library to help manage motion design standards across the brand. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/brand-motion |
 

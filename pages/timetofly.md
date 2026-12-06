@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Time To Fly \| Kyle Stiebel |
 | OG description | Time To Fly big moment boards for the Cardinals, combining volumetric clouds and heavy grain for a rough, grungy look. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/timetofly |
 

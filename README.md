@@ -4,7 +4,7 @@ A readable, version-controlled snapshot of **[kylestbl.com](https://www.kylestbl
 
 This repo is **not** the site's source code. Framer doesn't export source. It records what the published site *is*: design tokens, typography, layout, copy, SEO, media, and interactions, measured from the live pages. You can use it for reference, for diffing changes over time, and as context for LLMs.
 
-**Last captured:** 2026-12-06 · desktop viewport 1440px · site published Dec 6, 2026, 5:15 AM UTC · generator `Framer c72a88b`
+**Last captured:** 2026-12-06 · desktop viewport 1440px · site published Dec 6, 2026, 8:36 PM UTC · generator `Framer c72a88b`
 
 The custom React code lives in a separate repo, [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
@@ -48,7 +48,7 @@ div[Main Stack] 1080x2296.7@180,125 col gap=30px pad=30px 0px 0px
 
 - The Lottie JSON files and the Rive `.riv` file themselves
 - The media files themselves, only their URLs. For an offline copy of everything, add a static export, e.g. from a Framer-to-HTML exporter, into an `export/` folder.
-- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, Framer had no unpublished changes.
+- Unpublished edits. This snapshot shows the live site, so anything changed in Framer but not yet published won't appear. On the capture date, Framer had one unpublished change, which is invisible on the page: leftover code for a removed Save shape had been deleted.
 - The phone layout. Pages are measured at 1440px only, so `/mount-rushmore`'s Phone breakpoint is described in `components-and-interactions.md` and not measured.
 - Anything drawn inside a canvas. The Mount Rushmore game is one Rive canvas, so its text and layout don't appear in `pages/` or `layout/`.
 - Most interaction states. The capture reads each page at rest, so hover states come from Framer's settings or stay marked *unverified*.

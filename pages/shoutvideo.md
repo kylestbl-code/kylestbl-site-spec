@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Shout Video \| Kyle Stiebel |
 | OG description | The Shout between-innings music video for the Cardinals, compositing green-screen Team Fredbird performances, fan footage and animation, cut with live crowd shots. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/shoutvideo |
 

@@ -18,7 +18,7 @@ Generated from `raw/capture.json`, captured 2026-12-06.
 | [/tarpsoff](tarpsoff.md) | Tarps Off \| Kyle Stiebel | yes | 3871 | 7 | 9 | [layout](../layout/tarpsoff.txt) |
 | [/timetofly](timetofly.md) | Time To Fly \| Kyle Stiebel | yes | 3397 | 5 | 9 | [layout](../layout/timetofly.txt) |
 | [/instagram-stickers](instagram-stickers.md) | Instagram Stickers \| Kyle Stiebel | yes | 2506 | 7 | 1 | [layout](../layout/instagram-stickers.txt) |
-| [/mount-rushmore](mount-rushmore.md) | Kyle Stiebel \| Motion Design Portfolio | yes | 1146 | 0 | 2 | [layout](../layout/mount-rushmore.txt) |
+| [/mount-rushmore](mount-rushmore.md) | Mount Rushmore Web Game \| Kyle Stiebel | yes | 1146 | 0 | 2 | [layout](../layout/mount-rushmore.txt) |
 | [/dawgs](dawgs.md) | Kyle Stiebel \| Motion Design Portfolio | no | 3778 | 7 | 9 | [layout](../layout/dawgs.txt) |
 | [/style](style.md) | Style \| Kyle Stiebel | no | 6221 | 4 | 2 | [layout](../layout/style.txt) |
 

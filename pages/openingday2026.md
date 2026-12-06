@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Opening Day 2026 \| Kyle Stiebel |
 | OG description | A looping animation for Major League Baseball’s Opening Day 2026. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/openingday2026 |
 

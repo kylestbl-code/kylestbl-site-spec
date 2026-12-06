@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Big Arch March \| Kyle Stiebel |
 | OG description | The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/bigarchmarch |
 

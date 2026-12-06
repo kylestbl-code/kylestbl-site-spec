@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Kids Sunday Player Headshots \| Kyle Stiebel |
 | OG description | St. Louis Cardinals player headshots in the Kids Sunday theme. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/ks-headshots |
 

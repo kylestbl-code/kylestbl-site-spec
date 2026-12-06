@@ -1,10 +1,10 @@
 {
- "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-SwvLvuevPR2e.json",
+ "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json",
  "data": {
   "/mount-rushmore": {
    "version": 1,
-   "title": "Kyle Stiebel | Motion Design Portfolio",
-   "description": "Motion Designer based in St. Louis, Missouri.",
+   "title": "Mount Rushmore Web Game | Kyle Stiebel",
+   "description": "Pick your top 4 and put them on Mount Rushmore. The presidents will judge.",
    "keywords": "",
    "h1": [
     "MOUNT RUSHMORE"
@@ -19,7 +19,7 @@
     "Mount Rushmore",
     "About",
     "WHAT IS THIS?",
-    "Rank the top 4 of any topic.",
+    "Pick your top 4. The presidents will judge.",
     "TOPICS"
    ],
    "codeblock": [],
@@ -79,6 +79,32 @@
    "codeblock": [],
    "url": "/timetofly"
   },
+  "/bigarchmarch": {
+   "version": 1,
+   "title": "Big Arch March | Kyle Stiebel",
+   "description": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
+   "keywords": "",
+   "h1": [
+    "Big Arch March",
+    "Frames"
+   ],
+   "h2": [],
+   "h3": [],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
+    "Tarps Off",
+    "Instagram Stickers",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/bigarchmarch"
+  },
   "/tarpsoff": {
    "version": 1,
    "title": "Tarps Off | Kyle Stiebel",
@@ -106,60 +132,6 @@
    ],
    "codeblock": [],
    "url": "/tarpsoff"
-  },
-  "/bigarchmarch": {
-   "version": 1,
-   "title": "Big Arch March | Kyle Stiebel",
-   "description": "The animated open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
-   "keywords": "",
-   "h1": [
-    "Big Arch March",
-    "Frames"
-   ],
-   "h2": [],
-   "h3": [],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "Mount Rushmore",
-    "About",
-    "I animated the open for the Big Arch March, a between-innings feature where cardboard hamburgers race each other.",
-    "Tarps Off",
-    "Instagram Stickers",
-    "Kyle Stiebel"
-   ],
-   "codeblock": [],
-   "url": "/bigarchmarch"
-  },
-  "/ks-headshots": {
-   "version": 1,
-   "title": "Kids Sunday Player Headshots | Kyle Stiebel",
-   "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
-   "keywords": "",
-   "h1": [
-    "Kids Sunday Player Headshots",
-    "Frames"
-   ],
-   "h2": [],
-   "h3": [
-    "All player-specific elements were controlled by a main slider →"
-   ],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "Mount Rushmore",
-    "About",
-    "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
-    "Play Free Bird",
-    "Pregame Segments",
-    "Kyle Stiebel"
-   ],
-   "codeblock": [],
-   "url": "/ks-headshots"
   },
   "/playfreebird": {
    "version": 1,
@@ -190,6 +162,34 @@
    ],
    "codeblock": [],
    "url": "/playfreebird"
+  },
+  "/ks-headshots": {
+   "version": 1,
+   "title": "Kids Sunday Player Headshots | Kyle Stiebel",
+   "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
+   "keywords": "",
+   "h1": [
+    "Kids Sunday Player Headshots",
+    "Frames"
+   ],
+   "h2": [],
+   "h3": [
+    "All player-specific elements were controlled by a main slider →"
+   ],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
+    "Play Free Bird",
+    "Pregame Segments",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/ks-headshots"
   },
   "/2026pregame": {
    "version": 1,
@@ -336,6 +336,32 @@
    "codeblock": [],
    "url": "/misc"
   },
+  "/openingday2026": {
+   "version": 1,
+   "title": "Opening Day 2026 | Kyle Stiebel",
+   "description": "A looping animation for Major League Baseball’s Opening Day 2026.",
+   "keywords": "",
+   "h1": [
+    "Opening Day 2026",
+    "Frames"
+   ],
+   "h2": [],
+   "h3": [],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
+    "Misc Projects",
+    "Brand Motion",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/openingday2026"
+  },
   "/brand-motion": {
    "version": 1,
    "title": "Brand Motion | Kyle Stiebel",
@@ -384,32 +410,6 @@
    ],
    "codeblock": [],
    "url": "/brand-motion"
-  },
-  "/openingday2026": {
-   "version": 1,
-   "title": "Opening Day 2026 | Kyle Stiebel",
-   "description": "A looping animation for Major League Baseball’s Opening Day 2026.",
-   "keywords": "",
-   "h1": [
-    "Opening Day 2026",
-    "Frames"
-   ],
-   "h2": [],
-   "h3": [],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "Mount Rushmore",
-    "About",
-    "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
-    "Misc Projects",
-    "Brand Motion",
-    "Kyle Stiebel"
-   ],
-   "codeblock": [],
-   "url": "/openingday2026"
   },
   "/": {
    "version": 1,

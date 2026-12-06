@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Misc Projects \| Kyle Stiebel |
 | OG description | A grab bag of Cardinals work: a circus-themed Top 3, hair-on-fire VFX, the Kids Sunday Dance Cam and broadcast promo elements. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/misc |
 

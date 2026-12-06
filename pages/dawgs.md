@@ -13,7 +13,7 @@
 | Robots | noindex |
 | OG title | Kyle Stiebel \| Motion Design Portfolio |
 | OG description | Motion Designer based in St. Louis, Missouri. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/dawgs |
 
@@ -73,7 +73,7 @@ Internal links in page order, top to bottom.
 |  | 572.5x429.38 | https://stream.mux.com/DH2Tq3orITN01RTn4uZ01LrUq02r8q9IpzJaTcEMi3fHFA/1080p.mp4 | https://framerusercontent.com/images/mIl3WFXRvCLz0cAmaYqueirLk.png?width=1080&height=810 |
 |  | 572.5x429.38 | https://stream.mux.com/5OLKay00pXQRQa1QdBzhxkODd8aolL4JVIWfs01HO01GDw/1080p.mp4 | https://framerusercontent.com/images/dy8B0rc9VKpgPTkX1FVPFpwMqw.png?width=1080&height=810 |
 |  | 572.5x429.38 | https://stream.mux.com/L0201fF2kmBgN02YsZDt9LfMKGLYcxnQ4LgnYzNrHb4l700/1080p.mp4 | https://framerusercontent.com/images/Rw6RUO0F4j2TuIqq0Y8HrqfX68.png?width=1080&height=810 |
-|  | 570x320.61 | https://stream.mux.com/ghjJ8plVs6tLnNza6SPevRZ5eBx5Vm56aCPOIhFHkXc/1080p.mp4 | https://framerusercontent.com/images/Mulfox6J1m2DeTcIqxQbekDMUk.png?width=1440&height=810 |
+|  | 570x320.63 | https://stream.mux.com/ghjJ8plVs6tLnNza6SPevRZ5eBx5Vm56aCPOIhFHkXc/1080p.mp4 | https://framerusercontent.com/images/Mulfox6J1m2DeTcIqxQbekDMUk.png?width=1440&height=810 |
 |  | 420x315.78 | https://stream.mux.com/YgQsL700rQfL5Qkbxedo00L501H34NUcKlErO9EmZ6wMsQ/1080p.mp4 | https://framerusercontent.com/images/ebRo4rbzOJ0M0w4z50lWoVFU.png?width=1080&height=810 |
 
 ## Images and other media

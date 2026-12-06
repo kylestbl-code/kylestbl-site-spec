@@ -8,7 +8,7 @@ Hand-written. Each item is marked:
 
 Source for the custom code: [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
-Captured 2026-12-06. The site was last published Dec 6, 2026, and Framer had no unpublished changes on the capture date.
+Captured 2026-12-06. The site was last published Dec 6, 2026. On the capture date Framer had one unpublished change that doesn't show on the page: leftover code for the Save panel's removed 4:3 shape had been deleted.
 
 ## Page shell
 
@@ -94,7 +94,7 @@ A game: pick a topic, drag four answers onto four slots under Mount Rushmore, an
 ### Side panel
 
 - A bright yellow `#f9ea60` bubble, 279px wide, 26px radius, 20px padding (28px at the bottom), 14px gaps. *observed*
-- In order: a "WHAT IS THIS?" label (Cooper Hewitt 13px, 600), a 238px square image of Lincoln with 24px corners, the title "MOUNT RUSHMORE" (`h1`, Cooper Hewitt 24px, 700), "Rank the top 4 of any topic." (IBM Plex Sans Condensed 16px), the Share button, a 1px divider at 20% ink, a "TOPICS" label and the topic bubbles. *observed*
+- In order: a "WHAT IS THIS?" label (Cooper Hewitt 13px, 600), a 238px square image of Lincoln with 24px corners, the title "MOUNT RUSHMORE" (`h1`, Cooper Hewitt 24px, 700), "Pick your top 4. The presidents will judge." on two lines (IBM Plex Sans Condensed 16px), the Share button, a 1px divider at 20% ink, a "TOPICS" label and the topic bubbles. *observed*
 - **Share** (`MountRushmoreShare`): an ink `#1d1d1d` button with 20px corners. Clicking copies the page's address and shows "Link Copied!" for 1.5s, with hard cuts. *from Framer*
 - **Topics** (`MountRushmoreTopics`): five bubbles, 40px tall, 10px apart: US States, Woodstock '99 Performers (always on two lines), American Presidents, Fast Food Chains, Big Ten Schools. The selected one is pale yellow `#fff0b3` and 1.18× larger, growing from its left edge on a spring; the others are bright yellow. Clicking one starts a new round on that topic. *observed, from Framer*
 - The panel stays hidden until the game has drawn, then both fade in over 0.25s. *from Framer*
@@ -175,10 +175,10 @@ The project has no collections. Every page is built by hand. *from Framer*
 
 *observed*
 
-- Every linked page has its own title and description, for example "Opening Day 2026 | Kyle Stiebel". Home keeps "Kyle Stiebel | Motion Design Portfolio". `/mount-rushmore` and `/dawgs` still use the site defaults.
+- Every linked page has its own title and description, for example "Opening Day 2026 | Kyle Stiebel". Home keeps "Kyle Stiebel | Motion Design Portfolio", with its own description. `/mount-rushmore` is "Mount Rushmore Web Game | Kyle Stiebel". `/dawgs` still uses the site defaults.
 - 110 of the 111 images have empty alt text. The exception is the Lincoln image on `/mount-rushmore`.
 - No page has JSON-LD structured data.
-- Each page has a canonical URL, Open Graph and Twitter tags, and a 1200×630 share image shared by every page.
+- Each page has a canonical URL, Open Graph and Twitter tags, and a 1200×630 share image. There are two: the site-wide one (the Stbl logo in a pale bubble on bright yellow, over a faint grid of project cards) and `/mount-rushmore`'s own (the mountain, with Lincoln mid-reaction).
 - `robots.txt` allows everything. The sitemap lists the 15 linked pages.
 - There are separate favicons for light and dark mode. *from Framer*
 

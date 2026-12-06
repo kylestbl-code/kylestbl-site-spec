@@ -11,7 +11,7 @@
 | Robots | max-image-preview:large |
 | OG title | Play Free Bird & DAWG Boards \| Kyle Stiebel |
 | OG description | Win-celebration boards built around “Free Bird,” drawing on Americana and ’70s rock posters, plus the meaner DAWG home-run boards for the Cardinals. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG image | https://framerusercontent.com/images/D12t1C741SplMc6eI7WHG8OLMdA.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/playfreebird |
 

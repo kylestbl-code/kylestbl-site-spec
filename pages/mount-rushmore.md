@@ -6,12 +6,12 @@
 
 | Field | Value |
 |---|---|
-| Title | Kyle Stiebel \| Motion Design Portfolio |
-| Description | Motion Designer based in St. Louis, Missouri. |
+| Title | Mount Rushmore Web Game \| Kyle Stiebel |
+| Description | Pick your top 4 and put them on Mount Rushmore. The presidents will judge. |
 | Robots | max-image-preview:large |
-| OG title | Kyle Stiebel \| Motion Design Portfolio |
-| OG description | Motion Designer based in St. Louis, Missouri. |
-| OG image | https://framerusercontent.com/images/VS7MNjPoGtDZ52bHHtEoyWOHno.jpg |
+| OG title | Mount Rushmore Web Game \| Kyle Stiebel |
+| OG description | Pick your top 4 and put them on Mount Rushmore. The presidents will judge. |
+| OG image | https://framerusercontent.com/assets/AiKr69E0vaMHZU8V8wCVJYc8Y.png |
 | Twitter card | summary_large_image |
 | Canonical | https://www.kylestbl.com/mount-rushmore |
 
@@ -24,7 +24,7 @@ In page order. Style names are defined at the end of this section.
 - `p` `F3` About
 - `p` `F4` WHAT IS THIS?
 - `h1` `F5` MOUNT RUSHMORE
-- `p` `F6` Rank the top 4 of any topic.
+- `p` `F6` Pick your top 4. The presidents will judge.
 - `span` `F7` Share
 - `p` `F8` TOPICS
 - `span` `F9` US States
@@ -40,7 +40,7 @@ In page order. Style names are defined at the end of this section.
 - `F3`: Cooper Hewitt 20px/24px weight 500 #1d1d1d
 - `F4`: Cooper Hewitt 13px/15.6px weight 600 #1d1d1d@0.6
 - `F5`: Cooper Hewitt 24px/28.8px weight 700 #1d1d1d
-- `F6`: IBM Plex Sans Condensed 16px/19.2px weight 400 #191412
+- `F6`: IBM Plex Sans Condensed 16px/22.4px weight 400 #191412
 - `F7`: Cooper Hewitt 21px/25.2px weight 600 #f8f2ed align-center
 - `F8`: Cooper Hewitt 14px/16.8px weight 600 #1d1d1d@0.6
 - `F9`: Cooper Hewitt 20px/21px weight 600 #1d1d1d
