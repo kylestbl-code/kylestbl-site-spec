@@ -6,6 +6,8 @@ This repo is **not** the site's source code. Framer doesn't export source. It re
 
 **Last captured:** 2026-12-11 · desktop viewport 1440px · site published Dec 10, 2026, 11:26 PM UTC · generator `Framer fd4290c`
 
+**Picking up the redesign?** Read [`HANDOFF.md`](HANDOFF.md) first.
+
 The custom React code lives in a separate repo, [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
 ## Start here (for humans and LLMs)
