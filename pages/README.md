@@ -1,6 +1,6 @@
 # Pages
 
-Generated from `raw/capture.json`, captured 2026-12-06.
+Generated from `raw/capture.json`, captured 2026-12-11.
 
 | Page | Title | In sitemap | Height | Videos | Images | Layout |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Generated from `raw/capture.json`, captured 2026-12-06.
 | [/brand-motion](brand-motion.md) | Brand Motion \| Kyle Stiebel | yes | 4374 | 15 | 2 | [layout](../layout/brand-motion.txt) |
 | [/holiday-ecard](holiday-ecard.md) | Holiday E-Card \| Kyle Stiebel | yes | 3124 | 4 | 9 | [layout](../layout/holiday-ecard.txt) |
 | [/2026pregame](2026pregame.md) | Pregame Segments 2026 \| Kyle Stiebel | yes | 3762 | 5 | 9 | [layout](../layout/2026pregame.txt) |
-| [/ks-headshots](ks-headshots.md) | Kids Sunday Player Headshots \| Kyle Stiebel | yes | 3428 | 4 | 9 | [layout](../layout/ks-headshots.txt) |
+| [/ks-headshots](ks-headshots.md) | Kids Sunday Player Headshots \| Kyle Stiebel | yes | 3409 | 4 | 9 | [layout](../layout/ks-headshots.txt) |
 | [/playfreebird](playfreebird.md) | Play Free Bird & DAWG Boards \| Kyle Stiebel | yes | 6684 | 11 | 15 | [layout](../layout/playfreebird.txt) |
 | [/bigarchmarch](bigarchmarch.md) | Big Arch March \| Kyle Stiebel | yes | 3150 | 4 | 9 | [layout](../layout/bigarchmarch.txt) |
 | [/tarpsoff](tarpsoff.md) | Tarps Off \| Kyle Stiebel | yes | 3871 | 7 | 9 | [layout](../layout/tarpsoff.txt) |

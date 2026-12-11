@@ -52,95 +52,101 @@ body 1440x3363.09@0,0 bg=#f8f2ed
                 div 1160x813.56@140,1050.22 col gap=10px
                   div[Gif Grid 1080] 1160x431.25@140,1050.22 grid gap=0px 10px
                     div[Video Frame] 575x431.25@140,1050.22 col r=10px
-                      div 575x431.25@140,1050.22
-                        div[Playing] 575x431.25@140,1050.22 r=10px
-                          div 575x431.25@140,1050.22
-                            video 575x431.25@140,1050.22 src=https://stream.mux.com/17AUoue33HhLt02fpu7v45E2vXorj1nAwlSV44dcPejE/1080p.mp4
-                          div 575x431.25@140,1050.22 row gap=10px op=0
+                      div 0x0@0,0
+                        div 575x431.25@140,1050.22
+                          div[Playing] 575x431.25@140,1050.22 r=10px
+                            div 575x431.25@140,1050.22
+                              video 575x431.25@140,1050.22 src=https://stream.mux.com/17AUoue33HhLt02fpu7v45E2vXorj1nAwlSV44dcPejE/1080p.mp4
+                            div 575x431.25@140,1050.22 row gap=10px op=0
                     div[Video Frame] 575x431.25@725,1050.22 col r=10px
-                      div 575x431.25@725,1050.22
-                        div[Playing] 575x431.25@725,1050.22 r=10px
-                          div 575x431.25@725,1050.22
-                            video 575x431.25@725,1050.22 src=https://stream.mux.com/IECRhDVzyvqrrG8JkbDU5QwB7BwrwUf7iqXFXmQXy3s/1080p.mp4
-                          div 575x431.25@725,1050.22 row gap=10px op=0
+                      div 0x0@0,0
+                        div 575x431.25@725,1050.22
+                          div[Playing] 575x431.25@725,1050.22 r=10px
+                            div 575x431.25@725,1050.22
+                              video 575x431.25@725,1050.22 src=https://stream.mux.com/IECRhDVzyvqrrG8JkbDU5QwB7BwrwUf7iqXFXmQXy3s/1080p.mp4
+                            div 575x431.25@725,1050.22 row gap=10px op=0
                   div[Gif Grid 1080] 1160x372.31@140,1491.47 row gap=0px 10px
                     div[Video Frame] 649.59x365.39@140,1494.92 col r=10px
-                      div 649.59x365.39@140,1494.92
-                        div[Playing] 649.59x365.39@140,1494.92 r=10px
-                          div 649.59x365.39@140,1494.92
-                            video 649.59x365.39@140,1494.92 src=https://stream.mux.com/Qnsri5Dpv7I9hNEV125ol029LptGdQ8RZvqFmXPhFDHg/1080p.mp4
-                          div 649.59x365.39@140,1494.92 row gap=10px op=0
+                      div 0x0@0,0
+                        div 649.59x365.39@140,1494.92
+                          div[Playing] 649.59x365.39@140,1494.92 r=10px
+                            div 649.59x365.39@140,1494.92
+                              video 649.59x365.39@140,1494.92 src=https://stream.mux.com/Qnsri5Dpv7I9hNEV125ol029LptGdQ8RZvqFmXPhFDHg/1080p.mp4
+                            div 649.59x365.39@140,1494.92 row gap=10px op=0
                     div[Video Frame] 500.41x372.31@799.59,1491.47 col r=10px
-                      div 500.41x372.31@799.59,1491.47
-                        div[Playing] 500.41x372.31@799.59,1491.47 r=10px
-                          div 500.41x372.31@799.59,1491.47
-                            video 500.41x372.31@799.59,1491.47 src=https://stream.mux.com/nad2slaiy8kgSWHwiqc8004pRCCZrLyvc025Qng7rnNyU/1080p.mp4
-                          div 500.41x372.31@799.59,1491.47 row gap=10px op=0
+                      div 0x0@0,0
+                        div 500.41x372.31@799.59,1491.47
+                          div[Playing] 500.41x372.31@799.59,1491.47 r=10px
+                            div 500.41x372.31@799.59,1491.47
+                              video 500.41x372.31@799.59,1491.47 src=https://stream.mux.com/nad2slaiy8kgSWHwiqc8004pRCCZrLyvc025Qng7rnNyU/1080p.mp4
+                            div 500.41x372.31@799.59,1491.47 row gap=10px op=0
             div 750x36@345,1953.78 col
               h1 750x36@345,1953.78 F5 "Frames"
-            div 1280x853.31@80,2019.78
-              div[Variant 1] 1280x853.31@80,2019.78 col gap=10px
-                div 1280x237.28@80,2019.78 row gap=10px
-                  div[16:9 Image] 420x237.28@80,2019.78 bg=#f8f2ed
-                    div 420x237.28@80,2019.78
+            div 0x0@0,0
+              div 1280x853.31@80,2019.78
+                div[Variant 1] 1280x853.31@80,2019.78 col gap=10px
+                  div 1280x237.28@80,2019.78 row gap=10px
+                    div[16:9 Image] 420x237.28@80,2019.78 bg=#f8f2ed
                       div 420x237.28@80,2019.78
-                        img 420x237.28@80,2019.78 src=https://framerusercontent.com/images/TgOY3hmCgaox6lnJUfqI4DzEmX8.jpg?width=1920&height=1080
-                  div[16:9 Image] 420x237.28@510,2019.78 bg=#f8f2ed
-                    div 420x237.28@510,2019.78
+                        div 420x237.28@80,2019.78
+                          img 420x237.28@80,2019.78 src=https://framerusercontent.com/images/TgOY3hmCgaox6lnJUfqI4DzEmX8.jpg?width=1920&height=1080
+                    div[16:9 Image] 420x237.28@510,2019.78 bg=#f8f2ed
                       div 420x237.28@510,2019.78
-                        img 420x237.28@510,2019.78 src=https://framerusercontent.com/images/iTi1OHWdhwbuUbmMIlnsfZDqv4.jpg?width=1920&height=1080
-                  div[16:9 Image] 420x237.28@940,2019.78 bg=#f8f2ed
-                    div 420x237.28@940,2019.78
+                        div 420x237.28@510,2019.78
+                          img 420x237.28@510,2019.78 src=https://framerusercontent.com/images/iTi1OHWdhwbuUbmMIlnsfZDqv4.jpg?width=1920&height=1080
+                    div[16:9 Image] 420x237.28@940,2019.78 bg=#f8f2ed
                       div 420x237.28@940,2019.78
-                        img 420x237.28@940,2019.78 src=https://framerusercontent.com/images/FIl33fNzEcYX29jQV7ywOpQsg.jpg?width=1920&height=1080
-                div 1280x358.75@80,2267.06 row gap=10px
-                  div[16: 9 Image] 635x358.75@80,2267.06 bg=#ffab66
-                    div 635x358.75@80,2267.06
+                        div 420x237.28@940,2019.78
+                          img 420x237.28@940,2019.78 src=https://framerusercontent.com/images/FIl33fNzEcYX29jQV7ywOpQsg.jpg?width=1920&height=1080
+                  div 1280x358.75@80,2267.06 row gap=10px
+                    div[16: 9 Image] 635x358.75@80,2267.06 bg=#ffab66
                       div 635x358.75@80,2267.06
-                        img 635x358.75@80,2267.06 src=https://framerusercontent.com/images/kdf0XInb5zKVEXEIvzrroskIGFk.jpg?width=1920&height=1080
-                  div[16:9 Image] 635x358.75@725,2267.06 bg=#f8f2ed
-                    div 635x358.75@725,2267.06
+                        div 635x358.75@80,2267.06
+                          img 635x358.75@80,2267.06 src=https://framerusercontent.com/images/kdf0XInb5zKVEXEIvzrroskIGFk.jpg?width=1920&height=1080
+                    div[16:9 Image] 635x358.75@725,2267.06 bg=#f8f2ed
                       div 635x358.75@725,2267.06
-                        img 635x358.75@725,2267.06 src=https://framerusercontent.com/images/uw2vKPFik7amoya5kaZFP5l2AY.jpg?width=1920&height=1080
-                div 1280x237.28@80,2635.81 row gap=10px
-                  div[16:9 Image] 420x237.28@80,2635.81 bg=#f8f2ed
-                    div 420x237.28@80,2635.81
+                        div 635x358.75@725,2267.06
+                          img 635x358.75@725,2267.06 src=https://framerusercontent.com/images/uw2vKPFik7amoya5kaZFP5l2AY.jpg?width=1920&height=1080
+                  div 1280x237.28@80,2635.81 row gap=10px
+                    div[16:9 Image] 420x237.28@80,2635.81 bg=#f8f2ed
                       div 420x237.28@80,2635.81
-                        img 420x237.28@80,2635.81 src=https://framerusercontent.com/images/qs0sfRiK9ETS1f1n9B1EsNAQmo0.jpg?width=1920&height=1080
-                  div[16:9 Image] 420x237.28@510,2635.81 bg=#f8f2ed
-                    div 420x237.28@510,2635.81
+                        div 420x237.28@80,2635.81
+                          img 420x237.28@80,2635.81 src=https://framerusercontent.com/images/qs0sfRiK9ETS1f1n9B1EsNAQmo0.jpg?width=1920&height=1080
+                    div[16:9 Image] 420x237.28@510,2635.81 bg=#f8f2ed
                       div 420x237.28@510,2635.81
-                        img 420x237.28@510,2635.81 src=https://framerusercontent.com/images/nH7L6bBrvPFjKbq3tBacCgEeq4c.jpg?width=1920&height=1080
-                  div[16: 9 Image] 420x237.28@940,2635.81 bg=#ffab66
-                    div 420x237.28@940,2635.81
+                        div 420x237.28@510,2635.81
+                          img 420x237.28@510,2635.81 src=https://framerusercontent.com/images/nH7L6bBrvPFjKbq3tBacCgEeq4c.jpg?width=1920&height=1080
+                    div[16: 9 Image] 420x237.28@940,2635.81 bg=#ffab66
                       div 420x237.28@940,2635.81
-                        img 420x237.28@940,2635.81 src=https://framerusercontent.com/images/02AMF4cDP7AKCgQgfj6OTK3G0.jpg?width=1920&height=1080
-          div 1280x250@80,2873.09
-            div[Variant 1] 1280x250@80,2873.09 col pad=50px 0px
-              div 1280x150@80,2923.09 row pad=0px 10px
-                div[Left Stack] 247.61x150@90,2923.09 row gap=10px
-                  div 150x150@90,2923.09
+                        div 420x237.28@940,2635.81
+                          img 420x237.28@940,2635.81 src=https://framerusercontent.com/images/02AMF4cDP7AKCgQgfj6OTK3G0.jpg?width=1920&height=1080
+          div 0x0@0,0
+            div 1280x250@80,2873.09
+              div[Variant 1] 1280x250@80,2873.09 col pad=50px 0px
+                div 1280x150@80,2923.09 row pad=0px 10px
+                  div[Left Stack] 247.61x150@90,2923.09 row gap=10px
                     div 150x150@90,2923.09
                       div 150x150@90,2923.09
-                        svg 150x150@90,2923.09 LOTTIE
-                    a 150x150@90,2923.09 href=./timetofly
-                  div 87.61x19.2@250,2988.48 col
-                    p 87.61x19.2@250,2988.48 F6 "Time To Fly"
-                div[Right Stack] 274.48x150@1075.52,2923.09 row gap=10px
-                  div 114.48x19.2@1075.52,2988.48 col
-                    p 114.48x19.2@1075.52,2988.48 F7 "Holiday E-Card"
-                  div 150x150@1200,2923.09
+                        div 150x150@90,2923.09
+                          svg 150x150@90,2923.09 LOTTIE
+                      a 150x150@90,2923.09 href=./timetofly
+                    div 87.61x19.2@250,2988.48 col
+                      p 87.61x19.2@250,2988.48 F6 "Time To Fly"
+                  div[Right Stack] 274.48x150@1075.52,2923.09 row gap=10px
+                    div 114.48x19.2@1075.52,2988.48 col
+                      p 114.48x19.2@1075.52,2988.48 F7 "Holiday E-Card"
                     div 150x150@1200,2923.09
                       div 150x150@1200,2923.09
-                        svg 150x150@1200,2923.09 LOTTIE
-                    a 150x150@1200,2923.09 href=./holiday-ecard
+                        div 150x150@1200,2923.09
+                          svg 150x150@1200,2923.09 LOTTIE
+                      a 150x150@1200,2923.09 href=./holiday-ecard
       div 0x0@720,3123.09
       div 0x0@720,3123.09
       div[Bot Nav Bar] 1440x240@0,3123.09
         div[Variant 1] 1440x240@0,3123.09 row bg=#fa96c8
-          div[Footer Content] 1036.8x240@201.59,3123.09 row pad=25px 0px 0px
-            div 118.94x26.41@201.59,3148.09 col
-              p 118.94x26.41@201.59,3148.09 F8 "Kyle Stiebel"
+          div[Footer Content] 1036.8x240@201.59,3123.09 row gap=14px 24px pad=25px 0px 0px
+            div 704.17x26.41@201.59,3148.09 col
+              p 704.17x26.41@201.59,3148.09 F8 "Kyle Stiebel"
             div[Right Stack] 308.63x23@929.77,3148.09 row gap=30px
               div[Rive Mail] 159x23@929.77,3148.09
                 div 159x20@929.77,3148.09 row gap=4px

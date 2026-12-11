@@ -45,16 +45,18 @@ body 1440x2505.94@0,0 bg=#f8f2ed
                       p 315.41x57.61@140,352.22 href=https://giphy.com/Cardinals F4 "These stickers can be found on the Cardinals GIPHY page, alongside additional work created by my colleagues."
                   div[Stickers Bubble] 829.59x439.8@500.41,185 col pad=30px bg=#dccfc5 r=26px
                     div[Hero Stickers] 769.59x379.8@530.41,215 row gap=10px r=10px
-                      div 379.8x379.8@530.41,215
-                        div[Playing] 379.8x379.8@530.41,215 r=10px
-                          div 379.8x379.8@530.41,215
-                            video 379.8x379.8@530.41,215 src=https://stream.mux.com/TQ2xKJZe004BqLD02lK2IxyQHDcPsRazkc6ZBcT8aK00SA/1080p.mp4
-                          div 379.8x379.8@530.41,215 row gap=10px op=0
-                      div 379.8x379.8@920.2,215
-                        div[Playing] 379.8x379.8@920.2,215 r=10px
-                          div 379.8x379.8@920.2,215
-                            video 379.8x379.8@920.2,215 src=https://stream.mux.com/01XCb78KM8YRLlkTE019D7jN8cRid3xYqCiAIU7Htm0001o/1080p.mp4
-                          div 379.8x379.8@920.2,215 row gap=10px op=0
+                      div 0x0@0,0
+                        div 379.8x379.8@530.41,215
+                          div[Playing] 379.8x379.8@530.41,215 r=10px
+                            div 379.8x379.8@530.41,215
+                              video 379.8x379.8@530.41,215 src=https://stream.mux.com/TQ2xKJZe004BqLD02lK2IxyQHDcPsRazkc6ZBcT8aK00SA/1080p.mp4
+                            div 379.8x379.8@530.41,215 row gap=10px op=0
+                      div 0x0@0,0
+                        div 379.8x379.8@920.2,215
+                          div[Playing] 379.8x379.8@920.2,215 r=10px
+                            div 379.8x379.8@920.2,215
+                              video 379.8x379.8@920.2,215 src=https://stream.mux.com/01XCb78KM8YRLlkTE019D7jN8cRid3xYqCiAIU7Htm0001o/1080p.mp4
+                            div 379.8x379.8@920.2,215 row gap=10px op=0
             div[Home Run Panel] 1280x407.83@80,684.8 col pad=30px bg=#fa9e58 r=26px
               div[Home Run Bubble] 1220x347.83@110,714.8 col pad=30px bg=#dccfc5 r=26px
                 div 1160x287.83@140,744.8 col gap=10px
@@ -82,49 +84,53 @@ body 1440x2505.94@0,0 bg=#f8f2ed
                     div[Sticker Row] 727.41x524.16@572.59,1361.44 row gap=15px
                       div[Logo Stack] 254.58x524.16@572.59,1361.44 col gap=15px
                         div[Red Logo Bubble] 254.58x254.58@572.59,1361.44 col pad=20px bg=#dccfc5 r=26px
-                          div 214.58x214.58@592.59,1381.44
-                            div[Playing] 214.58x214.58@592.59,1381.44 r=10px
-                              div 214.58x214.58@592.59,1381.44
-                                video 214.58x214.58@592.59,1381.44 src=https://stream.mux.com/LwCQ7r8zrZKObAmRFgX4uIeM2CrBvj3tFuPhEgBzr00s/1080p.mp4
-                              div 214.58x214.58@592.59,1381.44 row gap=10px op=0
+                          div 0x0@0,0
+                            div 214.58x214.58@592.59,1381.44
+                              div[Playing] 214.58x214.58@592.59,1381.44 r=10px
+                                div 214.58x214.58@592.59,1381.44
+                                  video 214.58x214.58@592.59,1381.44 src=https://stream.mux.com/LwCQ7r8zrZKObAmRFgX4uIeM2CrBvj3tFuPhEgBzr00s/1080p.mp4
+                                div 214.58x214.58@592.59,1381.44 row gap=10px op=0
                         div[Orange Logo Bubble] 254.58x254.58@572.59,1631.02 col pad=20px bg=#dccfc5 r=26px
-                          div 214.58x214.58@592.59,1651.02
-                            div[Playing] 214.58x214.58@592.59,1651.02 r=10px
-                              div 214.58x214.58@592.59,1651.02
-                                video 214.58x214.58@592.59,1651.02 src=https://stream.mux.com/lk8j9s1OHVk9ym9A01hcIVfdbUlVpbBTgNs1NsV01Fbqw/1080p.mp4
-                              div 214.58x214.58@592.59,1651.02 row gap=10px op=0
+                          div 0x0@0,0
+                            div 214.58x214.58@592.59,1651.02
+                              div[Playing] 214.58x214.58@592.59,1651.02 r=10px
+                                div 214.58x214.58@592.59,1651.02
+                                  video 214.58x214.58@592.59,1651.02 src=https://stream.mux.com/lk8j9s1OHVk9ym9A01hcIVfdbUlVpbBTgNs1NsV01Fbqw/1080p.mp4
+                                div 214.58x214.58@592.59,1651.02 row gap=10px op=0
                       div[St. Louis Box] 457.83x146.31@842.17,1361.44 col pad=20px bg=#dccfc5 r=26px
-                        div 417.83x106.31@862.17,1381.44
-                          div[Playing] 417.83x106.31@862.17,1381.44 r=10px
-                            div 417.83x106.31@862.17,1381.44
-                              video 417.83x106.31@862.17,1381.44 src=https://stream.mux.com/qAIqMl2pLv4MvLUTb02nBY77osmz01O94R02G1zztMK9Wk/720p.mp4
-                            div 417.83x106.31@862.17,1381.44 row gap=10px op=0
-          div 1280x250@80,2015.94
-            div[Variant 1] 1280x250@80,2015.94 col pad=50px 0px
-              div 1280x150@80,2065.94 row pad=0px 10px
-                div[Left Stack] 276.36x150@90,2065.94 row gap=10px
-                  div 150x150@90,2065.94
+                        div 0x0@0,0
+                          div 417.83x106.31@862.17,1381.44
+                            div[Playing] 417.83x106.31@862.17,1381.44 r=10px
+                              div 417.83x106.31@862.17,1381.44
+                                video 417.83x106.31@862.17,1381.44 src=https://stream.mux.com/qAIqMl2pLv4MvLUTb02nBY77osmz01O94R02G1zztMK9Wk/720p.mp4
+                              div 417.83x106.31@862.17,1381.44 row gap=10px op=0
+          div 0x0@0,0
+            div 1280x250@80,2015.94
+              div[Variant 1] 1280x250@80,2015.94 col pad=50px 0px
+                div 1280x150@80,2065.94 row pad=0px 10px
+                  div[Left Stack] 276.36x150@90,2065.94 row gap=10px
                     div 150x150@90,2065.94
                       div 150x150@90,2065.94
-                        svg 150x150@90,2065.94 LOTTIE
-                    a 150x150@90,2065.94 href=./bigarchmarch
-                  div 116.36x19.2@250,2131.33 col
-                    p 116.36x19.2@250,2131.33 F6 "Big Arch March"
-                div[Right Stack] 247.61x150@1102.39,2065.94 row gap=10px
-                  div 87.61x19.2@1102.39,2131.33 col
-                    p 87.61x19.2@1102.39,2131.33 F7 "Time To Fly"
-                  div 150x150@1200,2065.94
+                        div 150x150@90,2065.94
+                          svg 150x150@90,2065.94 LOTTIE
+                      a 150x150@90,2065.94 href=./bigarchmarch
+                    div 116.36x19.2@250,2131.33 col
+                      p 116.36x19.2@250,2131.33 F6 "Big Arch March"
+                  div[Right Stack] 247.61x150@1102.39,2065.94 row gap=10px
+                    div 87.61x19.2@1102.39,2131.33 col
+                      p 87.61x19.2@1102.39,2131.33 F7 "Time To Fly"
                     div 150x150@1200,2065.94
                       div 150x150@1200,2065.94
-                        svg 150x150@1200,2065.94 LOTTIE
-                    a 150x150@1200,2065.94 href=./timetofly
+                        div 150x150@1200,2065.94
+                          svg 150x150@1200,2065.94 LOTTIE
+                      a 150x150@1200,2065.94 href=./timetofly
       div 0x0@720,2265.94
       div 0x0@720,2265.94
       div[Bot Nav Bar] 1440x240@0,2265.94
         div[Variant 1] 1440x240@0,2265.94 row bg=#fa9e58
-          div[Footer Content] 1036.8x240@201.59,2265.94 row pad=25px 0px 0px
-            div 118.94x26.41@201.59,2290.94 col
-              p 118.94x26.41@201.59,2290.94 F8 "Kyle Stiebel"
+          div[Footer Content] 1036.8x240@201.59,2265.94 row gap=14px 24px pad=25px 0px 0px
+            div 704.17x26.41@201.59,2290.94 col
+              p 704.17x26.41@201.59,2290.94 F8 "Kyle Stiebel"
             div[Right Stack] 308.63x23@929.77,2290.94 row gap=30px
               div[Rive Mail] 159x23@929.77,2290.94
                 div 159x20@929.77,2290.94 row gap=4px

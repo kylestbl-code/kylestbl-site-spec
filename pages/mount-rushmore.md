@@ -24,7 +24,7 @@ In page order. Style names are defined at the end of this section.
 - `p` `F3` About
 - `p` `F4` WHAT IS THIS?
 - `h1` `F5` MOUNT RUSHMORE
-- `p` `F6` Pick your top 4. The presidents will judge.
+- `p` `F6` Pick your top 4… the presidents will judge. Built with Rive.
 - `span` `F7` Share
 - `p` `F8` TOPICS
 - `span` `F9` US States

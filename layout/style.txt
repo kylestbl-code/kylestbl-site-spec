@@ -563,9 +563,9 @@ body 1440x6221.19@0,0 bg=#f8f2ed
       div 0x0@720,5981.19
       div[Bot Nav Bar] 1440x240@0,5981.19
         div[Variant 1] 1440x240@0,5981.19 row bg=#fff0b3
-          div[Footer Content] 1036.8x240@201.59,5981.19 row pad=25px 0px 0px
-            div 118.94x26.41@201.59,6006.19 col
-              p 118.94x26.41@201.59,6006.19 F19 "Kyle Stiebel"
+          div[Footer Content] 1036.8x240@201.59,5981.19 row gap=14px 24px pad=25px 0px 0px
+            div 704.17x26.41@201.59,6006.19 col
+              p 704.17x26.41@201.59,6006.19 F19 "Kyle Stiebel"
             div[Right Stack] 308.63x23@929.77,6006.19 row gap=30px
               div[Rive Mail] 159x23@929.77,6006.19
                 div 159x20@929.77,6006.19 row gap=4px

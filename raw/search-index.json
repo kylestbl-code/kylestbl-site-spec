@@ -1,5 +1,5 @@
 {
- "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json",
+ "url": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json",
  "data": {
   "/mount-rushmore": {
    "version": 1,
@@ -19,7 +19,7 @@
     "Mount Rushmore",
     "About",
     "WHAT IS THIS?",
-    "Pick your top 4. The presidents will judge.",
+    "Pick your top 4… the presidents will judge. Built with Rive.",
     "TOPICS"
    ],
    "codeblock": [],
@@ -71,6 +71,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made big moment boards with volumetric clouds and heavy grain for a grungy look. Speaker warning.",
     "I designed and animated the Time To Fly big moment boards, combining volumetric clouds and heavy grain to give it a rough, grungy aesthetic. Speaker warning.",
     "Instagram Stickers",
     "Shout Video",
@@ -125,6 +126,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made loose, comedic boards to match the shirtless fans scream-cheering in the crowd shots.",
     "I designed and animated these Tarps Off boards to play alongside live shots of the crowd. The loose, comedic style attempts to match the energy of a group of shirtless men scream-cheering at a baseball game.",
     "Pregame Segments",
     "Big Arch March",
@@ -132,6 +134,35 @@
    ],
    "codeblock": [],
    "url": "/tarpsoff"
+  },
+  "/ks-headshots": {
+   "version": 1,
+   "title": "Kids Sunday Player Headshots | Kyle Stiebel",
+   "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
+   "keywords": "",
+   "h1": [
+    "Kids Sunday Player Headshots",
+    "Frames"
+   ],
+   "h2": [],
+   "h3": [
+    "All player-specific elements were controlled by a main slider →"
+   ],
+   "h4": [],
+   "h5": [],
+   "h6": [],
+   "p": [
+    "Work",
+    "Mount Rushmore",
+    "About",
+    "I made a Kids Sunday headshot package for 40+ players, 10 renders each: 400+ deliverables.",
+    "I created the Kids Sunday Player Headshots package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
+    "Play Free Bird",
+    "Pregame Segments",
+    "Kyle Stiebel"
+   ],
+   "codeblock": [],
+   "url": "/ks-headshots"
   },
   "/playfreebird": {
    "version": 1,
@@ -154,7 +185,9 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made win-celebration boards built around “Free Bird,” inspired by Americana and ’70s rock posters.",
     "I designed and animated these Play Free Bird boards for the ballpark's win celebration, built around “Free Bird” as the victory anthem. The visuals draw from Americana, 1970s rock posters, and classic bald cardinal eagle imagery.",
+    "I made DAWG home run boards: players bark as the hitter gets a gold chain. Like Play Free Bird, but meaner.",
     "I designed and animated these DAWG boards for the team’s home-run gimmick, where players bark as the hitter returns to the dugout to receive a big gold chain. We wanted to keep the look similar to the Play Free Bird boards, but … meaner.",
     "Brand Motion",
     "Kids Sunday Headshots",
@@ -162,34 +195,6 @@
    ],
    "codeblock": [],
    "url": "/playfreebird"
-  },
-  "/ks-headshots": {
-   "version": 1,
-   "title": "Kids Sunday Player Headshots | Kyle Stiebel",
-   "description": "St. Louis Cardinals player headshots in the Kids Sunday theme.",
-   "keywords": "",
-   "h1": [
-    "Kids Sunday Player Headshots",
-    "Frames"
-   ],
-   "h2": [],
-   "h3": [
-    "All player-specific elements were controlled by a main slider →"
-   ],
-   "h4": [],
-   "h5": [],
-   "h6": [],
-   "p": [
-    "Work",
-    "Mount Rushmore",
-    "About",
-    "Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!",
-    "Play Free Bird",
-    "Pregame Segments",
-    "Kyle Stiebel"
-   ],
-   "codeblock": [],
-   "url": "/ks-headshots"
   },
   "/2026pregame": {
    "version": 1,
@@ -211,6 +216,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I built a template that reformatted each pregame title across LED formats: 140+ renders.",
     "I developed a template for the venue’s rotating pregame segments. Each title could be swapped into the template and was automatically reformatted, cropped, and animated across multiple LED formats, allowing me to produce more than 140 renders efficiently.",
     "Kids Sunday Headshots",
     "Tarps Off",
@@ -237,6 +243,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made a holiday e-card for season ticket holders, starring Mr. Squirrel and a cross-eyed cardinal.",
     "I designed and animated this Holiday E-Card for season ticket holders, mixing holiday cheer with a few nods to the season. Starring: Mr. Squirrel, a Gold Glove, and one slightly cross-eyed shape layer cardinal.",
     "Shout Video",
     "Misc Projects",
@@ -263,6 +270,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made the Shout music video, compositing green-screen performances with fan footage and animation.",
     "I created the Shout between-innings music video, compositing green-screen performances with pre-recorded fan footage and other animated elements. The piece is designed to be cut with live crowd shots during playback.",
     "Time To Fly",
     "Holiday E-Card",
@@ -280,7 +288,7 @@
     "Hello, I'm Kyle."
    ],
    "h2": [
-    "I'm a motion designer for the St. Louis Cardinals.",
+    "I’m a motion designer for the St. Louis Cardinals.",
     "Previously, I spent several years freelancing across motion design and other post-production work.",
     "I'm interested in:"
    ],
@@ -295,6 +303,7 @@
     "making 400 slightly different versions of the same thing",
     "creating objects out of 3D cubes",
     "interactive design",
+    "tap!",
     "you can reach me at",
     "Kyle Stiebel"
    ],
@@ -354,6 +363,7 @@
     "Work",
     "Mount Rushmore",
     "About",
+    "I made a looping animation from Major League Baseball’s designs for the Opening Day 2026 boards.",
     "Using designs from Major League Baseball, I created a looping animation for Opening Day 2026. These boards ran pre game and during the variety of events that take place leading up to opening day.",
     "Misc Projects",
     "Brand Motion",

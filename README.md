@@ -4,7 +4,7 @@ A readable, version-controlled snapshot of **[kylestbl.com](https://www.kylestbl
 
 This repo is **not** the site's source code. Framer doesn't export source. It records what the published site *is*: design tokens, typography, layout, copy, SEO, media, and interactions, measured from the live pages. You can use it for reference, for diffing changes over time, and as context for LLMs.
 
-**Last captured:** 2026-12-06 · desktop viewport 1440px · site published Dec 6, 2026, 8:36 PM UTC · generator `Framer c72a88b`
+**Last captured:** 2026-12-11 · desktop viewport 1440px · site published Dec 10, 2026, 11:26 PM UTC · generator `Framer fd4290c`
 
 The custom React code lives in a separate repo, [`kylestbl-framer-code`](https://github.com/kylestbl-code/kylestbl-framer-code).
 
@@ -41,7 +41,7 @@ div[Main Stack] 1080x2296.7@180,125 col gap=30px pad=30px 0px 0px
 - **Fonts:** Cooper Hewitt (display, custom upload), IBM Plex Sans Condensed (body), Inter (prev/next labels only)
 - **Look:** rounded "bubbles" with 1px black borders and an inset bottom shadow. Beige `#f8f2ed` page, pale yellow `#fff0b3` nav, footer and outer panels, ink `#1d1d1d`, and four bright bubble colors (orange, yellow, red, pink). Home swaps beige and pale yellow.
 - **Media:** videos hosted on Mux (1080p MP4), images and fonts on framerusercontent.com. The logo and the mail, pin and About icons are Rive, and so is the whole Mount Rushmore game; the prev/next arrows are Lottie.
-- **Responsive:** desktop only, except Mount Rushmore. Home sets `viewport width=1440` and the other pages `width=1200`, each with a single "Desktop" breakpoint. `/mount-rushmore` sets `width=device-width` and has Desktop and Phone breakpoints. The nav shrinks its link text on narrow screens on every page.
+- **Responsive:** every linked page has Desktop (1200px and up) and Phone (390px, used below 1200px) breakpoints and sets `width=device-width`. Only `/dawgs` and `/style` are still desktop only (`width=1200`). This capture measures desktop only, so the `layout/` files don't describe the phone layouts. Phone-only text (the short descriptions in each project's "Phone Title Bubble") does appear in `raw/search-index.json`.
 - **CMS:** none. The project has no collections.
 
 ## What this does *not* capture

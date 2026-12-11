@@ -42,7 +42,7 @@ body 1440x1146@0,0 bg=#f8f2ed
               div[Title] 239x28.8@80,450.59 col
                 h1 239x28.8@80,450.59 F5 "MOUNT RUSHMORE"
               div[Description] 239x44.81@80,483.39 col
-                p 239x44.81@80,483.39 F6 "Pick your top 4. The presidents will judge."
+                p 239x44.81@80,483.39 href=https://rive.app/ F6 "Pick your top 4… the presidents will judge. Built with Rive."
             div[Share Button] 239x49.19@80,542.2
               button 239x49.19@80,542.2 pad=12px 14px bg=#1d1d1d r=20px
                 span 55x27@172,553.2 F7 "Share"

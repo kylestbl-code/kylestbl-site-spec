@@ -23,7 +23,7 @@ In page order. Style names are defined at the end of this section.
 - `p` `F2` Mount Rushmore
 - `p` `F2` About
 - `h1` `F3` Kids Sunday Player Headshots
-- `p` `F4` Building on the Kids Sunday look developed by our graphic design team, I created the player headshot package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!
+- `p` `F4` I created the Kids Sunday Player Headshots package and adapted it for more than 40 players throughout the season. With each player requiring 10 renders, the project resulted in over 400 final deliverables. Sundays are for the kids!
 - `h3` `F5` All player-specific elements were controlled by a main slider →
 - `h1` `F6` Frames
 - `p` `F7` Play Free Bird

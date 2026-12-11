@@ -5,11 +5,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1440"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -21,11 +21,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -75,14 +75,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/"
    }
   ],
@@ -94,11 +86,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -110,11 +102,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -164,14 +156,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/openingday2026"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/openingday2026"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/openingday2026"
    }
   ],
@@ -183,11 +167,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -199,11 +183,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -253,14 +237,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/about"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/about"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/about"
    }
   ],
@@ -272,11 +248,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -288,11 +264,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -342,14 +318,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/shoutvideo"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/shoutvideo"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/shoutvideo"
    }
   ],
@@ -361,11 +329,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -377,11 +345,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -431,14 +399,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/misc"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/misc"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/misc"
    }
   ],
@@ -450,11 +410,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -466,11 +426,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -520,14 +480,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/brand-motion"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/brand-motion"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/brand-motion"
    }
   ],
@@ -539,11 +491,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -555,11 +507,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -609,14 +561,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/holiday-ecard"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/holiday-ecard"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/holiday-ecard"
    }
   ],
@@ -628,11 +572,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -644,11 +588,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -698,14 +642,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/2026pregame"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/2026pregame"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/2026pregame"
    }
   ],
@@ -717,11 +653,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -733,11 +669,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -787,14 +723,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/ks-headshots"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/ks-headshots"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/ks-headshots"
    }
   ],
@@ -806,11 +734,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -822,11 +750,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -876,14 +804,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/playfreebird"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/playfreebird"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/playfreebird"
    }
   ],
@@ -895,11 +815,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -911,11 +831,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -965,14 +885,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/bigarchmarch"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/bigarchmarch"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/bigarchmarch"
    }
   ],
@@ -984,11 +896,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -1000,11 +912,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1054,14 +966,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/tarpsoff"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/tarpsoff"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/tarpsoff"
    }
   ],
@@ -1073,11 +977,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -1089,11 +993,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1143,14 +1047,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/timetofly"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/timetofly"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/timetofly"
    }
   ],
@@ -1162,11 +1058,11 @@
   "metas": [
    {
     "name": "viewport",
-    "content": "width=1200"
+    "content": "width=device-width"
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -1178,11 +1074,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1232,14 +1128,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/instagram-stickers"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/instagram-stickers"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/instagram-stickers"
    }
   ],
@@ -1255,7 +1143,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -1267,11 +1155,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1322,14 +1210,6 @@
    {
     "rel": "canonical",
     "href": "https://www.kylestbl.com/mount-rushmore"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/mount-rushmore"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/mount-rushmore"
    }
   ],
   "jsonLd": []
@@ -1344,7 +1224,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "description",
@@ -1352,11 +1232,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1406,14 +1286,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/dawgs"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/dawgs"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/dawgs"
    }
   ],
@@ -1429,7 +1301,7 @@
    },
    {
     "name": "generator",
-    "content": "Framer c72a88b"
+    "content": "Framer fd4290c"
    },
    {
     "name": "og:url",
@@ -1441,11 +1313,11 @@
    },
    {
     "name": "framer-search-index",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-lQyRgTOLsru3.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-4bRdoAe3ki9H.json"
    },
    {
     "name": "framer-search-index-fallback",
-    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-wloxfy4KXvwD.json"
+    "content": "https://framerusercontent.com/sites/3kTPs2j9LTMJaQ5BiKSNsE/searchIndex-u0birJPr0fsZ.json"
    },
    {
     "name": "og:type",
@@ -1495,14 +1367,6 @@
    },
    {
     "rel": "canonical",
-    "href": "https://www.kylestbl.com/style"
-   },
-   {
-    "rel": "alternate",
-    "href": "https://www.kylestbl.com/style"
-   },
-   {
-    "rel": "alternate",
     "href": "https://www.kylestbl.com/style"
    }
   ],
